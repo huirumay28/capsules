@@ -1,0 +1,878 @@
+{
+  "slug": "two-tone",
+  "date": "2026-12-01",
+  "subject": "music",
+  "related": [
+    "punk",
+    "post-punk",
+    "hip-hop-origins",
+    "riot-grrrl",
+    "taiwan-campus-folk",
+    "glam-rock"
+  ],
+  "title": "2 Tone: Ska, punk and anti-racism in Thatcher's Britain (c. 1977–1985)",
+  "dek": "In 1979 a keyboard player from Coventry started a small record label and gave it a black-and-white chequerboard for a logo. For two years the bands of 2 Tone, the Specials, the Selecter, Madness, the Beat and the all-woman Bodysnatchers, filled the British charts with fast Jamaican ska played with punk energy, and with black and white musicians standing on the same stage. This lesson follows the movement from Jamaica and Rock Against Racism to 'Ghost Town', the 1981 riots, 'The Boiler' and 'Free Nelson Mandela', and asks what a pop movement can and cannot do about racism.",
+  "era": "About 1977 to 1985, centred on Coventry and Birmingham in the West Midlands and on Camden in London, with roots in Jamaican ska of the early 1960s and an afterlife in American ska punk of the 1990s",
+  "reading_minutes": 20,
+  "honesty": "This lesson keeps to dates, names, chart positions and quotations documented in the English Wikipedia articles 2 Tone Records, Two-tone (music genre), The Specials, The Selecter, Madness (band), The Beat (British band), The Bodysnatchers (band), Rhoda Dakar, Ghost Town (The Specials song), Nelson Mandela (song), Dance Craze, Rock Against Racism, 1981 England riots, Ska and Coventry Blitz. Where the sources only say something happened around a time, this lesson does the same. The analysis sections are my own summary, not claims from a single source.",
+  "timeline": [
+    {
+      "year": "Late 1950s–1962",
+      "label": "Ska is born in Jamaica",
+      "detail": "Jamaican musicians turn the American rhythm-and-blues shuffle around so that the guitar chops on the off-beat. Prince Buster and the Skatalites become the music's first stars, and ska becomes the sound of Jamaica's independence years."
+    },
+    {
+      "year": "Aug 1976",
+      "label": "Rock Against Racism",
+      "detail": "After Eric Clapton tells a Birmingham audience to vote for Enoch Powell, activists write a furious letter to the NME and found Rock Against Racism."
+    },
+    {
+      "year": "1977",
+      "label": "The Specials form in Coventry",
+      "detail": "Jerry Dammers, Lynval Golding, Horace Panter, Silverton Hutchinson and singer Tim Strickland form the band that becomes the Automatics, then the Coventry Automatics. Terry Hall soon replaces Strickland."
+    },
+    {
+      "year": "30 Apr 1978",
+      "label": "Victoria Park carnival",
+      "detail": "About 100,000 people march from Trafalgar Square to Victoria Park in Hackney for a Rock Against Racism and Anti-Nazi League concert with the Clash, Steel Pulse and X-Ray Spex."
+    },
+    {
+      "year": "1979",
+      "label": "'Gangsters' and the 2 Tone label",
+      "detail": "Dammers founds 2 Tone Records. Its first single pairs the Special A.K.A.'s 'Gangsters' with 'The Selecter'. John Peel plays it in May and it becomes a Top 10 hit that summer. Chrysalis then backs the label."
+    },
+    {
+      "year": "May 1979",
+      "label": "Thatcher elected",
+      "detail": "Margaret Thatcher's Conservative government takes office as unemployment rises in the industrial cities of the Midlands and the North."
+    },
+    {
+      "year": "1979",
+      "label": "The Specials' debut album",
+      "detail": "Elvis Costello produces The Specials. Madness release 'The Prince' and the Beat release 'Tears of a Clown' on 2 Tone, and the bands tour together."
+    },
+    {
+      "year": "Jan–Mar 1980",
+      "label": "Too Much Too Young and the Bodysnatchers",
+      "detail": "The Special A.K.A.'s live EP Too Much Too Young reaches No. 1 despite controversy over its lyrics about teenage pregnancy. The Selecter release Too Much Pressure in February, and the Bodysnatchers appear on Top of the Pops in March."
+    },
+    {
+      "year": "Feb 1981",
+      "label": "Dance Craze",
+      "detail": "Joe Massot's concert documentary Dance Craze, shot in 1980, captures the Specials, Madness, the Selecter, the Beat, the Bodysnatchers and Bad Manners on tour."
+    },
+    {
+      "year": "Apr–Jul 1981",
+      "label": "'Ghost Town' and the riots",
+      "detail": "'Ghost Town' is released on 12 June 1981 and spends three weeks at No. 1, while riots break out in Brixton in April and in Toxteth, Handsworth, Chapeltown and Moss Side in July. Hall, Staple and Golding leave to form Fun Boy Three."
+    },
+    {
+      "year": "1982",
+      "label": "'The Boiler'",
+      "detail": "Rhoda with the Special A.K.A. release 'The Boiler', a song about rape. Radio largely avoids it, but it reaches No. 35."
+    },
+    {
+      "year": "1984–1985",
+      "label": "'Free Nelson Mandela' and the end",
+      "detail": "The Special A.K.A.'s 'Nelson Mandela', produced by Elvis Costello, reaches No. 9 in the UK and becomes an anti-apartheid anthem. Dammers dissolves the band, and 2 Tone stops releasing new music by the mid-1980s."
+    }
+  ],
+  "read": [
+    {
+      "title": "Wikipedia — 2 Tone Records",
+      "url": "https://en.wikipedia.org/wiki/2_Tone_Records",
+      "note": "The label's unusual contract, the Walt Jabsco logo and the full singles discography, TT1 onward."
+    },
+    {
+      "title": "Wikipedia — Two-tone (music genre)",
+      "url": "https://en.wikipedia.org/wiki/2_Tone_(music_genre)",
+      "note": "A short overview of the genre, its name and its influence on American ska punk."
+    },
+    {
+      "title": "Wikipedia — The Specials",
+      "url": "https://en.wikipedia.org/wiki/The_Specials",
+      "note": "The band's whole story, from the Coventry Automatics to the Special A.K.A. and the reunions."
+    },
+    {
+      "title": "Wikipedia — The Selecter",
+      "url": "https://en.wikipedia.org/wiki/The_Selecter",
+      "note": "How a shelved 1977 instrumental became a band, and the long career of Pauline Black."
+    },
+    {
+      "title": "Wikipedia — Ghost Town (The Specials song)",
+      "url": "https://en.wikipedia.org/wiki/Ghost_Town_(The_Specials_song)",
+      "note": "An unusually detailed account of how the song was written and recorded in a cellar in Leamington Spa."
+    },
+    {
+      "title": "Wikipedia — The Bodysnatchers (band)",
+      "url": "https://en.wikipedia.org/wiki/The_Bodysnatchers_(band)",
+      "note": "The seven-piece all-woman band of 2 Tone and what its members did next."
+    },
+    {
+      "title": "Wikipedia — Rhoda Dakar",
+      "url": "https://en.wikipedia.org/wiki/Rhoda_Dakar",
+      "note": "The singer of the Bodysnatchers and of 'The Boiler'."
+    },
+    {
+      "title": "Wikipedia — Nelson Mandela (song)",
+      "url": "https://en.wikipedia.org/wiki/Free_Nelson_Mandela",
+      "note": "How Jerry Dammers wrote the song after a 1983 concert, and how it travelled back to South Africa."
+    },
+    {
+      "title": "Wikipedia — Rock Against Racism",
+      "url": "https://en.wikipedia.org/wiki/Rock_Against_Racism",
+      "note": "The movement that came just before 2 Tone, including the full text of the 1976 letter to the NME."
+    },
+    {
+      "title": "Wikipedia — 1981 England riots",
+      "url": "https://en.wikipedia.org/wiki/1981_England_riots",
+      "note": "The background to the summer 'Ghost Town' topped the charts, and the Scarman Report."
+    },
+    {
+      "title": "Wikipedia — Dance Craze",
+      "url": "https://en.wikipedia.org/wiki/Dance_Craze",
+      "note": "The 1981 concert film, the best single document of the bands live."
+    }
+  ],
+  "watch": [],
+  "listen": [],
+  "fun_fact": {
+    "title": "The 2 Tone man became an emoji",
+    "text": "The 2 Tone logo, a man in a black suit, white shirt, thin black tie, pork pie hat, white socks and black loafers, was drawn by Jerry Dammers with help from Horace Panter and the designers John 'Teflon' Sims and David Storey. It was based on a photograph of Peter Tosh of the Wailers, and the man was named Walt Jabsco after an old American bowling shirt that Dammers owned. The figure later influenced the design of the emoji 🕴, officially called MAN IN BUSINESS SUIT LEVITATING, which was originally meant to show a man in a suit doing the pogo dance."
+  },
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "Before 2 Tone: Jamaican ska, skinheads and Rock Against Racism",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ska began in Jamaica in the late 1950s and early 1960s. Jamaican sound systems played American rhythm-and-blues records such as Fats Domino's 'Be My Guest', and local musicians started to copy the shuffle. Within a few years they had turned it into something new: the guitar played a short chop on the off-beat, known as the upstroke or skank, while the horns took the melody. The guitarist Ernest Ranglin described the difference simply: rhythm and blues goes 'chink-ka', and ska goes 'ka-chink'. One popular origin story credits Prince Buster with creating the sound at the first session for his Wild Bells label, and the Skatalites recorded instrumentals such as 'Guns of Navarone' that later generations would cover."
+        },
+        {
+          "type": "p",
+          "text": "Jamaican migrants brought the music to Britain, and in the late 1960s ska, rocksteady and early reggae were also loved by white working-class skinheads and mods. That shared taste is important, because it meant that the same records were already being danced to by black and white teenagers in British cities a decade before 2 Tone. The young musicians who later formed the Specials, the Selecter and the Beat grew up listening to these 1960s Jamaican records."
+        },
+        {
+          "type": "p",
+          "text": "By the mid-1970s the mood had darkened. Support for the far-right National Front was growing, and racist attacks were increasing. In August 1976 Eric Clapton told a concert audience in Birmingham that England had 'become overcrowded', urged them to vote for Enoch Powell, and shouted the National Front slogan 'Keep Britain White'. A group of activists including Red Saunders and Roger Huddle wrote an angry letter to the NME pointing out that Clapton owed his career to black music and had just had a hit with Bob Marley's 'I Shot the Sheriff'. They ended it with a call to form Rock Against Racism."
+        },
+        {
+          "type": "p",
+          "text": "Rock Against Racism organised gigs where punk and reggae bands shared a bill. On 30 April 1978, together with the Anti-Nazi League, it led about 100,000 people from Trafalgar Square to Victoria Park in Hackney for a concert by the Clash, Steel Pulse, the Tom Robinson Band and X-Ray Spex. Punk, which you met in an earlier lesson, had already shown that a band could be made by anyone with three chords and a point of view. 2 Tone would take that do-it-yourself spirit and the anti-racist politics of Rock Against Racism, and put them inside one band."
+        }
+      ]
+    },
+    {
+      "id": "specials",
+      "kicker": "Deep dive",
+      "title": "The Specials and the 2 Tone label",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Specials were formed in Coventry in 1977 by the songwriter and keyboard player Jerry Dammers, guitarist and singer Lynval Golding, drummer Silverton Hutchinson, bassist Horace Panter and singer Tim Strickland, who was soon replaced by Terry Hall. They were first called the Automatics and then the Coventry Automatics, and guitarist Roddy Byers, known as Roddy Radiation, joined in 1978. Coventry was an industrial city in the West Midlands whose centre had been devastated by the German air raid of 14 and 15 November 1940 and rebuilt after the war. Dammers later said that anti-racism was part of why the band existed at all: it was formed with the goal of bringing black and white musicians together."
+        },
+        {
+          "type": "p",
+          "text": "Joe Strummer of the Clash saw them play and invited them to open on the Clash's 'On Parole' tour in 1978. On that tour a roadie called Neville Staple joined the band after his version of 'Monkey Man' was added to the set, and he became the band's second lead voice, toasting in the Jamaican style beside Hall's flat, deadpan singing. The band changed its name several times, to the Special A.K.A. The Automatics, then the Special A.K.A., and finally the Specials."
+        },
+        {
+          "type": "p",
+          "text": "In 1979, after John Bradbury replaced Hutchinson on drums, Dammers founded 2 Tone Records. Its first single paired the Special A.K.A.'s 'Gangsters', a reworking of Prince Buster's 'Al Capone', with 'The Selecter', an instrumental by Neol Davies and John Bradbury. It was a completely do-it-yourself release until Rough Trade agreed to press and distribute it. John Peel played it on BBC Radio 1 in May 1979, and it became a Top 10 hit that summer."
+        },
+        {
+          "type": "p",
+          "text": "Major labels then competed to sign the Specials. Dammers did not only want a record deal; he wanted 2 Tone to survive as an independent label inside a major. Chrysalis agreed to fund up to 15 singles a year and release at least ten of them. The deal was unusual in another way: bands could leave 2 Tone after releasing just one single. Madness and the Beat both used that clause, Madness leaving for Stiff Records and the Beat starting their own label, Go Feet. The label also had a strong visual identity. The bands wore two-tone tonic suits and pork pie hats taken from late-1960s rude boy and skinhead fashion, and every record carried the black-and-white chequerboard, a simple picture of black and white side by side."
+        },
+        {
+          "type": "p",
+          "text": "The Specials' first album, The Specials, was produced by Elvis Costello in 1979 and opened with Dandy Livingstone's 'Rudy, A Message to You', retitled 'A Message to You, Rudy', with the Jamaican trombonist Rico Rodriguez. In 1980 the live EP Too Much Too Young went to No. 1 in Britain even though its title song, about teenage pregnancy and contraception, was controversial. The second album, More Specials, was less successful. Dammers was moving towards stranger sounds, including what he called muzak keyboards, and Hall later said that conflicts had developed inside the band. Its backing singers included Rhoda Dakar, Chrissie Hynde, and Belinda Carlisle, Jane Wiedlin and Charlotte Caffey of the Go-Go's."
+        }
+      ]
+    },
+    {
+      "id": "bands",
+      "kicker": "The scene",
+      "title": "The Selecter, Madness, the Beat and the Bodysnatchers",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Selecter began as a record before it was a band. Neol Davies, John Bradbury and the trombonist Barry Jones had recorded an instrumental in 1977–78 that nobody wanted, and it sat on a shelf until it became the B-side of 'Gangsters'. When it reached No. 6, Davies quickly assembled a band from Coventry musicians: Desmond Brown on Hammond organ, Charley Anderson on bass, Compton Amanor on guitar, Charley 'Aitch' Bembridge on drums and Arthur 'Gaps' Hendrickson on vocals. The last member was Pauline Black, whom Davies spotted and invited to audition in July 1979. The band was mixed in race and in gender, and Black, a black woman in a sharp suit and a pork pie hat, became one of the most recognisable faces of the movement. The Selecter released 'On My Radio', 'Three Minute Hero' and 'Missing Words', and their album Too Much Pressure came out in February 1980. The original line-up lasted only about a year. Black later wrote a memoir, Black by Design, and won the right to the Selecter name in 2011."
+        },
+        {
+          "type": "p",
+          "text": "Madness came from Camden Town in London, where they had formed in 1976 as the North London Invaders. They named themselves after a Prince Buster song and paid tribute to him again with their first single, 'The Prince', released on 2 Tone and a surprise No. 16 hit. They toured with the Specials and the Selecter, then moved to Stiff Records for their debut album One Step Beyond.... Madness were the most comic and theatrical of the 2 Tone bands, and the most commercially successful over time. Between 1980 and 1986 their songs spent 214 weeks on the UK singles chart, a record for a group in that decade that they share with UB40."
+        },
+        {
+          "type": "p",
+          "text": "The Beat formed in Birmingham in 1978 with Dave Wakeling and Ranking Roger on vocals, Andy Cox on guitar, David Steele on bass and Everett Morton on drums. Their saxophonist, Saxa, born Lionel Augustus Martin in 1930, had played with Prince Buster, Laurel Aitken and Desmond Dekker in the first wave of Jamaican ska, so he linked the two generations directly. Their 2 Tone single was a cover of Smokey Robinson and the Miracles' 'Tears of a Clown'. They then left to found Go Feet, and their album I Just Can't Stop It entered the UK chart at No. 3 in May 1980. In North America they were called the English Beat."
+        },
+        {
+          "type": "p",
+          "text": "The Bodysnatchers were the movement's all-woman band. Nicky Summers formed them in London in 1979, and their seven members were Rhoda Dakar on vocals, Sarah Jane Owen and Stella Barker on guitars, Summers on bass, Penny Leyton on keyboards, Miranda Joyce on alto saxophone, and Jane Summers and later Judy Parsons on drums. Their first gig was in November 1979, supporting Shane MacGowan's band the Nips. Their 2 Tone single 'Let's Do Rock Steady' reached No. 22, they appeared on Top of the Pops in March 1980, and they toured with the Selecter, the Specials and the Go-Go's. They broke up in 1981 without making an album, and five members went on to form the Belle Stars. Their most important song, 'The Boiler', would be finished by someone else, as the next section explains."
+        },
+        {
+          "type": "p",
+          "text": "These bands, plus Bad Manners, were filmed on tour in 1980 for Joe Massot's documentary Dance Craze, released in February 1981. It is still the best way to see what the movement looked like on stage: crowded, fast, sweaty and very physical, with audiences doing the skanking dance in front of the stage."
+        }
+      ]
+    },
+    {
+      "id": "ghosttown",
+      "kicker": "Deep dive",
+      "title": "'Ghost Town' and the summer of 1981",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The More Specials tour in late 1980 was exhausting. Several concerts ended in audience violence, and the band travelled through a country in recession. Dammers later told The Guardian that in Liverpool all the shops were shuttered and in Glasgow he saw old women on the streets selling their household goods, their cups and saucers. 'It was clear that something was very, very wrong,' he said. He spent about a year writing a song to express that feeling. In his words, the sense he wanted to convey was 'impending doom', built on weird, diminished chords that some members of the band resented."
+        },
+        {
+          "type": "p",
+          "text": "In March 1981 Dammers heard a reggae record called 'At the Club' on BBC Radio 1 and telephoned its producer, John Collins, in the middle of the night. Collins agreed to produce the new single. The band recorded it over ten days in April 1981 in a tiny eight-track studio in a house on Woodbine Street in Royal Leamington Spa, with the recording space in the cellar and the control room in the living room. The room was too small for the whole band, so Collins recorded the members one at a time. Tension was so high that Roddy Byers kicked a hole in the studio door and the members barely spoke. Collins wanted the sound of a Sly and Robbie roots reggae record, recorded almost everything in mono, suggested the shuffling organ part, and added the ghostly synthesiser wail that fades the song in and out."
+        },
+        {
+          "type": "p",
+          "text": "'Ghost Town' was released on 12 June 1981. It spent three weeks at No. 1 and eleven weeks in the top 40, and all three major British music papers named it Single of the Year. Its timing made it famous. In April there had been riots in Brixton in London, and in July, while the song was at the top of the charts, there were riots in Toxteth in Liverpool, Handsworth in Birmingham, Chapeltown in Leeds and Moss Side in Manchester. They mainly involved young black Britons clashing with the police, and they were fuelled by anger at stop-and-search and by inner-city poverty. The government's Scarman Report later warned that racial disadvantage was in danger of becoming an 'endemic, ineradicable disease'. The song had not predicted the riots, but its few words about closed clubs, fights on the dance floor and no jobs described the conditions behind them. One of its B-sides, Lynval Golding's 'Why?', was a plea for racial tolerance written after he suffered a violent racist attack."
+        },
+        {
+          "type": "p",
+          "text": "The song was also the end of the band. At their Top of the Pops recording of 'Ghost Town', Terry Hall, Neville Staple and Lynval Golding told the others they were leaving, and they soon formed Fun Boy Three, which had hits such as 'Tunnel of Love' and 'Our Lips Are Sealed'. Golding later said they could not even stay in the same dressing room, and that 'you only realise what a genius Jerry was years later'."
+        }
+      ]
+    },
+    {
+      "id": "after81",
+      "kicker": "Decline",
+      "title": "The Special A.K.A., 'The Boiler' and 'Free Nelson Mandela'",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dammers carried on under the old name the Special A.K.A., with a changing line-up. Its first release, in 1982, was 'The Boiler', credited to Rhoda with the Special A.K.A. Rhoda Dakar had written it with the Bodysnatchers, and Nicky Summers played bass on the recording. The song is a first-person account of a date rape, told almost conversationally until it ends in screaming. Because it was so frank and harrowing, radio barely played it, yet it still reached No. 35. The American critic Dave Marsh later included it in his book of the 1,001 greatest rock and soul singles. For a feminist history of pop, it is one of the most striking records of its time: a young black woman describing sexual violence plainly, on a chart single, a decade before riot grrrl."
+        },
+        {
+          "type": "p",
+          "text": "The band's only album, In the Studio, came out in 1984 and sold poorly. But one song from it travelled further than anything else 2 Tone made. Dammers knew little about Nelson Mandela until he went to an anti-apartheid concert in London in 1983. He then wrote 'Nelson Mandela', usually called 'Free Nelson Mandela', sung by Stan Campbell and produced by Elvis Costello, with a chorus by session singers including Caron Wheeler and Claudia Fontaine. Unlike most protest songs it is joyful, and it borrows from South African music. It reached No. 9 in the UK in 1984. It was banned in South Africa, but Dammers said it was played at football matches there, which were large black gatherings, and at ANC rallies. It helped make Mandela's imprisonment a cause célèbre in Britain at a time when Margaret Thatcher had condemned him as a terrorist."
+        },
+        {
+          "type": "p",
+          "text": "After that, Dammers dissolved the band and turned to political activism. 2 Tone stopped releasing new music in the mid-1980s and survives only as an imprint for reissues. Members of the Specials reunited in various combinations from 1993, never with Dammers, until Terry Hall died in December 2022."
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "kicker": "Analysis",
+      "title": "What 2 Tone was really about",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The first point is that 2 Tone made its politics visible rather than only singing about them. A band with black and white members, dressed alike, playing Jamaican music for a mixed crowd was a statement before anyone opened their mouth. The chequerboard logo said the same thing graphically. This mattered in a scene where the far right was actively recruiting among young white skinheads, some of whom were also ska fans. Several concerts on the More Specials tour ended in audience violence, which shows how rough and contested these crowds could be, and why the bands felt the need to take a side so openly."
+        },
+        {
+          "type": "p",
+          "text": "The second point is about ownership. Dammers's deal with Chrysalis, and the clause that let bands leave after one single, were attempts to keep control of the music in the musicians' hands while still reaching the mainstream. It is the same do-it-yourself idea as punk's independent labels, but done inside a major company. In practice the bands left quickly, and the label lasted only a few years, which suggests how hard that balance is."
+        },
+        {
+          "type": "p",
+          "text": "The third point is that the women of 2 Tone were important but are often written out. Pauline Black was a lead singer and front person, not a backing vocalist. The Bodysnatchers were a full band of women playing their own instruments in 1979, and their song 'The Boiler' is one of the bravest records of the era. At the same time, most of the movement's bands, managers and producers were men, and the Bodysnatchers never got to make an album. When you look at riot grrrl a decade later, you can see similar problems: women in a scene that claimed to be radical still had to fight for space and attention."
+        },
+        {
+          "type": "p",
+          "text": "Finally, 2 Tone shows both the power and the limit of a pop song. 'Ghost Town' described a crisis precisely, and 'Free Nelson Mandela' really did spread a political name around the world. But the movement could not stop unemployment, the riots or the far right, and it fell apart from internal tension within about two years. Its lasting achievement was cultural: it showed a generation of British teenagers a picture of a mixed, shared culture and made it look like the most exciting thing in the country."
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere",
+      "title": "What was happening elsewhere at the same time",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In Jamaica, the music 2 Tone borrowed from had long since moved on to roots reggae and dub. Bob Marley, whose song Clapton had covered, was at the height of his fame and died on 11 May 1981, a month before 'Ghost Town' was released. In New York, the year 2 Tone began was also the year of 'Rapper's Delight', the first big hip-hop hit; you can read about it in the hip-hop origins lesson. Both were cases of young people in hard-pressed neighbourhoods building new music out of Caribbean and African American records."
+        },
+        {
+          "type": "p",
+          "text": "In Taiwan, the late 1970s were the time of campus folk, the gentle, guitar-based 校園民歌 you met in an earlier lesson. Politics there was moving in a much more dangerous direction. On 10 December 1979, a few months after 'Gangsters' was a hit, a human rights rally organised by the opposition magazine 美麗島 in Kaohsiung was broken up and its leaders, including 呂秀蓮, were arrested in what became known as the 美麗島事件 or Kaohsiung Incident. Under martial law, a Taiwanese pop song as openly political as 'Ghost Town' or 'Free Nelson Mandela' would almost certainly have been banned. The contrast is a reminder that 2 Tone's freedom to put protest in the charts depended on a society where that was allowed."
+        },
+        {
+          "type": "p",
+          "text": "In South Africa, the apartheid government still held Nelson Mandela, who had been in prison since 1962. The international anti-apartheid movement grew through the 1980s, and songs like 'Free Nelson Mandela' were part of how it reached ordinary young people abroad."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "After 2 Tone: ska punk and a long afterlife",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "2 Tone's commercial success was mostly limited to Britain, but it had a long life elsewhere. In the United States in the late 1980s and 1990s, a third wave of ska, often called ska punk, grew directly out of it. The chequerboard and the pork pie hat became the uniform of ska fans all over the world, often far from any knowledge of Coventry."
+        },
+        {
+          "type": "p",
+          "text": "In Britain the movement's members kept working. Madness became a national institution, Fun Boy Three and the Belle Stars had pop hits, Pauline Black led a reformed Selecter from 1991, and Rhoda Dakar released her own album in 2007. In 2010 a 2-Tone Central museum opened in Coventry, and the city now treats the movement as part of its civic history. For a music that began as a small record label with a homemade single, that is quite a journey."
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "kicker": "Think about it",
+      "title": "A question to take with you",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "2 Tone tried to fight racism mainly by showing a mixed band on stage and by putting a political song in the charts. 'The Boiler' tried to make people face sexual violence by describing it plainly. If cool dairy wanted to raise awareness of violence against women in Taiwan, which approach would suit it better: showing a positive picture of the world you want, or describing the problem as frankly as possible? Could a small shop do both?"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "2 Tone",
+      "aliases": [
+        "2 Tone Records",
+        "two-tone",
+        "Two Tone"
+      ],
+      "explain": "A British music movement and record label of 1979 to the mid-1980s that mixed Jamaican ska with punk energy and promoted black and white unity."
+    },
+    {
+      "term": "ska",
+      "aliases": [
+        "Jamaican ska"
+      ],
+      "explain": "Jamaican popular music of the late 1950s and 1960s, with an off-beat guitar chop and horn melodies. The ancestor of rocksteady and reggae."
+    },
+    {
+      "term": "rocksteady",
+      "aliases": [
+        "rock steady"
+      ],
+      "explain": "A slower, smoother Jamaican style of the mid-to-late 1960s that came between ska and reggae."
+    },
+    {
+      "term": "reggae",
+      "aliases": [],
+      "explain": "Jamaican music that developed from rocksteady in the late 1960s, slower and heavier on the bass."
+    },
+    {
+      "term": "skank",
+      "aliases": [
+        "upstroke",
+        "skanking"
+      ],
+      "explain": "The short off-beat guitar chop at the heart of ska, also the name of the dance fans do to it."
+    },
+    {
+      "term": "Prince Buster",
+      "aliases": [],
+      "explain": "Jamaican ska singer and producer. 'Gangsters' reworked his 'Al Capone', and Madness named themselves after one of his songs."
+    },
+    {
+      "term": "the Skatalites",
+      "aliases": [
+        "Skatalites"
+      ],
+      "explain": "Jamaican ska band of the 1960s, known for instrumentals such as 'Guns of Navarone'."
+    },
+    {
+      "term": "Ernest Ranglin",
+      "aliases": [],
+      "explain": "Jamaican guitarist who explained ska as 'ka-chink' against rhythm and blues' 'chink-ka'."
+    },
+    {
+      "term": "skinheads",
+      "aliases": [
+        "skinhead"
+      ],
+      "explain": "A British youth subculture of the late 1960s that loved ska and reggae. Later some skinheads were drawn to the far right, which made the audience contested."
+    },
+    {
+      "term": "rude boy",
+      "aliases": [
+        "rudies",
+        "rude boys"
+      ],
+      "explain": "A Jamaican street-style figure of the 1960s whose sharp suits and pork pie hats 2 Tone bands copied."
+    },
+    {
+      "term": "National Front",
+      "aliases": [],
+      "explain": "A far-right British party whose support grew in the 1970s."
+    },
+    {
+      "term": "Rock Against Racism",
+      "aliases": [
+        "RAR"
+      ],
+      "explain": "A movement founded in 1976 that organised concerts bringing black and white fans together against racism."
+    },
+    {
+      "term": "Anti-Nazi League",
+      "aliases": [],
+      "explain": "A British campaign group that co-organised the 1978 carnivals with Rock Against Racism."
+    },
+    {
+      "term": "Eric Clapton",
+      "aliases": [
+        "Clapton"
+      ],
+      "explain": "English guitarist whose 1976 racist outburst in Birmingham prompted the founding of Rock Against Racism."
+    },
+    {
+      "term": "Enoch Powell",
+      "aliases": [],
+      "explain": "Former Conservative minister known for his 1968 anti-immigration 'Rivers of Blood' speech."
+    },
+    {
+      "term": "Red Saunders",
+      "aliases": [],
+      "explain": "Photographer and activist, a founder of Rock Against Racism."
+    },
+    {
+      "term": "Roger Huddle",
+      "aliases": [],
+      "explain": "Activist and co-founder of Rock Against Racism."
+    },
+    {
+      "term": "the Clash",
+      "aliases": [
+        "The Clash"
+      ],
+      "explain": "London punk band that played the 1978 Victoria Park carnival and took the Specials on tour."
+    },
+    {
+      "term": "Joe Strummer",
+      "aliases": [],
+      "explain": "Singer of the Clash, who invited the Specials to support them in 1978."
+    },
+    {
+      "term": "Steel Pulse",
+      "aliases": [],
+      "explain": "Birmingham reggae band that played the 1978 Victoria Park carnival."
+    },
+    {
+      "term": "X-Ray Spex",
+      "aliases": [],
+      "explain": "London punk band fronted by Poly Styrene that played the 1978 Victoria Park carnival."
+    },
+    {
+      "term": "the Specials",
+      "aliases": [
+        "The Specials",
+        "Specials",
+        "the Special A.K.A.",
+        "Special A.K.A.",
+        "the Coventry Automatics"
+      ],
+      "explain": "Coventry band founded in 1977 by Jerry Dammers, the central band of 2 Tone, also known as the Special A.K.A."
+    },
+    {
+      "term": "Jerry Dammers",
+      "aliases": [
+        "Dammers"
+      ],
+      "explain": "Keyboardist, songwriter and founder of the Specials and 2 Tone Records; writer of 'Ghost Town' and 'Free Nelson Mandela'."
+    },
+    {
+      "term": "Terry Hall",
+      "aliases": [
+        "Hall"
+      ],
+      "explain": "Lead singer of the Specials and Fun Boy Three, known for his deadpan voice. He died in December 2022."
+    },
+    {
+      "term": "Neville Staple",
+      "aliases": [
+        "Staple"
+      ],
+      "explain": "Former roadie who became the Specials' toasting second vocalist, later in Fun Boy Three."
+    },
+    {
+      "term": "Lynval Golding",
+      "aliases": [
+        "Golding"
+      ],
+      "explain": "Guitarist and singer of the Specials, writer of 'Why?', later in Fun Boy Three."
+    },
+    {
+      "term": "Horace Panter",
+      "aliases": [
+        "Panter"
+      ],
+      "explain": "Bassist of the Specials who helped design the 2 Tone logo."
+    },
+    {
+      "term": "Roddy Radiation",
+      "aliases": [
+        "Roddy Byers"
+      ],
+      "explain": "Roddy Byers, guitarist of the Specials from 1978."
+    },
+    {
+      "term": "John Bradbury",
+      "aliases": [
+        "Bradbury"
+      ],
+      "explain": "Drummer of the Specials and co-writer of 'The Selecter'."
+    },
+    {
+      "term": "Rico Rodriguez",
+      "aliases": [],
+      "explain": "Jamaican trombonist who played with the Specials and recorded for 2 Tone."
+    },
+    {
+      "term": "'Gangsters'",
+      "aliases": [
+        "Gangsters"
+      ],
+      "explain": "The Special A.K.A.'s 1979 debut single and the first 2 Tone release, a reworking of Prince Buster's 'Al Capone'."
+    },
+    {
+      "term": "John Peel",
+      "aliases": [],
+      "explain": "BBC Radio 1 DJ whose plays of 'Gangsters' in May 1979 helped make it a hit."
+    },
+    {
+      "term": "Rough Trade",
+      "aliases": [],
+      "explain": "Independent London label and distributor that pressed and distributed 'Gangsters'."
+    },
+    {
+      "term": "Chrysalis",
+      "aliases": [
+        "Chrysalis Records"
+      ],
+      "explain": "The major record company that funded 2 Tone Records."
+    },
+    {
+      "term": "Stiff Records",
+      "aliases": [],
+      "explain": "Independent London label that signed Madness after 'The Prince'."
+    },
+    {
+      "term": "Go Feet",
+      "aliases": [
+        "Go Feet Records"
+      ],
+      "explain": "The label the Beat founded after leaving 2 Tone."
+    },
+    {
+      "term": "Walt Jabsco",
+      "aliases": [],
+      "explain": "The suited man in the 2 Tone logo, based on a photograph of Peter Tosh."
+    },
+    {
+      "term": "Peter Tosh",
+      "aliases": [],
+      "explain": "Jamaican musician and member of the Wailers whose photograph inspired the 2 Tone logo."
+    },
+    {
+      "term": "Elvis Costello",
+      "aliases": [],
+      "explain": "English singer-songwriter who produced the Specials' first album and 'Free Nelson Mandela'."
+    },
+    {
+      "term": "The Specials (album)",
+      "aliases": [],
+      "explain": "The Specials' 1979 debut album, produced by Elvis Costello."
+    },
+    {
+      "term": "'A Message to You, Rudy'",
+      "aliases": [
+        "A Message to You, Rudy"
+      ],
+      "explain": "The Specials' cover of Dandy Livingstone's 'Rudy, A Message to You', featuring Rico Rodriguez."
+    },
+    {
+      "term": "Dandy Livingstone",
+      "aliases": [],
+      "explain": "Jamaican-born singer of the original 'Rudy, A Message to You'."
+    },
+    {
+      "term": "Too Much Too Young",
+      "aliases": [],
+      "explain": "The Special A.K.A.'s 1980 live EP, a UK No. 1 despite controversy over its lyrics about teenage pregnancy."
+    },
+    {
+      "term": "More Specials",
+      "aliases": [],
+      "explain": "The Specials' 1980 second album, less successful and made amid band conflict."
+    },
+    {
+      "term": "the Go-Go's",
+      "aliases": [
+        "Go-Go's"
+      ],
+      "explain": "American all-woman band whose members sang backing on Specials records and toured with the Bodysnatchers."
+    },
+    {
+      "term": "Chrissie Hynde",
+      "aliases": [],
+      "explain": "Singer of the Pretenders, a backing vocalist on Specials albums."
+    },
+    {
+      "term": "the Selecter",
+      "aliases": [
+        "The Selecter",
+        "Selecter"
+      ],
+      "explain": "Coventry 2 Tone band formed in 1979, mixed in race and gender, fronted by Pauline Black and Gaps Hendrickson."
+    },
+    {
+      "term": "Pauline Black",
+      "aliases": [],
+      "explain": "Lead singer of the Selecter, one of the defining faces of 2 Tone, and author of the memoir Black by Design."
+    },
+    {
+      "term": "Neol Davies",
+      "aliases": [],
+      "explain": "Guitarist and songwriter who founded the Selecter."
+    },
+    {
+      "term": "Gaps Hendrickson",
+      "aliases": [
+        "Arthur 'Gaps' Hendrickson"
+      ],
+      "explain": "Arthur Hendrickson, co-lead singer of the Selecter."
+    },
+    {
+      "term": "Too Much Pressure",
+      "aliases": [],
+      "explain": "The Selecter's debut album, released in February 1980."
+    },
+    {
+      "term": "'On My Radio'",
+      "aliases": [
+        "On My Radio"
+      ],
+      "explain": "The Selecter's first hit single as a full band."
+    },
+    {
+      "term": "Madness",
+      "aliases": [],
+      "explain": "Ska and pop band from Camden Town, London, named after a Prince Buster song, the most commercially lasting 2 Tone act."
+    },
+    {
+      "term": "'The Prince'",
+      "aliases": [
+        "The Prince"
+      ],
+      "explain": "Madness's first single, a tribute to Prince Buster released on 2 Tone."
+    },
+    {
+      "term": "One Step Beyond...",
+      "aliases": [],
+      "explain": "Madness's debut album, released by Stiff Records."
+    },
+    {
+      "term": "the Beat",
+      "aliases": [
+        "The Beat",
+        "the English Beat"
+      ],
+      "explain": "Birmingham band formed in 1978, mixing ska, pop, soul and punk; called the English Beat in North America."
+    },
+    {
+      "term": "Ranking Roger",
+      "aliases": [],
+      "explain": "Toasting vocalist of the Beat."
+    },
+    {
+      "term": "Dave Wakeling",
+      "aliases": [],
+      "explain": "Singer and guitarist of the Beat."
+    },
+    {
+      "term": "Saxa",
+      "aliases": [],
+      "explain": "Lionel Augustus Martin, the Beat's saxophonist, who had played with Prince Buster and Desmond Dekker in the 1960s."
+    },
+    {
+      "term": "'Tears of a Clown'",
+      "aliases": [
+        "Tears of a Clown"
+      ],
+      "explain": "The Beat's 2 Tone single, a cover of the Smokey Robinson and the Miracles hit."
+    },
+    {
+      "term": "I Just Can't Stop It",
+      "aliases": [],
+      "explain": "The Beat's 1980 debut album, which entered the UK chart at No. 3."
+    },
+    {
+      "term": "the Bodysnatchers",
+      "aliases": [
+        "The Bodysnatchers",
+        "Bodysnatchers"
+      ],
+      "explain": "Seven-piece all-woman 2 Tone band formed in London in 1979 by Nicky Summers."
+    },
+    {
+      "term": "Nicky Summers",
+      "aliases": [],
+      "explain": "Founder and bassist of the Bodysnatchers, who also played on 'The Boiler'."
+    },
+    {
+      "term": "Rhoda Dakar",
+      "aliases": [
+        "Dakar"
+      ],
+      "explain": "Singer of the Bodysnatchers and the Special A.K.A., voice of 'The Boiler'."
+    },
+    {
+      "term": "'Let's Do Rock Steady'",
+      "aliases": [
+        "Let's Do Rock Steady"
+      ],
+      "explain": "The Bodysnatchers' first single, which reached No. 22 in 1980."
+    },
+    {
+      "term": "the Belle Stars",
+      "aliases": [
+        "Belle Stars"
+      ],
+      "explain": "All-woman band formed by five former Bodysnatchers."
+    },
+    {
+      "term": "Bad Manners",
+      "aliases": [],
+      "explain": "London ska band of the period, featured in Dance Craze."
+    },
+    {
+      "term": "Dance Craze",
+      "aliases": [],
+      "explain": "Joe Massot's 1981 documentary of 2 Tone bands on tour."
+    },
+    {
+      "term": "Joe Massot",
+      "aliases": [],
+      "explain": "Director of Dance Craze."
+    },
+    {
+      "term": "'Ghost Town'",
+      "aliases": [
+        "Ghost Town"
+      ],
+      "explain": "The Specials' 1981 No. 1 about urban decay and unemployment, released during a summer of riots."
+    },
+    {
+      "term": "John Collins",
+      "aliases": [],
+      "explain": "Reggae producer who produced 'Ghost Town'."
+    },
+    {
+      "term": "Sly and Robbie",
+      "aliases": [],
+      "explain": "Jamaican drum-and-bass production duo whose sound Collins wanted for 'Ghost Town'."
+    },
+    {
+      "term": "1981 riots",
+      "aliases": [
+        "Brixton riots",
+        "Toxteth"
+      ],
+      "explain": "Riots in Brixton in April and in Toxteth, Handsworth, Chapeltown and Moss Side in July 1981, fuelled by police stop-and-search and inner-city poverty."
+    },
+    {
+      "term": "Scarman Report",
+      "aliases": [],
+      "explain": "The government inquiry into the 1981 riots, which warned about racial disadvantage."
+    },
+    {
+      "term": "Margaret Thatcher",
+      "aliases": [
+        "Thatcher"
+      ],
+      "explain": "British Conservative prime minister from May 1979."
+    },
+    {
+      "term": "Fun Boy Three",
+      "aliases": [],
+      "explain": "Pop group formed by Terry Hall, Neville Staple and Lynval Golding after leaving the Specials in 1981."
+    },
+    {
+      "term": "'The Boiler'",
+      "aliases": [
+        "The Boiler"
+      ],
+      "explain": "Rhoda with the Special A.K.A.'s 1982 single about date rape, little played on radio but a No. 35 hit."
+    },
+    {
+      "term": "Dave Marsh",
+      "aliases": [],
+      "explain": "American music critic who listed 'The Boiler' among the 1,001 greatest rock and soul singles."
+    },
+    {
+      "term": "In the Studio",
+      "aliases": [],
+      "explain": "The Special A.K.A.'s 1984 album."
+    },
+    {
+      "term": "'Free Nelson Mandela'",
+      "aliases": [
+        "Free Nelson Mandela",
+        "'Nelson Mandela'"
+      ],
+      "explain": "The Special A.K.A.'s 1984 anti-apartheid hit, officially titled 'Nelson Mandela', which reached No. 9 in the UK."
+    },
+    {
+      "term": "Nelson Mandela",
+      "aliases": [
+        "Mandela"
+      ],
+      "explain": "South African anti-apartheid leader imprisoned from 1962 to 1990."
+    },
+    {
+      "term": "apartheid",
+      "aliases": [
+        "anti-apartheid"
+      ],
+      "explain": "South Africa's system of legal racial segregation and white minority rule."
+    },
+    {
+      "term": "Stan Campbell",
+      "aliases": [],
+      "explain": "Lead singer of 'Free Nelson Mandela'."
+    },
+    {
+      "term": "Caron Wheeler",
+      "aliases": [],
+      "explain": "Session singer on 'Free Nelson Mandela', later with Soul II Soul."
+    },
+    {
+      "term": "Bob Marley",
+      "aliases": [],
+      "explain": "Jamaican reggae star who died on 11 May 1981."
+    },
+    {
+      "term": "ska punk",
+      "aliases": [
+        "third wave of ska"
+      ],
+      "explain": "The American third wave of ska in the late 1980s and 1990s, which grew out of 2 Tone."
+    },
+    {
+      "term": "美麗島事件",
+      "aliases": [
+        "Kaohsiung Incident"
+      ],
+      "explain": "The Kaohsiung Incident of 10 December 1979, when a human rights rally in Kaohsiung was suppressed and opposition leaders were arrested."
+    },
+    {
+      "term": "呂秀蓮",
+      "aliases": [],
+      "explain": "Taiwanese feminist and politician, one of the leaders arrested after the 美麗島事件."
+    },
+    {
+      "term": "校園民歌",
+      "aliases": [
+        "campus folk"
+      ],
+      "explain": "Taiwan's campus folk movement of the late 1970s and early 1980s."
+    }
+  ]
+}
