@@ -1,0 +1,983 @@
+{
+  "slug": "japanese-new-wave",
+  "date": "2026-12-02",
+  "subject": "film",
+  "related": [
+    "japanese-golden-age",
+    "french-new-wave",
+    "czechoslovak-new-wave",
+    "cinema-novo",
+    "new-german-cinema",
+    "iranian-new-wave",
+    "taiwan-new-cinema",
+    "hong-kong-new-wave",
+    "feminist-film-theory",
+    "pre-code-hollywood"
+  ],
+  "title": "The Japanese New Wave, 1956 to 1975",
+  "dek": "In 1958 Japanese cinemas sold more than a billion tickets, and the big studios ran the industry like factories. Within a few years a group of young assistant directors, most of them inside those same studios, were making films about delinquent teenagers, student protesters, prostitutes near American bases, Korean men on death row and gay hostesses in Shinjuku. Some were pushed out of their studios, some were fired, and most ended up making cheap films with a small independent distributor called the Art Theatre Guild. This lesson covers where the Japanese New Wave came from, the main directors and films, what it did with women on screen, how it ended, and what was happening in Paris, Prague, Seoul and Taipei at the same time.",
+  "era": "c. 1956 to 1975: from the 'sun tribe' youth films and the 1958 attendance peak, through the 1960 treaty protests and the independent films of the late 1960s, to the decline of the studios and the political violence of the early 1970s",
+  "reading_minutes": 20,
+  "honesty": "This lesson keeps to facts documented in the English Wikipedia articles on the Japanese New Wave and on the films and people named, and in standard histories such as David Desser's Eros Plus Massacre (1988) and Donald Richie's A Hundred Years of Japanese Film. Where sources disagree, for example on why Shochiku dropped its young directors, the lesson gives both views. There are no images today rather than risk pictures that do not match their captions.",
+  "timeline": [
+    {
+      "year": "1956",
+      "label": "The sun tribe",
+      "detail": "Season of the Sun and Crazed Fruit, both from novels by Shintarō Ishihara, start a wave of films about rich, bored, sexually open young people. The press calls them the taiyōzoku, or sun tribe."
+    },
+    {
+      "year": "1956",
+      "label": "Children Who Draw",
+      "detail": "Susumu Hani's short documentary about children drawing in class shows a loose, observational style that younger filmmakers find exciting."
+    },
+    {
+      "year": "1957",
+      "label": "Kisses",
+      "detail": "Yasuzō Masumura, who had studied film in Rome, makes his debut at Daiei with a fast, unsentimental youth romance. Nagisa Ōshima praises it in print as a break with the old Japanese cinema."
+    },
+    {
+      "year": "1958",
+      "label": "The peak year",
+      "detail": "Japanese cinemas sell about 1.13 billion tickets, the highest total in the country's history. Television spreads quickly after this, helped by the broadcast of the Crown Prince's wedding in April 1959."
+    },
+    {
+      "year": "1960",
+      "label": "Anpo and the Shochiku Nouvelle Vague",
+      "detail": "Mass protests against the renewed US–Japan Security Treaty fill the streets of Tokyo. Shochiku releases Ōshima's Cruel Story of Youth, Yoshishige Yoshida's Blood Is Dry and Masahiro Shinoda's Dry Lake, and the press names the young directors the Shochiku Nouvelle Vague."
+    },
+    {
+      "year": "1960",
+      "label": "Night and Fog in Japan pulled",
+      "detail": "Ōshima's film about the failures of the student left is withdrawn from cinemas within days, shortly after the Socialist Party leader Inejirō Asanuma is assassinated on 12 October. Ōshima leaves Shochiku the next year."
+    },
+    {
+      "year": "1961",
+      "label": "Pigs and Battleships; ATG founded",
+      "detail": "Shōhei Imamura's comedy about gangsters and pig-farming near the US Navy base at Yokosuka is released by Nikkatsu. The Art Theatre Guild is set up to distribute foreign art films and later becomes the main home of independent Japanese work."
+    },
+    {
+      "year": "1963",
+      "label": "The Insect Woman; She and He",
+      "detail": "Imamura follows one woman, Tome, across forty-five years of Japanese history. Sachiko Hidari stars in it and in Hani's She and He, and wins the Best Actress prize at the Berlin festival in 1964."
+    },
+    {
+      "year": "1964",
+      "label": "Woman in the Dunes",
+      "detail": "Hiroshi Teshigahara's film of Kōbō Abe's novel wins the Special Jury Prize at Cannes. The same year brings Shinoda's Pale Flower, Kaneto Shindō's Onibaba and Seijun Suzuki's Gate of Flesh."
+    },
+    {
+      "year": "1965",
+      "label": "Secrets Behind the Wall",
+      "detail": "Kōji Wakamatsu's low-budget 'pink film' is shown at the Berlin festival, and Japanese officials and newspapers call its selection a national embarrassment."
+    },
+    {
+      "year": "1967",
+      "label": "A Man Vanishes; Branded to Kill",
+      "detail": "Imamura blurs documentary and fiction in a film about a missing salaryman. Suzuki's absurd hit-man film so angers Nikkatsu's president that Suzuki is fired the next year."
+    },
+    {
+      "year": "1968",
+      "label": "Death by Hanging",
+      "detail": "Ōshima, now independent, makes a film with ATG about a young Korean man in Japan whose execution fails. Student unrest peaks across Japan's universities."
+    },
+    {
+      "year": "1969",
+      "label": "Eros + Massacre; Funeral Parade of Roses",
+      "detail": "Yoshida's film about the anarchist Sakae Ōsugi and the feminist Noe Itō, and Toshio Matsumoto's film about gay bars and drag queens in Shinjuku, both appear. Shinoda makes Double Suicide."
+    },
+    {
+      "year": "1971",
+      "label": "The Ceremony; Throw Away Your Books",
+      "detail": "Ōshima's ATG film about one family's weddings and funerals stands for postwar Japan. The poet and playwright Shūji Terayama makes his first feature."
+    },
+    {
+      "year": "1972",
+      "label": "Asama-Sansō",
+      "detail": "A televised ten-day siege of United Red Army members in a mountain lodge, and the discovery that the group had killed its own members, turns much of the public against the radical left that the New Wave had often filmed with sympathy."
+    },
+    {
+      "year": "1976",
+      "label": "In the Realm of the Senses",
+      "detail": "Ōshima makes his most famous film as a French co-production so that it can be processed abroad, a sign of how hard serious film-making in Japan had become."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Cruel Story of Youth (1960) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cruel_Story_of_Youth",
+      "note": "Ōshima's second feature and the film that made the Shochiku New Wave news. Watch how the camera stays close and restless, and how the couple's love story keeps turning into a story about money."
+    },
+    {
+      "title": "The Insect Woman (1963) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Insect_Woman",
+      "note": "Imamura's portrait of a woman who survives the countryside, the war, factory work and prostitution, told with almost no sentimentality. Sachiko Hidari's performance is the centre of the film."
+    },
+    {
+      "title": "Woman in the Dunes (1964) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Woman_in_the_Dunes",
+      "note": "Teshigahara's adaptation of Kōbō Abe, with music by Tōru Takemitsu. A good first film for anyone new to the movement because the story is simple and the images are unforgettable."
+    },
+    {
+      "title": "Pale Flower (1964) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pale_Flower",
+      "note": "Shinoda's cool, stylish yakuza film about a gangster and a young woman who gambles for thrills."
+    },
+    {
+      "title": "Branded to Kill (1967) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Branded_to_Kill",
+      "note": "The film that got Seijun Suzuki fired. A genre picture taken apart from the inside."
+    },
+    {
+      "title": "Eros + Massacre (1969) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eros_%2B_Massacre",
+      "note": "Yoshida's long, beautiful film about Noe Itō, Sakae Ōsugi and free love, intercut with students in 1969. Read it alongside the Seitō lesson."
+    },
+    {
+      "title": "Funeral Parade of Roses (1969) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Funeral_Parade_of_Roses",
+      "note": "Matsumoto's mix of fiction, documentary interviews and Greek tragedy set in Tokyo's gay bar world."
+    }
+  ],
+  "read": [
+    {
+      "title": "Wikipedia — Japanese New Wave",
+      "url": "https://en.wikipedia.org/wiki/Japanese_New_Wave",
+      "note": "A short overview with a long year-by-year list of films."
+    },
+    {
+      "title": "Wikipedia — Nagisa Ōshima",
+      "url": "https://en.wikipedia.org/wiki/Nagisa_%C5%8Cshima",
+      "note": "The movement's most political director and its sharpest writer about film."
+    },
+    {
+      "title": "Wikipedia — Shōhei Imamura",
+      "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dhei_Imamura",
+      "note": "From Ozu's assistant to two Palmes d'Or, with a lifelong interest in the people Japan's official story left out."
+    },
+    {
+      "title": "Wikipedia — Art Theatre Guild",
+      "url": "https://en.wikipedia.org/wiki/Art_Theatre_Guild",
+      "note": "How a small distributor became the producer of the most daring Japanese films of the late 1960s and 1970s."
+    },
+    {
+      "title": "Wikipedia — Anpo protests",
+      "url": "https://en.wikipedia.org/wiki/Anpo_protests",
+      "note": "The 1960 protest movement that shaped the first New Wave films."
+    },
+    {
+      "title": "Wikipedia — Seijun Suzuki",
+      "url": "https://en.wikipedia.org/wiki/Seijun_Suzuki",
+      "note": "The studio genre director whose firing became a cause for students and cinephiles."
+    }
+  ],
+  "fun_fact": {
+    "title": "The star of Funeral Parade of Roses later played Kurosawa's fool",
+    "text": "The lead role in Funeral Parade of Roses (1969), a young hostess named Eddie, was played by the singer and performer known simply as Peter, who was a teenager working in the Shinjuku club scene when Toshio Matsumoto cast him. Sixteen years later, Akira Kurosawa cast Peter as Kyōami, the king's fool, in Ran (1985). The same performer links the most underground film of the Japanese New Wave to one of the grandest films of the old master the New Wave directors had defined themselves against."
+  },
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "The studio factories and the golden age",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To understand the Japanese New Wave, start with how Japanese films were made in the 1950s. A handful of companies, mainly Shochiku, Toho, Daiei, Toei, Shintoho and Nikkatsu, owned the studios, employed the directors, actors and crews on long contracts, and owned many of the cinemas. Each studio had a recognisable style. Shochiku was known for gentle family dramas about ordinary households, the kind of film Yasujirō Ozu and Keisuke Kinoshita made there. Toei made samurai films, Nikkatsu made action films, and Daiei made prestige period films such as Kenji Mizoguchi's."
+        },
+        {
+          "type": "p",
+          "text": "This system produced what critics later called the golden age of Japanese cinema, covered in an earlier lesson: Rashomon (1950), Tokyo Story (1953), Ugetsu (1953) and Seven Samurai (1954). It was also hugely popular. In 1958 Japanese cinemas sold about 1.13 billion tickets, more than in any year before or since, and the studios together released hundreds of features a year."
+        },
+        {
+          "type": "p",
+          "text": "Directors in this system learned their trade as assistants, often for ten years or more, before they were allowed to direct. The young men who became the New Wave directors entered the studios as university graduates in the early and middle 1950s. Nagisa Ōshima joined Shochiku in 1954 after studying law at Kyoto University, where he had been active in student politics. Shōhei Imamura started at Shochiku as one of Ozu's assistants and then moved to Nikkatsu, where he assisted Yūzō Kawashima. By the end of the decade these assistants were impatient with the films they were helping to make. They thought the studio dramas were sentimental, that they treated Japanese people as victims of the war rather than participants in it, and that they ignored the new Japan of cities, money, American bases and angry students."
+        },
+        {
+          "type": "p",
+          "text": "Two kinds of film in the mid-1950s showed that something else was possible. The first was the taiyōzoku, or 'sun tribe', cycle of 1956, beginning with Season of the Sun and Crazed Fruit, both adapted from novels by the young writer Shintarō Ishihara. These films showed rich teenagers drinking, sailing and sleeping together with no interest in their parents' values, and they caused a moral panic. The second was Yasuzō Masumura's debut, Kisses (1957), made at Daiei. Masumura had studied at the Centro Sperimentale film school in Rome, and his film moved quickly and refused to be sentimental. Ōshima, still an assistant director and writing film criticism on the side, praised it as a sign that Japanese film could change."
+        }
+      ]
+    },
+    {
+      "id": "anpo",
+      "kicker": "Why then",
+      "title": "1960: treaty protests, television and the Shochiku Nouvelle Vague",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "By the late 1950s the studios were worried. Television was spreading fast, and many households bought sets to watch the wedding of Crown Prince Akihito and Michiko Shōda in April 1959. Audiences, especially young ones, were starting to leave. Shochiku's family dramas were losing ground to Nikkatsu's youth and action films. At the same time, the studios knew that the French New Wave had just made young, cheap films into international news, with François Truffaut's The 400 Blows (1959) and Jean-Luc Godard's Breathless (1960)."
+        },
+        {
+          "type": "p",
+          "text": "Shochiku's head, Shirō Kido, decided to let some of his young assistants direct cheap, modern films. In 1959 and 1960 Ōshima, Yoshishige Yoshida and Masahiro Shinoda all made their first features. Japanese journalists borrowed the French term and called them the Shochiku Nouvelle Vague, or Nūberu bāgu. The directors themselves, especially Ōshima and Yoshida, disliked the label and denied that they were a movement. Unlike the French critics who became directors, they were studio employees, and the wave began inside the system rather than outside it."
+        },
+        {
+          "type": "p",
+          "text": "The year 1960 was also the year of the Anpo protests. Anpo is the Japanese short name for the US–Japan Security Treaty, which allowed American forces to remain in Japan. When Prime Minister Nobusuke Kishi forced its renewal through the Diet, hundreds of thousands of students, workers and ordinary citizens marched in Tokyo over several months. On 15 June 1960 a Tokyo University student, Michiko Kanba, was killed during a clash at the Diet building. The treaty took effect anyway, Kishi resigned, and many young people who had joined the movement were left angry and disillusioned. These feelings run through the first New Wave films."
+        },
+        {
+          "type": "p",
+          "text": "Ōshima made three films in 1960. Cruel Story of Youth follows a teenage girl and a student who run a scam in which she lets men pick her up and he then threatens and robs them. Their love story is really about money and power, and the camera stays close and restless. The Sun's Burial is set among gangs and blood-sellers in the Osaka slums. Night and Fog in Japan, the most radical, is set at a wedding where former student activists argue bitterly about the failures of the left, filmed in long takes with actors who sometimes forget their lines. Shochiku withdrew it from cinemas within days. The withdrawal came shortly after the Socialist Party leader Inejirō Asanuma was stabbed to death on stage by a young right-wing extremist on 12 October 1960, and Ōshima believed the studio had used the killing as an excuse. He left Shochiku in 1961 and set up his own company, Sōzōsha."
+        },
+        {
+          "type": "p",
+          "text": "Historians disagree about why Shochiku gave up on its young directors so quickly. The scholar Alexander Jacoby points to poor box office. The critic Donald Richie pointed to the political content of Ōshima's work. Both may be true. Either way, by the mid-1960s Ōshima, Yoshida and Shinoda had all left Shochiku and were working independently."
+        },
+        {
+          "type": "question",
+          "text": "The New Wave began when a studio hoped that young, cheap, shocking films might win back an audience it was losing to television. Think of a company today, in advertising or media, that hands a small budget to young creatives to look fresh. When does that kind of experiment produce real change, and when is it only a way of borrowing the look of rebellion?"
+        }
+      ]
+    },
+    {
+      "id": "directors",
+      "kicker": "Deep dive",
+      "title": "The main directors and what each was after",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Japanese New Wave is better understood as a group of strong individual directors than as a single style. Here are the most important, with the films to start with."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nagisa Ōshima (1932–2013). The most political and the most theoretical. He made films about how ordinary Japanese people take part in state violence and prejudice. Death by Hanging (1968) is based on the Komatsugawa incident of 1958, in which a young Korean man in Japan, Ri Chin'u, was convicted of murder and later executed. In the film the hanging fails, and the officials have to convince the dazed man that he is the criminal so they can hang him again. Diary of a Shinjuku Thief (1969) mixes fiction with real people from Tokyo's underground theatre. The Ceremony (1971) tells the history of postwar Japan through the weddings and funerals of one powerful family.",
+            "Shōhei Imamura (1926–2006). He said he was interested in 'the lower part of the human body and the lower part of the social structure'. His films are about farmers, prostitutes, petty gangsters and survivors rather than samurai or salarymen. Pigs and Battleships (1961) is a wild comedy about gangsters raising pigs on food scraps from the US Navy base at Yokosuka. The Insect Woman (1963) and Intentions of Murder (1964) centre on tough, unglamorous women. A Man Vanishes (1967) begins as a documentary about a missing man and ends by showing the film's own set. Imamura later won the Palme d'Or twice, for The Ballad of Narayama (1983) and The Eel (1997).",
+            "Yoshishige Yoshida (1933–2022). The most formally elegant, an admirer of Michelangelo Antonioni and Ingmar Bergman. Many of his films starred his wife, Mariko Okada. Eros + Massacre (1969) is his best-known work and is discussed in the next section.",
+            "Masahiro Shinoda. A director of beautiful, carefully composed films about fate and obsession. Pale Flower (1964) is a cool yakuza film about a gangster and a young woman addicted to gambling. Double Suicide (1969), from a puppet play by Chikamatsu Monzaemon, keeps the black-clad stagehands of puppet theatre visible on screen. Shima Iwashita, his wife, starred in both.",
+            "Hiroshi Teshigahara (1927–2001). The son of the founder of the Sōgetsu school of flower arranging, he came from the avant-garde art world rather than the studios. His three films of novels by Kōbō Abe, Pitfall (1962), Woman in the Dunes (1964) and The Face of Another (1966), all with music by Tōru Takemitsu, are about people trapped or losing their identities. Woman in the Dunes won the Special Jury Prize at Cannes in 1964, and Teshigahara was nominated for the Academy Award for Best Director.",
+            "Susumu Hani. A documentary maker who worked almost entirely outside the studios, using non-actors and improvisation. Bad Boys (1961) was made with real boys from a reform school. She and He (1963) follows a housewife in a new apartment block who befriends a ragpicker.",
+            "Seijun Suzuki (1923–2017). Not an art-film director at all, but a Nikkatsu contract director of cheap yakuza and action films who grew bored with the scripts and filled them with strange colours, jumps and jokes. Tokyo Drifter (1966) and Branded to Kill (1967) are the best known. Nikkatsu's president, Kyūsaku Hori, called Branded to Kill incomprehensible, and Suzuki was fired in 1968. Students and film clubs protested, Suzuki sued the studio and settled in 1971, but he did not direct another feature for about ten years.",
+            "Yasuzō Masumura (1924–1986) and Kaneto Shindō (1912–2012). Both are often called forerunners. Masumura made sharp, energetic films at Daiei, many starring Ayako Wakao as women who act on their own desire, such as A Wife Confesses (1961) and Red Angel (1966). Shindō made The Naked Island (1960), a film with no dialogue about a family farming a dry island, and Onibaba (1964).",
+            "Toshio Matsumoto, Shūji Terayama and Kōji Wakamatsu. These three belong to the late, most underground phase. Matsumoto made Funeral Parade of Roses (1969). Terayama, a poet and the head of the theatre group Tenjō Sajiki, made Throw Away Your Books, Rally in the Streets (1971). Wakamatsu worked in the low-budget erotic 'pink film' industry and used it to make violent political films such as Go, Go Second Time Virgin (1969)."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Several of these directors were married to their leading actresses, and many of the best roles in the movement went to the same few women: Sachiko Hidari with Hani, Mariko Okada with Yoshida, Shima Iwashita with Shinoda, and Ayako Wakao with Masumura. This helped the films create unusually rich female characters, but it also meant that the women's creative work was usually credited to their husbands."
+        }
+      ]
+    },
+    {
+      "id": "women",
+      "kicker": "Deep dive",
+      "title": "Women, sex and the body in the New Wave",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sex was everywhere in the Japanese New Wave, and the directors saw it as political. In postwar Japan the official story was about family, hard work and economic recovery. The New Wave directors used sex to show what that story left out: money, power, violence, and people the respectable world did not want to see."
+        },
+        {
+          "type": "p",
+          "text": "Imamura's The Insect Woman (1963) is the clearest example. It follows Tome, played by Sachiko Hidari, from her birth in a poor village in 1918 through the war, factory work, a job as a maid, prostitution and finally running her own call-girl business, where she exploits younger women in the same way she was exploited. The film never asks the audience to pity her. Tome is selfish, stubborn and practical, and she survives. Hidari won the Best Actress prize at the 1964 Berlin International Film Festival for this film and Hani's She and He. In 1977 she directed a feature of her own, The Far Road, about a railway worker's family, one of very few films directed by a Japanese woman in that decade. Before her, the actress Kinuyo Tanaka had directed six films between 1953 and 1962, and Tazuko Sakane had directed in the 1930s, but the New Wave itself was entirely made by men."
+        },
+        {
+          "type": "p",
+          "text": "Yoshida's Eros + Massacre (1969) links the New Wave to an earlier lesson on Seitō, the Bluestocking magazine. Its historical story follows the anarchist Sakae Ōsugi and the three women in his life at the time: his wife, Yasuko Hori, the journalist Ichiko Kamichika, and Noe Itō, the young editor of Seitō. Ōsugi preached free love, the idea that people should be able to love several partners equally and without possession. In 1916 Kamichika stabbed him at a teahouse in Hayama, in what became known as the Hikage teahouse incident. In 1923, after the Great Kantō Earthquake, Ōsugi and Itō were murdered by military police under Lieutenant Masahiko Amakasu. Yoshida cuts between this story and two students in 1969 who are trying to live out their own ideas of sexual freedom. The film asks whether the women in free-love arrangements were really free, or whether the theory mainly served the man at the centre."
+        },
+        {
+          "type": "p",
+          "text": "Masumura's films with Ayako Wakao gave Japanese cinema some of its strongest portraits of women's desire. In A Wife Confesses (1961) Wakao plays a widow on trial after her husband dies in a climbing accident, and the courtroom tries to decide whether her love for another man made her a murderer. In Seisaku's Wife (1965) a village woman blinds her husband so that he cannot be sent back to the war. Critics still argue whether these films are feminist or simply fascinated by women as dangerous objects."
+        },
+        {
+          "type": "p",
+          "text": "Matsumoto's Funeral Parade of Roses (1969) is one of the first Japanese feature films centred on gay and gender-nonconforming people. It is set in the gay bars of Shinjuku, mixes its fictional story with interviews with real hostesses, and turns the story of Oedipus into a tale of a young hostess and the bar owner. It is often said to have influenced Stanley Kubrick's A Clockwork Orange, though the evidence for this is mostly visual similarity."
+        },
+        {
+          "type": "question",
+          "text": "The New Wave directors believed that showing sex frankly was a way of telling the truth about society. Many of their films are about women who are exploited, and many were also sold to audiences partly on their nudity. Using the male gaze idea from the feminist film theory lesson, pick one of these films and ask: whose desire does the camera follow, and does the film let the woman look back?"
+        }
+      ]
+    },
+    {
+      "id": "independent",
+      "kicker": "The break",
+      "title": "ATG, pink films and the late 1960s",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Once the young directors left the studios, they needed money and cinemas. The answer turned out to be the Art Theatre Guild, or ATG. It was set up in 1961, with backing from Toho, to run a small chain of art-house cinemas showing foreign films. In the late 1960s it began co-producing Japanese films on very small budgets, often around ten million yen each, sharing the cost with the director's own company. This system paid for Ōshima's Death by Hanging and The Ceremony, Matsumoto's Funeral Parade of Roses, Yoshida's Eros + Massacre and Shinoda's Double Suicide. Low budgets forced the directors to shoot quickly, use small casts and few sets, and rely on ideas rather than spectacle."
+        },
+        {
+          "type": "p",
+          "text": "The other low-budget route was the pink film, the Japanese industry of cheap erotic features that grew fast in the 1960s as the big studios declined. Pink films had to include a certain number of sex scenes, but otherwise directors could do almost anything. Kōji Wakamatsu used this freedom to make violent, angry political films. When his Secrets Behind the Wall (1965) was shown at the Berlin festival, Japanese officials and newspapers complained that a sex film was representing the country abroad. Later, the screenwriter and director Masao Adachi worked with Wakamatsu and then left Japan to join the Japanese Red Army in the Middle East."
+        },
+        {
+          "type": "p",
+          "text": "Documentary also became part of the movement. Shinsuke Ogawa and his collective lived for years among the farmers resisting the building of Narita airport at Sanrizuka and filmed their struggle in a long series starting with Summer in Narita (1968). Imamura's History of Postwar Japan as Told by a Bar Hostess (1970) let a woman who worked in bars around the US bases tell the story of the occupation and the Korean and Vietnam wars from her own point of view."
+        },
+        {
+          "type": "p",
+          "text": "By 1968 and 1969 Japan's universities were in revolt. Students occupied campuses, including Tokyo University's Yasuda Auditorium, which riot police retook in January 1969. Shinjuku, with its bookshops, jazz cafés, underground theatres and late-night crowds, became the centre of the counterculture, and it appears again and again in late New Wave films. Ōshima's Diary of a Shinjuku Thief (1969) was filmed partly in the Kinokuniya bookshop and features Jūrō Kara's Situation Theatre troupe."
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "kicker": "Elsewhere",
+      "title": "What was happening in Paris, Prague, São Paulo, Seoul, Hong Kong and Taipei",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Japanese New Wave was one of several new cinemas that appeared around the world between the late 1950s and the early 1970s, most of them covered in earlier lessons."
+        },
+        {
+          "type": "list",
+          "items": [
+            "France. The French New Wave began with The 400 Blows (1959) and Breathless (1960). Its directors came from film criticism, especially the magazine Cahiers du cinéma, rather than from the studios. Japanese journalists borrowed the French name, but the Japanese directors were more openly political and more concerned with their own country's recent history.",
+            "Czechoslovakia. The Czechoslovak New Wave flourished from about 1963 until the Soviet-led invasion of August 1968. Like the Japanese directors, the Czech and Slovak filmmakers worked inside a state film system and used irony and absurdity to criticise their society, and like them they lost their freedom when politics changed.",
+            "Brazil. Cinema Novo, led by Glauber Rocha and Nelson Pereira dos Santos, made films about hunger and poverty with small crews and natural light. After the military coup of 1964 and especially after 1968, censorship pushed its directors towards allegory, as Japanese independent directors were pushed towards ATG.",
+            "South Korea. Kim Ki-young's The Housemaid (1960), about a family destroyed by a maid who seduces the father, shares the New Wave's interest in sex, class and new apartment-style middle-class life. Under Park Chung-hee's government from 1961, however, Korean cinema faced strict censorship and quotas.",
+            "Hong Kong. In the 1960s the Shaw Brothers studio built Movietown and made colourful Mandarin-language musicals, martial arts and swordplay films. It worked very much like a Japanese studio of the 1950s and even hired Japanese directors and cinematographers.",
+            "Taiwan. Taiwan was under martial law, and the government-owned Central Motion Picture Corporation launched its 'healthy realism' (健康寫實) policy in 1963 under its manager 龔弘. Films such as Oyster Girl (蚵女, 1964) and Beautiful Duckling (養鴨人家, 1965), directed by 李行 and 李嘉, showed hard-working, cheerful rural families: the kind of hopeful national story the Japanese New Wave was attacking. Taiwanese-language films (台語片), many influenced by Japanese studio genres, were also at their peak in the early 1960s. Taiwan's own new wave would not come until Taiwan New Cinema in 1982."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The comparison shows a common pattern. Where young directors could get cheap equipment, access to festivals and a little space from censors, new cinemas appeared. Where governments tightened control, as in Prague after 1968, Brazil after 1968, or Taiwan and Korea throughout the period, those cinemas were stopped or never started. Japan's problem was different: its directors were free to say almost anything, but the money to make films was disappearing."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "How it ended and what it left behind",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "By the early 1970s the Japanese New Wave was coming apart. The studios were in serious decline because of television. Daiei went bankrupt in 1971, and the same year Nikkatsu turned almost entirely to its own soft-core 'Roman Porno' films to survive. ATG's money was limited, and finding investors outside the studios became harder each year."
+        },
+        {
+          "type": "p",
+          "text": "Politics changed too. In February 1972 members of the United Red Army held police off for ten days at the Asama-Sansō mountain lodge, on live television. Afterwards the public learned that the group had tortured and killed twelve of its own members over the previous months. For many Japanese people this ended any sympathy for the radical left, and the political mood that had fed films like Night and Fog in Japan and Eros + Massacre was gone."
+        },
+        {
+          "type": "p",
+          "text": "The directors went in different directions. Ōshima looked for money abroad and made In the Realm of the Senses (1976), about the real case of Sada Abe, who strangled her lover in 1936, as a French co-production so the film could be processed in France and escape Japanese censorship. He later made Merry Christmas, Mr. Lawrence (1983) with David Bowie and Ryuichi Sakamoto. Imamura spent much of the 1970s making television documentaries, including Karayuki-san, the Making of a Prostitute (1973), about Japanese women who were sent to work in brothels in Southeast Asia, then returned to features and won his two Palmes d'Or. Hani also moved to television. Shinoda made polished adaptations of classic literature. Yoshida made Coup d'État (1973) and then did not direct another feature for about fifteen years."
+        },
+        {
+          "type": "p",
+          "text": "The movement's influence is wide. It showed that Japanese film could look honestly at the war, the American occupation, Korean and other minorities in Japan, women's work and sexuality, and queer life. Its mix of documentary and fiction, seen in A Man Vanishes and Funeral Parade of Roses, anticipated much later independent film. Seijun Suzuki's flamboyant genre films became favourites of directors such as Quentin Tarantino and Jim Jarmusch, whose Ghost Dog (1999) borrows from Branded to Kill."
+        },
+        {
+          "type": "question",
+          "text": "The New Wave directors began inside the big studios, broke away, and survived for a few years on tiny budgets from a small independent company before the money ran out. Cool Dairy is also a small project trying to show a different set of values from the big companies around it. What can a small, independent project do that a large one cannot, and what does it need in order to last longer than a few years?"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Japanese New Wave",
+      "aliases": [
+        "Nūberu bāgu",
+        "Shochiku Nouvelle Vague",
+        "Shochiku New Wave"
+      ],
+      "explain": "A loose group of Japanese directors and films from the late 1950s to the mid-1970s that broke with studio style and treated politics, sex and social outsiders frankly."
+    },
+    {
+      "term": "Shochiku",
+      "explain": "A major Japanese film studio, home of Ozu's family dramas, which briefly promoted Ōshima, Yoshida and Shinoda around 1960."
+    },
+    {
+      "term": "Nikkatsu",
+      "explain": "A Japanese studio known in the 1950s and 1960s for youth and action films; it employed Imamura and Seijun Suzuki and turned to Roman Porno in 1971."
+    },
+    {
+      "term": "Daiei",
+      "explain": "A Japanese studio that made prestige period films and Masumura's films; it went bankrupt in 1971."
+    },
+    {
+      "term": "Toho",
+      "explain": "A major Japanese studio that helped found the Art Theatre Guild in 1961."
+    },
+    {
+      "term": "Art Theatre Guild",
+      "aliases": [
+        "ATG"
+      ],
+      "explain": "A small distributor founded in 1961 that later co-produced many of the most daring independent Japanese films on low budgets."
+    },
+    {
+      "term": "pink film",
+      "aliases": [
+        "pink films"
+      ],
+      "explain": "Low-budget Japanese erotic features that grew in the 1960s; some directors used their freedom for political films."
+    },
+    {
+      "term": "Roman Porno",
+      "explain": "Nikkatsu's line of soft-core films, begun in 1971 to keep the studio alive."
+    },
+    {
+      "term": "taiyōzoku",
+      "aliases": [
+        "sun tribe"
+      ],
+      "explain": "The 'sun tribe': rich, rebellious youth in 1956 novels and films such as Season of the Sun and Crazed Fruit."
+    },
+    {
+      "term": "Anpo protests",
+      "aliases": [
+        "Anpo"
+      ],
+      "explain": "Mass protests in 1959 and 1960 against the renewed US–Japan Security Treaty."
+    },
+    {
+      "term": "US–Japan Security Treaty",
+      "explain": "The treaty allowing American forces to remain in Japan, renewed in 1960 despite mass protests."
+    },
+    {
+      "term": "golden age of Japanese cinema",
+      "aliases": [
+        "golden age"
+      ],
+      "explain": "The 1950s period of Kurosawa, Ozu and Mizoguchi, covered in an earlier lesson."
+    },
+    {
+      "term": "Nagisa Ōshima",
+      "aliases": [
+        "Ōshima"
+      ],
+      "explain": "Japanese director (1932–2013), the most political figure of the New Wave; Cruel Story of Youth, Death by Hanging, The Ceremony, In the Realm of the Senses."
+    },
+    {
+      "term": "Shōhei Imamura",
+      "aliases": [
+        "Imamura"
+      ],
+      "explain": "Japanese director (1926–2006) of films about the lower edges of society; Pigs and Battleships, The Insect Woman; two Palmes d'Or."
+    },
+    {
+      "term": "Yoshishige Yoshida",
+      "aliases": [
+        "Yoshida",
+        "Kijū Yoshida"
+      ],
+      "explain": "Japanese director (1933–2022), also known as Kijū Yoshida; Eros + Massacre."
+    },
+    {
+      "term": "Masahiro Shinoda",
+      "aliases": [
+        "Shinoda"
+      ],
+      "explain": "Japanese director of Pale Flower and Double Suicide, who began at Shochiku."
+    },
+    {
+      "term": "Hiroshi Teshigahara",
+      "aliases": [
+        "Teshigahara"
+      ],
+      "explain": "Japanese director (1927–2001) from the avant-garde art world; Woman in the Dunes."
+    },
+    {
+      "term": "Susumu Hani",
+      "aliases": [
+        "Hani"
+      ],
+      "explain": "Japanese documentary and feature director who used non-actors and improvisation; Bad Boys, She and He."
+    },
+    {
+      "term": "Seijun Suzuki",
+      "aliases": [
+        "Suzuki"
+      ],
+      "explain": "Nikkatsu genre director (1923–2017) fired in 1968 after Branded to Kill."
+    },
+    {
+      "term": "Yasuzō Masumura",
+      "aliases": [
+        "Masumura"
+      ],
+      "explain": "Daiei director (1924–1986) whose debut Kisses is seen as a forerunner of the New Wave."
+    },
+    {
+      "term": "Kaneto Shindō",
+      "aliases": [
+        "Shindō"
+      ],
+      "explain": "Japanese director and screenwriter (1912–2012); The Naked Island, Onibaba."
+    },
+    {
+      "term": "Toshio Matsumoto",
+      "aliases": [
+        "Matsumoto"
+      ],
+      "explain": "Japanese experimental filmmaker; Funeral Parade of Roses."
+    },
+    {
+      "term": "Shūji Terayama",
+      "aliases": [
+        "Terayama"
+      ],
+      "explain": "Poet, playwright and director, head of the theatre group Tenjō Sajiki."
+    },
+    {
+      "term": "Kōji Wakamatsu",
+      "aliases": [
+        "Wakamatsu"
+      ],
+      "explain": "Pink-film director who made violent political films; Secrets Behind the Wall, Go, Go Second Time Virgin."
+    },
+    {
+      "term": "Masao Adachi",
+      "explain": "Screenwriter and director who worked with Wakamatsu and later joined the Japanese Red Army abroad."
+    },
+    {
+      "term": "Shinsuke Ogawa",
+      "explain": "Documentary maker whose collective filmed the farmers' fight against Narita airport at Sanrizuka."
+    },
+    {
+      "term": "Yūzō Kawashima",
+      "explain": "Studio director whom Imamura assisted at Nikkatsu."
+    },
+    {
+      "term": "Yasujirō Ozu",
+      "aliases": [
+        "Ozu"
+      ],
+      "explain": "Shochiku director of quiet family dramas such as Tokyo Story; Imamura was once his assistant."
+    },
+    {
+      "term": "Keisuke Kinoshita",
+      "explain": "Shochiku director of popular dramas in the 1950s."
+    },
+    {
+      "term": "Kenji Mizoguchi",
+      "aliases": [
+        "Mizoguchi"
+      ],
+      "explain": "Golden-age director of Ugetsu, known for films about women's suffering."
+    },
+    {
+      "term": "Akira Kurosawa",
+      "aliases": [
+        "Kurosawa"
+      ],
+      "explain": "Golden-age director of Rashomon, Seven Samurai and Ran."
+    },
+    {
+      "term": "Shirō Kido",
+      "aliases": [
+        "Kido"
+      ],
+      "explain": "Head of Shochiku who let young assistants direct cheap films around 1960."
+    },
+    {
+      "term": "Kyūsaku Hori",
+      "explain": "Nikkatsu president who called Branded to Kill incomprehensible and fired Suzuki."
+    },
+    {
+      "term": "Shintarō Ishihara",
+      "explain": "Writer whose novel Season of the Sun started the sun-tribe craze; later governor of Tokyo."
+    },
+    {
+      "term": "Kōbō Abe",
+      "explain": "Novelist of Woman in the Dunes; Teshigahara filmed three of his books."
+    },
+    {
+      "term": "Tōru Takemitsu",
+      "explain": "Composer who scored Teshigahara's Abe films and many New Wave films."
+    },
+    {
+      "term": "Chikamatsu Monzaemon",
+      "explain": "Edo-period playwright whose puppet play became Shinoda's Double Suicide."
+    },
+    {
+      "term": "Sachiko Hidari",
+      "aliases": [
+        "Hidari"
+      ],
+      "explain": "Actress who won Best Actress at Berlin in 1964 for The Insect Woman and She and He, and directed The Far Road (1977)."
+    },
+    {
+      "term": "Mariko Okada",
+      "explain": "Actress and Yoshida's wife, star of Eros + Massacre."
+    },
+    {
+      "term": "Shima Iwashita",
+      "explain": "Actress and Shinoda's wife, star of Pale Flower and Double Suicide."
+    },
+    {
+      "term": "Ayako Wakao",
+      "explain": "Daiei star of Masumura's films about women's desire."
+    },
+    {
+      "term": "Kinuyo Tanaka",
+      "explain": "Star actress who directed six films between 1953 and 1962."
+    },
+    {
+      "term": "Tazuko Sakane",
+      "explain": "The first woman to direct a feature film in Japan, in the 1930s."
+    },
+    {
+      "term": "Peter",
+      "explain": "Performer who starred in Funeral Parade of Roses and later played the fool Kyōami in Kurosawa's Ran."
+    },
+    {
+      "term": "Jūrō Kara",
+      "explain": "Playwright whose Situation Theatre troupe appears in Diary of a Shinjuku Thief."
+    },
+    {
+      "term": "Sakae Ōsugi",
+      "aliases": [
+        "Ōsugi"
+      ],
+      "explain": "Anarchist who preached free love; murdered with Noe Itō in 1923."
+    },
+    {
+      "term": "Noe Itō",
+      "aliases": [
+        "Itō"
+      ],
+      "explain": "Feminist writer and the last editor of Seitō, murdered with Ōsugi in 1923."
+    },
+    {
+      "term": "Ichiko Kamichika",
+      "explain": "Journalist who stabbed Ōsugi in the 1916 Hikage teahouse incident; later a Diet member."
+    },
+    {
+      "term": "Yasuko Hori",
+      "explain": "Sakae Ōsugi's wife."
+    },
+    {
+      "term": "Masahiko Amakasu",
+      "explain": "Military police lieutenant held responsible for the murders of Ōsugi and Itō in 1923."
+    },
+    {
+      "term": "Hikage teahouse incident",
+      "explain": "The 1916 stabbing of Sakae Ōsugi by Ichiko Kamichika at a teahouse in Hayama."
+    },
+    {
+      "term": "Seitō",
+      "aliases": [
+        "Bluestocking"
+      ],
+      "explain": "The Bluestocking magazine (1911–1916), Japan's first feminist literary magazine, covered in an earlier lesson."
+    },
+    {
+      "term": "free love",
+      "explain": "The idea that people should be free to love without marriage or possession."
+    },
+    {
+      "term": "Komatsugawa incident",
+      "explain": "A 1958 murder case for which a young Korean man in Japan, Ri Chin'u, was executed; the basis of Death by Hanging."
+    },
+    {
+      "term": "Ri Chin'u",
+      "explain": "Young Korean man in Japan executed for the Komatsugawa murders."
+    },
+    {
+      "term": "Inejirō Asanuma",
+      "explain": "Socialist Party leader assassinated on 12 October 1960."
+    },
+    {
+      "term": "Nobusuke Kishi",
+      "explain": "Prime minister who forced the 1960 treaty renewal and then resigned."
+    },
+    {
+      "term": "Michiko Kanba",
+      "explain": "Tokyo University student killed during the Anpo protests on 15 June 1960."
+    },
+    {
+      "term": "Asama-Sansō incident",
+      "explain": "The televised ten-day siege of United Red Army members in a mountain lodge in February 1972."
+    },
+    {
+      "term": "United Red Army",
+      "explain": "Japanese radical group that killed twelve of its own members before the Asama-Sansō siege."
+    },
+    {
+      "term": "Sada Abe",
+      "explain": "Woman who strangled her lover in 1936; subject of In the Realm of the Senses."
+    },
+    {
+      "term": "Sōzōsha",
+      "explain": "Ōshima's independent production company, founded in 1961."
+    },
+    {
+      "term": "Sanrizuka",
+      "explain": "Area where farmers resisted the building of Narita airport, filmed by Ogawa's collective."
+    },
+    {
+      "term": "healthy realism",
+      "aliases": [
+        "健康寫實"
+      ],
+      "explain": "Taiwan's 1960s government film policy (健康寫實) of cheerful, hard-working rural stories."
+    },
+    {
+      "term": "Central Motion Picture Corporation",
+      "explain": "Taiwan's government-owned studio that launched healthy realism in 1963."
+    },
+    {
+      "term": "龔弘",
+      "explain": "Manager of Taiwan's Central Motion Picture Corporation who launched healthy realism."
+    },
+    {
+      "term": "李行",
+      "explain": "Taiwanese director of healthy-realist films such as Beautiful Duckling."
+    },
+    {
+      "term": "李嘉",
+      "explain": "Taiwanese director who co-directed Oyster Girl."
+    },
+    {
+      "term": "Taiwanese-language films",
+      "aliases": [
+        "台語片"
+      ],
+      "explain": "Films in Taiwanese Hokkien (台語片), at their peak in the early 1960s."
+    },
+    {
+      "term": "Shaw Brothers",
+      "explain": "Hong Kong studio that built Movietown and made Mandarin musicals and martial arts films in the 1960s."
+    },
+    {
+      "term": "Kim Ki-young",
+      "explain": "South Korean director of The Housemaid (1960)."
+    },
+    {
+      "term": "Glauber Rocha",
+      "explain": "Leading director of Brazil's Cinema Novo."
+    },
+    {
+      "term": "Cahiers du cinéma",
+      "explain": "French film magazine whose critics became the French New Wave directors."
+    },
+    {
+      "term": "François Truffaut",
+      "explain": "French New Wave director of The 400 Blows."
+    },
+    {
+      "term": "Jean-Luc Godard",
+      "explain": "French New Wave director of Breathless."
+    },
+    {
+      "term": "Michelangelo Antonioni",
+      "explain": "Italian director admired by Yoshida."
+    },
+    {
+      "term": "Ingmar Bergman",
+      "explain": "Swedish director admired by Yoshida."
+    },
+    {
+      "term": "Stanley Kubrick",
+      "explain": "Director of A Clockwork Orange, said to have been influenced by Funeral Parade of Roses."
+    },
+    {
+      "term": "Quentin Tarantino",
+      "explain": "American director who admires Seijun Suzuki."
+    },
+    {
+      "term": "Jim Jarmusch",
+      "explain": "American director whose Ghost Dog borrows from Branded to Kill."
+    },
+    {
+      "term": "male gaze",
+      "explain": "Laura Mulvey's idea that classic cinema shapes the viewer's look as a man looking at a woman, from the feminist film theory lesson."
+    },
+    {
+      "term": "Crazed Fruit",
+      "explain": "1956 sun-tribe film from a Shintarō Ishihara story."
+    },
+    {
+      "term": "Season of the Sun",
+      "explain": "1956 film of Ishihara's prize-winning novel that started the sun-tribe cycle."
+    },
+    {
+      "term": "Children Who Draw",
+      "explain": "Susumu Hani's 1956 documentary short about children drawing in class."
+    },
+    {
+      "term": "Kisses",
+      "explain": "Yasuzō Masumura's 1957 debut, a forerunner of the New Wave."
+    },
+    {
+      "term": "Cruel Story of Youth",
+      "explain": "Ōshima's 1960 film about a young couple running a scam."
+    },
+    {
+      "term": "The Sun's Burial",
+      "explain": "Ōshima's 1960 film set among Osaka slum gangs."
+    },
+    {
+      "term": "Night and Fog in Japan",
+      "explain": "Ōshima's 1960 film about the failures of the student left, pulled by Shochiku within days."
+    },
+    {
+      "term": "Blood Is Dry",
+      "explain": "Yoshida's 1960 debut feature."
+    },
+    {
+      "term": "Dry Lake",
+      "explain": "Shinoda's 1960 film."
+    },
+    {
+      "term": "Pigs and Battleships",
+      "explain": "Imamura's 1961 comedy set near the US Navy base at Yokosuka."
+    },
+    {
+      "term": "Bad Boys",
+      "explain": "Hani's 1961 film made with boys from a reform school."
+    },
+    {
+      "term": "The Naked Island",
+      "explain": "Shindō's 1960 film without dialogue about a farming family."
+    },
+    {
+      "term": "Pitfall",
+      "explain": "Teshigahara's 1962 film of a Kōbō Abe story."
+    },
+    {
+      "term": "The Insect Woman",
+      "explain": "Imamura's 1963 film following a woman named Tome from 1918 to the 1960s."
+    },
+    {
+      "term": "She and He",
+      "explain": "Hani's 1963 film about a housewife and a ragpicker."
+    },
+    {
+      "term": "Intentions of Murder",
+      "explain": "Imamura's 1964 film about a downtrodden wife."
+    },
+    {
+      "term": "Woman in the Dunes",
+      "explain": "Teshigahara's 1964 film of Kōbō Abe's novel; Special Jury Prize at Cannes."
+    },
+    {
+      "term": "Pale Flower",
+      "explain": "Shinoda's 1964 yakuza film."
+    },
+    {
+      "term": "Onibaba",
+      "explain": "Shindō's 1964 film about two women surviving in wartime reeds."
+    },
+    {
+      "term": "Gate of Flesh",
+      "explain": "Suzuki's 1964 film about prostitutes in postwar Tokyo."
+    },
+    {
+      "term": "Secrets Behind the Wall",
+      "explain": "Wakamatsu's 1965 pink film whose Berlin screening caused a scandal in Japan."
+    },
+    {
+      "term": "The Face of Another",
+      "explain": "Teshigahara's 1966 film of Kōbō Abe's novel."
+    },
+    {
+      "term": "Tokyo Drifter",
+      "explain": "Suzuki's 1966 colour yakuza film."
+    },
+    {
+      "term": "A Man Vanishes",
+      "explain": "Imamura's 1967 film mixing documentary and fiction."
+    },
+    {
+      "term": "Branded to Kill",
+      "explain": "Suzuki's 1967 hit-man film that led to his firing."
+    },
+    {
+      "term": "Death by Hanging",
+      "explain": "Ōshima's 1968 film about a failed execution of a Korean man in Japan."
+    },
+    {
+      "term": "Diary of a Shinjuku Thief",
+      "explain": "Ōshima's 1969 film shot in and around Shinjuku."
+    },
+    {
+      "term": "Eros + Massacre",
+      "aliases": [
+        "Eros Plus Massacre"
+      ],
+      "explain": "Yoshida's 1969 film about Ōsugi, Itō and free love."
+    },
+    {
+      "term": "Funeral Parade of Roses",
+      "explain": "Matsumoto's 1969 film set in Shinjuku's gay bars."
+    },
+    {
+      "term": "Double Suicide",
+      "explain": "Shinoda's 1969 film of Chikamatsu's puppet play."
+    },
+    {
+      "term": "Go, Go Second Time Virgin",
+      "explain": "Wakamatsu's 1969 pink film."
+    },
+    {
+      "term": "Summer in Narita",
+      "explain": "Ogawa's 1968 documentary on the Sanrizuka struggle."
+    },
+    {
+      "term": "History of Postwar Japan as Told by a Bar Hostess",
+      "explain": "Imamura's 1970 documentary."
+    },
+    {
+      "term": "The Ceremony",
+      "explain": "Ōshima's 1971 film about one family's weddings and funerals."
+    },
+    {
+      "term": "Throw Away Your Books, Rally in the Streets",
+      "explain": "Terayama's first feature, 1971."
+    },
+    {
+      "term": "A Wife Confesses",
+      "explain": "Masumura's 1961 courtroom film starring Ayako Wakao."
+    },
+    {
+      "term": "Red Angel",
+      "explain": "Masumura's 1966 war film starring Ayako Wakao as a nurse."
+    },
+    {
+      "term": "Seisaku's Wife",
+      "explain": "Masumura's 1965 film in which a wife blinds her husband to keep him from the war."
+    },
+    {
+      "term": "Karayuki-san, the Making of a Prostitute",
+      "explain": "Imamura's 1973 documentary about Japanese women sent to Southeast Asian brothels."
+    },
+    {
+      "term": "In the Realm of the Senses",
+      "explain": "Ōshima's 1976 French co-production about Sada Abe."
+    },
+    {
+      "term": "Coup d'État",
+      "explain": "Yoshida's 1973 film."
+    },
+    {
+      "term": "The Far Road",
+      "explain": "Sachiko Hidari's 1977 feature as director."
+    },
+    {
+      "term": "The Housemaid",
+      "explain": "Kim Ki-young's 1960 Korean film."
+    },
+    {
+      "term": "Oyster Girl",
+      "aliases": [
+        "蚵女"
+      ],
+      "explain": "1964 Taiwanese healthy-realist film (蚵女)."
+    },
+    {
+      "term": "Beautiful Duckling",
+      "aliases": [
+        "養鴨人家"
+      ],
+      "explain": "1965 Taiwanese healthy-realist film (養鴨人家)."
+    },
+    {
+      "term": "Ran",
+      "explain": "Kurosawa's 1985 King Lear film."
+    },
+    {
+      "term": "The 400 Blows",
+      "explain": "Truffaut's 1959 film that helped launch the French New Wave."
+    },
+    {
+      "term": "Breathless",
+      "explain": "Godard's 1960 film."
+    }
+  ]
+}
