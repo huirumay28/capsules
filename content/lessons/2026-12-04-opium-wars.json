@@ -1,0 +1,850 @@
+{
+  "slug": "opium-wars",
+  "date": "2026-12-04",
+  "subject": "history",
+  "related": [
+    "taiping-rebellion",
+    "meiji-restoration",
+    "partition-of-india",
+    "xinhai-revolution",
+    "may-fourth",
+    "dutch-formosa-koxinga",
+    "black-death"
+  ],
+  "title": "The Opium Wars, 1839–1860: a drug, a trade war and the treaty century",
+  "dek": "Britain fought two wars against Qing China to keep a profitable drug trade open and to force China into a new kind of diplomacy. This lesson explains how the trade worked, how the wars were fought and lost, and why the treaties that followed still shape how China, Hong Kong and Taiwan tell their history.",
+  "era": "1839–1842 and 1856–1860 (context: c. 1757–1900)",
+  "reading_minutes": 25,
+  "honesty": "Figures for the opium trade, for chests destroyed and for casualties come from customs and company records and from later historians, and they differ from source to source, so this lesson rounds them and uses words like 'about'. Some well-known episodes, such as the Sanyuanli clash of 1841, grew into patriotic legends, and the lesson separates what is well documented from what later writers added. Where historians still argue about causes, the lesson presents the main positions rather than one verdict.",
+  "timeline": [
+    {
+      "year": "1757",
+      "label": "The Canton system",
+      "detail": "The Qianlong Emperor restricts Western trade to Canton (Guangzhou), where foreigners must deal only through a licensed guild of Chinese merchants, the Cohong."
+    },
+    {
+      "year": "1793",
+      "label": "The Macartney embassy",
+      "detail": "A British mission asks for wider trade and a permanent ambassador in Beijing. Qianlong refuses, writing that China has no need of British manufactures."
+    },
+    {
+      "year": "1796 and 1800",
+      "label": "Opium banned",
+      "detail": "The Qing ban opium imports and domestic cultivation. The East India Company keeps growing opium in Bengal and sells it at auction in Calcutta to private traders who smuggle it into China."
+    },
+    {
+      "year": "1834",
+      "label": "Monopoly ends",
+      "detail": "The East India Company loses its monopoly on British trade with China. Private firms such as Jardine, Matheson & Co. expand the opium trade quickly, and Lord Napier's attempt to deal with Canton officials as an equal ends in failure."
+    },
+    {
+      "year": "1836",
+      "label": "The legalisation debate",
+      "detail": "The official Xu Naiji proposes legalising and taxing opium. Other officials argue for strict prohibition, and the Daoguang Emperor eventually sides with them."
+    },
+    {
+      "year": "March–June 1839",
+      "label": "Lin Zexu at Canton",
+      "detail": "Commissioner Lin blockades the foreign factories until more than 20,000 chests of opium are handed over. From 3 June the opium is mixed with salt and lime in trenches at Humen and washed out to sea."
+    },
+    {
+      "year": "8–9 April 1840",
+      "label": "Gladstone's speech",
+      "detail": "In the Commons debate on the war, William Gladstone calls it a war 'more unjust in its origin' than any he knows. A motion criticising the government fails by nine votes."
+    },
+    {
+      "year": "June–July 1840",
+      "label": "The expedition arrives",
+      "detail": "A British fleet blockades Canton and seizes Zhoushan (Chusan) island off the Zhejiang coast, then sails north toward Tianjin to put pressure on the court."
+    },
+    {
+      "year": "January 1841",
+      "label": "Convention of Chuenpi and Hong Kong",
+      "detail": "Charles Elliot and Qishan agree to terms that include the cession of Hong Kong Island. Both governments reject the deal, but British forces occupy the island on 26 January."
+    },
+    {
+      "year": "May 1841",
+      "label": "Sanyuanli",
+      "detail": "Villagers north of Canton surround a British and Indian detachment in a rainstorm. The clash was small, but it became a symbol of popular resistance."
+    },
+    {
+      "year": "1841–1842",
+      "label": "The Yangzi campaign",
+      "detail": "Under Henry Pottinger, British forces take Xiamen, Ningbo, Shanghai and, in July 1842, Zhenjiang, where the Manchu garrison fights to the end. Control of the Grand Canal leaves Nanjing exposed."
+    },
+    {
+      "year": "29 August 1842",
+      "label": "Treaty of Nanking",
+      "detail": "Signed aboard HMS Cornwallis. China cedes Hong Kong Island, opens five ports, abolishes the Cohong and agrees to pay 21 million silver dollars."
+    },
+    {
+      "year": "1843–1844",
+      "label": "More treaties",
+      "detail": "The Treaty of the Bogue adds extraterritoriality and most-favoured-nation treatment. The United States (Wangxia) and France (Whampoa) win similar rights in 1844."
+    },
+    {
+      "year": "October 1856",
+      "label": "The Arrow incident",
+      "detail": "Canton officials arrest the Chinese crew of the Arrow, a ship with a lapsed Hong Kong registration. Harry Parkes treats it as an insult to the British flag, and fighting begins."
+    },
+    {
+      "year": "1857–1858",
+      "label": "Canton falls and Tianjin treaties",
+      "detail": "British and French forces take Canton and capture Ye Mingchen, then move north. The Treaties of Tianjin open more ports, including ports on Taiwan, allow foreign diplomats in Beijing and open the interior to travel and missionaries."
+    },
+    {
+      "year": "1859",
+      "label": "Repulse at the Dagu forts",
+      "detail": "When British and French envoys try to force their way up the Hai River to ratify the treaties, Qing guns at the Dagu forts beat them back."
+    },
+    {
+      "year": "October 1860",
+      "label": "The Yuanmingyuan burns",
+      "detail": "A larger Anglo-French army takes Beijing. After the torture and death of prisoners taken under a flag of truce, Lord Elgin orders the burning of the imperial gardens of the Yuanmingyuan."
+    },
+    {
+      "year": "October–November 1860",
+      "label": "Conventions of Peking",
+      "detail": "China ratifies the Tianjin treaties, cedes Kowloon to Britain and pays new indemnities. Russia, acting as mediator, obtains the land east of the Ussuri River, where Vladivostok is founded."
+    }
+  ],
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "Tea, silver and the Canton system",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the eighteenth century the Qing empire was the richest and most populous state in the world, and the British had developed a national habit that only China could supply: tea. By the end of the century the East India Company was shipping millions of pounds of tea to Britain every year, and the British government was taking a large share of its income from the tea duty."
+        },
+        {
+          "type": "p",
+          "text": "The problem for the British was that China wanted very little that Britain made. Tea, silk and porcelain had to be paid for mostly in silver. From 1757 all of this trade was confined to Canton, the southern port now called Guangzhou. Foreign merchants could live there only during the trading season, only in a narrow strip of warehouses called the Thirteen Factories along the river, and only deal through the Cohong, a guild of Chinese merchants licensed by the state. They could not learn Chinese legally, bring their wives, or petition officials directly."
+        },
+        {
+          "type": "p",
+          "text": "British attempts to change this failed. Lord Macartney's embassy of 1793 asked for more ports and a resident ambassador, and the Qianlong Emperor replied in a famous edict that the empire possessed all things and had no use for British goods. A second embassy under Lord Amherst in 1816 was sent away without an audience after an argument over the kowtow, the ritual prostration before the emperor."
+        },
+        {
+          "type": "p",
+          "text": "Opium solved Britain's payments problem. After the East India Company conquered Bengal it took control of opium production there, and from the 1770s it auctioned the drug in Calcutta to private 'country traders' who carried it to the China coast. The Qing had banned opium imports and cultivation in 1796 and 1800, so the trade was smuggling, carried out with the help of Chinese brokers and bribed officials at anchorages outside Canton. The Company kept its own hands formally clean while relying on the profits."
+        },
+        {
+          "type": "p",
+          "text": "The trade grew enormously. In the early 1800s a few thousand chests a year reached China; by the late 1830s the figure was around 40,000 chests a year, each holding roughly 60 kilograms of opium. The balance of trade reversed, and silver began flowing out of China. Because Chinese peasants paid their taxes in silver but earned copper coins, the rising price of silver made the tax burden heavier, and officials linked the drug to a wider crisis of the dynasty."
+        },
+        {
+          "type": "p",
+          "text": "In 1834 the East India Company lost its monopoly on British trade with China. Many new private firms joined the opium business, the largest being Jardine, Matheson & Co. In Beijing, officials argued over what to do. In 1836 Xu Naiji proposed legalising opium and taxing it, but strict prohibitionists won the argument, and at the end of 1838 the Daoguang Emperor chose Lin Zexu, a respected and incorruptible official, to go to Canton and end the trade."
+        }
+      ]
+    },
+    {
+      "id": "first-war",
+      "kicker": "1839–1842",
+      "title": "The First Opium War",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Lin arrived in Canton in March 1839. He arrested Chinese dealers, ordered smokers to give up their pipes, and demanded that the foreign merchants surrender all their opium and sign bonds promising never to bring more, on pain of death. When they stalled, he blockaded the factories and withdrew their Chinese servants. After six weeks Charles Elliot, the British Superintendent of Trade, told the British merchants to hand their opium to him in the name of the British government, and then gave it all to Lin. That step mattered: the merchants' loss had become a claim against the British state."
+        },
+        {
+          "type": "p",
+          "text": "Lin did not sell or store the opium. From 3 June 1839, at Humen near the mouth of the Pearl River, workers mixed more than 20,000 chests of it, about 1,000 tonnes, with salt and lime in large trenches and flushed it out to sea over about three weeks. Lin wrote a prayer apologising to the spirits of the sea for the pollution. He also wrote a letter to Queen Victoria asking how Britain could sell to China a drug it would not allow at home. The letter was printed in English, but there is no sign that the queen read it."
+        },
+        {
+          "type": "p",
+          "text": "Tensions rose through the summer. A Chinese villager, Lin Weixi, was killed in a brawl with British sailors at Kowloon, and Elliot refused to hand any sailor over to Chinese justice. British merchants left Canton for Macau and then for ships off the barren island of Hong Kong. Small naval clashes followed at Kowloon and Chuenpi in late 1839."
+        },
+        {
+          "type": "p",
+          "text": "In London, William Jardine, now back from China, lobbied Foreign Secretary Lord Palmerston, and the government decided to send an expedition. When Parliament debated the war in April 1840, the opposition attacked it as a war for opium. The young William Gladstone said: 'A war more unjust in its origin, a war more calculated in its progress to cover this country with permanent disgrace, I do not know and I have not read of.' The government survived the vote by 271 to 262."
+        },
+        {
+          "type": "p",
+          "text": "The fighting showed a huge gap in military technology and organisation. The British force was small, with many of its soldiers Indian sepoys, but it had steam-powered warships, including the iron-hulled East India Company steamer Nemesis, which could move against the wind and in shallow rivers. Qing forts and war junks were destroyed again and again. In 1840 the British blockaded Canton, captured Zhoushan island and sailed north to the mouth of the Hai River near Tianjin, frightening the court. The emperor dismissed Lin and sent him into exile, and sent Qishan to negotiate."
+        },
+        {
+          "type": "p",
+          "text": "In January 1841 Elliot and Qishan agreed the Convention of Chuenpi, which would have ceded Hong Kong Island and paid an indemnity. Both governments rejected it. The emperor had Qishan arrested, and Palmerston recalled Elliot, writing scornfully that he had obtained 'a barren island with hardly a house upon it'. British troops had nevertheless already landed on Hong Kong Island on 26 January 1841, and they did not leave."
+        },
+        {
+          "type": "p",
+          "text": "Elliot's successor, Henry Pottinger, widened the war. In 1841 and 1842 British forces took Xiamen, Ningbo and Shanghai and then sailed up the Yangzi River. At Zhenjiang in July 1842 the Manchu garrison fought to the last, and many of its soldiers killed their own families before the city fell. Zhenjiang controlled the junction of the Yangzi and the Grand Canal, which carried grain to Beijing, and with Nanjing now threatened the court gave in."
+        }
+      ]
+    },
+    {
+      "id": "treaties",
+      "kicker": "The treaties",
+      "title": "Nanking and the treaty system",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Treaty of Nanking was signed on 29 August 1842 aboard HMS Cornwallis on the Yangzi. China ceded Hong Kong Island to Britain 'in perpetuity', opened five ports to British trade and residence (Canton, Xiamen, Fuzhou, Ningbo and Shanghai), abolished the Cohong, agreed to fixed tariffs and to correspondence between officials as equals, and paid 21 million silver dollars, partly as compensation for the destroyed opium. The treaty said nothing at all about opium itself, and smuggling continued."
+        },
+        {
+          "type": "p",
+          "text": "Supplementary agreements soon followed. The Treaty of the Bogue in 1843 gave British subjects extraterritoriality, meaning they would be tried by British, not Chinese, courts, and a most-favoured-nation clause, meaning any privilege China gave another power would automatically go to Britain too. In 1844 the United States, in the Treaty of Wangxia, and France, in the Treaty of Whampoa, won similar terms without fighting."
+        },
+        {
+          "type": "p",
+          "text": "Chinese writers later called these 'unequal treaties' 不平等條約, because China gave rights it did not receive in return and could not change the terms on its own. The treaty ports grew into a network of foreign concessions, consulates, customs houses and mission stations, and Shanghai in particular became a great international city. Historians call the result the treaty system, and it lasted in some form until the 1940s."
+        }
+      ]
+    },
+    {
+      "id": "second-war",
+      "kicker": "1856–1860",
+      "title": "The Second Opium War, or the Arrow War",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Neither side was satisfied with the first settlement. The British wanted access to the interior, a resident ambassador in Beijing and legal opium. Canton's officials and gentry, meanwhile, refused for years to let foreigners enter the walled city, as they believed the treaty allowed. At the same time the Qing were fighting for survival against the Taiping Rebellion, which had captured Nanjing in 1853."
+        },
+        {
+          "type": "p",
+          "text": "In October 1856 Canton police boarded the Arrow, a Chinese-owned ship registered in Hong Kong, and arrested its Chinese crew on suspicion of piracy. The registration had in fact expired. Harry Parkes, the British consul, claimed that the British flag had been insulted and demanded an apology from the governor-general, Ye Mingchen. When Ye would not give one, the Royal Navy bombarded Canton. Palmerston, now prime minister, lost a Commons vote on the war in 1857, called an election and won it."
+        },
+        {
+          "type": "p",
+          "text": "France joined Britain, using as its reason the execution in Guangxi of a French missionary, Auguste Chapdelaine, in 1856. The Indian Rebellion of 1857 delayed the campaign, because troops sent to China were diverted to India. At the end of 1857 Anglo-French forces captured Canton, and Ye Mingchen was taken prisoner and shipped to Calcutta, where he died in 1859."
+        },
+        {
+          "type": "p",
+          "text": "The allies then moved north. In 1858 Lord Elgin and his French counterpart obtained the Treaties of Tianjin, which opened more ports, among them ports on Taiwan, allowed foreign diplomats to live in Beijing, opened the Yangzi to foreign shipping and allowed travel and missionary work inland. A tariff agreement that year also legalised the opium trade. When the envoys returned in 1859 to ratify the treaties and tried to force their way past the Dagu forts at the mouth of the Hai River, the Qing defenders sank several British gunboats and drove them off."
+        },
+        {
+          "type": "p",
+          "text": "In 1860 a much larger British and French army returned, took the Dagu forts and marched on Beijing. During negotiations the Qing seized Parkes and a group of British and French envoys and soldiers who had come under a flag of truce; about twenty of them died in captivity, several after torture. The Xianfeng Emperor fled to his summer retreat at Chengde. In revenge, Elgin ordered the burning of the Yuanmingyuan, the vast imperial garden palace northwest of Beijing, which French and British troops had already looted. It burned for days in October 1860."
+        },
+        {
+          "type": "p",
+          "text": "The Conventions of Peking that followed ratified the Tianjin treaties, ceded the Kowloon peninsula opposite Hong Kong to Britain, opened Tianjin as a treaty port and raised the indemnities. Russia, which had offered to mediate, gained the territory between the Ussuri River and the sea, on top of land north of the Amur River taken in the Treaty of Aigun in 1858. There it founded the port of Vladivostok in 1860."
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "kicker": "People",
+      "title": "Who made the wars",
+      "blocks": [
+        {
+          "type": "people",
+          "people": [
+            {
+              "name": "Lin Zexu 林則徐",
+              "dates": "1785–1850",
+              "text": "The Qing official sent to Canton in 1839 as imperial commissioner to end the opium trade. He confiscated and destroyed more than 20,000 chests of opium at Humen, wrote a famous letter to Queen Victoria, and was blamed and exiled to Ili in Xinjiang when the war went badly. He is now remembered in China and Taiwan as a national hero."
+            },
+            {
+              "name": "The Daoguang Emperor 道光帝",
+              "dates": "1782–1850, reigned 1820–1850",
+              "text": "The Qing emperor who chose prohibition over legalisation, sent Lin Zexu to Canton, and then accepted the Treaty of Nanking."
+            },
+            {
+              "name": "Qishan 琦善",
+              "dates": "1790–1854",
+              "text": "The Manchu official who replaced Lin and negotiated the Convention of Chuenpi with Charles Elliot in January 1841. The emperor rejected the deal and Qishan was arrested and stripped of his property."
+            },
+            {
+              "name": "Qiying 耆英",
+              "dates": "1787–1858",
+              "text": "The Manchu imperial clansman who signed the Treaty of Nanking in 1842 and the later treaties with the United States and France."
+            },
+            {
+              "name": "Charles Elliot",
+              "dates": "1801–1875",
+              "text": "The British Superintendent of Trade at Canton. In 1839 he persuaded British merchants to hand their opium to him and then surrendered it to Lin, which turned a merchant loss into a debt of the British government. He took Hong Kong Island in January 1841 and was recalled by Palmerston for asking too little."
+            },
+            {
+              "name": "Henry Pottinger",
+              "dates": "1789–1856",
+              "text": "Elliot's replacement, who pushed the campaign up the Yangzi in 1842, dictated the Treaty of Nanking and became the first governor of Hong Kong."
+            },
+            {
+              "name": "William Jardine",
+              "dates": "1784–1843",
+              "text": "A Scottish surgeon turned merchant who, with James Matheson, built Jardine, Matheson & Co. into the largest opium-trading firm on the China coast. After returning to Britain in 1839 he lobbied Lord Palmerston for war and advised on its aims."
+            },
+            {
+              "name": "James Matheson",
+              "dates": "1796–1878",
+              "text": "Jardine's partner, later a member of Parliament and one of the richest landowners in Scotland."
+            },
+            {
+              "name": "Lord Palmerston",
+              "dates": "1784–1865",
+              "text": "The British Foreign Secretary who sent the expedition of 1840 and, as prime minister in 1857, led Britain into the second war."
+            },
+            {
+              "name": "William Ewart Gladstone",
+              "dates": "1809–1898",
+              "text": "A young Conservative MP in 1840 who attacked the war in the House of Commons as unjust and disgraceful. He later became Liberal prime minister four times."
+            },
+            {
+              "name": "Howqua (Wu Bingjian 伍秉鑑)",
+              "dates": "1769–1843",
+              "text": "The leading Cohong merchant at Canton and one of the richest men in the world in his time. Foreign traders trusted him, and he invested in American ventures."
+            },
+            {
+              "name": "Wei Yuan 魏源",
+              "dates": "1794–1857",
+              "text": "A scholar who used materials gathered by Lin Zexu to write the Illustrated Treatise on the Maritime Kingdoms 海國圖志, which urged China to 'learn the superior techniques of the barbarians in order to control the barbarians'."
+            },
+            {
+              "name": "Ye Mingchen 葉名琛",
+              "dates": "1807–1859",
+              "text": "The governor-general at Canton during the Arrow incident. He refused to negotiate, was captured when Anglo-French troops took the city in early 1858, and died a prisoner in Calcutta."
+            },
+            {
+              "name": "Harry Parkes",
+              "dates": "1828–1885",
+              "text": "The young British consul at Canton who turned the Arrow incident into a cause for war. In 1860 he was captured under a flag of truce and imprisoned in Beijing."
+            },
+            {
+              "name": "Lord Elgin (James Bruce)",
+              "dates": "1811–1863",
+              "text": "The British envoy who negotiated the Treaty of Tianjin in 1858 and, in October 1860, ordered the burning of the Yuanmingyuan. His father had removed the Parthenon sculptures from Athens."
+            },
+            {
+              "name": "The Xianfeng Emperor 咸豐帝",
+              "dates": "1831–1861, reigned 1850–1861",
+              "text": "Daoguang's son, who fought both the Taiping rebels and the British and French. He fled Beijing for Chengde in 1860 and died there the next year."
+            },
+            {
+              "name": "Prince Gong (Yixin 恭親王奕訢)",
+              "dates": "1833–1898",
+              "text": "Xianfeng's half-brother, left behind to negotiate the Convention of Peking. He then founded the Zongli Yamen, China's first foreign office, and backed the Self-Strengthening Movement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "Self-strengthening and the century of humiliation",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The wars changed how the Qing state dealt with the world. In 1861 Prince Gong set up the Zongli Yamen, China's first office for foreign affairs, and officials such as Zeng Guofan and Li Hongzhang began what is called the Self-Strengthening Movement, building arsenals, shipyards and translation schools to adopt Western military technology while keeping Confucian government. Wei Yuan's slogan, to learn the superior techniques of the barbarians in order to control them, became its guiding idea. The results were real but limited, as China's defeat by Japan in 1894–1895 would show."
+        },
+        {
+          "type": "p",
+          "text": "Opium use in China kept rising after legalisation, and China began to grow its own opium on a huge scale. Only in the early twentieth century did the Qing, with British agreement, begin a serious campaign to end the trade, and imports from India were phased out by about 1917."
+        },
+        {
+          "type": "p",
+          "text": "Hong Kong grew from a small fishing and farming island into a major port. In 1898 Britain leased the much larger New Territories for 99 years, and the end of that lease led to the return of all of Hong Kong to China on 1 July 1997."
+        },
+        {
+          "type": "p",
+          "text": "In the twentieth century, both Nationalist and Communist historians made the First Opium War the starting point of modern Chinese history and of the 'century of humiliation' 百年國恥, a period of foreign invasion and unequal treaties that ended, in their accounts, with national revival. In the People's Republic, school textbooks still begin modern history in 1840, and the ruins of the Yuanmingyuan are preserved as a patriotic memorial."
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "kicker": "Taiwan",
+      "title": "The wars and Taiwan",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Taiwan, then a prefecture of Fujian province, was touched by both wars. In 1841 and 1842 two British ships, the transport Nerbudda and the brig Ann, were wrecked off northern Taiwan. The Qing commanders on the island, Yao Ying 姚瑩 and Dahonga 達洪阿, reported them as warships defeated in battle and executed most of the captured crew, many of them Indian sailors. After the war the British protested, and the commanders were punished."
+        },
+        {
+          "type": "p",
+          "text": "The Treaties of Tianjin opened Taiwan to foreign trade. Tamsui opened in the early 1860s, followed by Anping near Tainan, Keelung and Takao (Kaohsiung). Foreign firms began exporting Taiwanese tea and camphor, Presbyterian missionaries such as George Leslie Mackay in the north and James Laidlaw Maxwell in the south arrived, and the island was drawn into the treaty-port world of the China coast. Taiwan's tea boom in the later nineteenth century grew out of this opening."
+        },
+        {
+          "type": "p",
+          "text": "In Taiwan today, 3 June, the day Lin Zexu began destroying the opium at Humen, is marked as 禁煙節, a day for anti-drug awareness."
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "kicker": "A story",
+      "title": "Lin Zexu's letter to Queen Victoria",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In 1839 Lin Zexu, with the help of translators, drafted a long letter to the young Queen Victoria. It is polite in form and blunt in substance. Lin wrote that he had heard opium was strictly forbidden in Britain, and asked why, if it was harmful there, the British allowed it to be sold in China. He appealed to the queen's conscience and warned that foreigners who brought opium would in future be put to death."
+        },
+        {
+          "type": "p",
+          "text": "The letter shows both the strength and the weakness of the Qing position. Lin's moral argument was strong, and many people in Britain, including Gladstone, agreed with it. But Lin wrote as a high official of the Son of Heaven addressing the ruler of a distant tributary land, and he misjudged British power and politics. The letter was published in English newspapers, but there is no evidence that Victoria ever read it. A year later British warships were off the coast."
+        },
+        {
+          "type": "p",
+          "text": "Lin himself was exiled to Ili in Xinjiang in 1841, where he worked on irrigation projects. He was later recalled to office and died in 1850 on his way to fight the Taiping. His statue stands in Chinatown in New York, and his house in Fuzhou is a museum."
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere",
+      "title": "The world in the same years",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Japan: News of China's defeat alarmed the Tokugawa shogunate. In 1842 it softened its order to fire on foreign ships and began allowing them food and water. When Commodore Perry arrived in 1853, Japanese officials knew what had happened to China, and that knowledge shaped Japan's choice to sign treaties and later to modernise rapidly in the Meiji Restoration.",
+            "India: The opium sold in China was grown in Bengal under the East India Company's monopoly and in the princely states of Malwa, and opium revenue was one of the largest sources of income for British India. The Indian Rebellion of 1857 interrupted the Second Opium War, and in 1858 the Company's rule was replaced by direct rule by the Crown.",
+            "Britain: The same government fought the First Anglo-Afghan War (1839–1842), which ended in disaster, while the anti-slavery movement and reformers in Parliament were already questioning whether trade justified empire. In 1840 Britain also launched the Penny Post and saw the Chartist movement for working-class votes.",
+            "The United States: American merchants such as Russell & Company also traded opium at Canton, mostly from Turkey, and the US gained treaty rights in 1844 without fighting. In the same decade the United States went to war with Mexico (1846–1848).",
+            "China itself: The Taiping Rebellion (1850–1864) overlapped with the second war and was far deadlier, killing tens of millions. The Qing were fighting the British and French in the north while the Taiping held Nanjing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "kicker": "Analysis",
+      "title": "Was it really about opium?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Historians have argued about the cause of the wars since they were fought. In 1841 the former American president John Quincy Adams gave a lecture arguing that opium was a side issue and that the real cause was the kowtow, meaning China's refusal to treat other states as equals. Some later Western historians, such as John King Fairbank, also stressed the clash between the Chinese tributary system and the European system of equal sovereign states, and saw the treaties as a forced but lasting change in how China dealt with the world."
+        },
+        {
+          "type": "p",
+          "text": "Other historians reply that this view lets the drug trade off too lightly. The immediate cause of the war was Lin's destruction of British-owned opium, the British demanded payment for it, the opium lobby helped shape the war aims, and the second war ended with legal opium. Julia Lovell's history The Opium War (2011) argues that both sides later turned the war into myth: British imperial writers made it about free trade and diplomacy, and Chinese nationalists made it the founding wound of modern China."
+        },
+        {
+          "type": "p",
+          "text": "A careful answer is that opium and trade and diplomatic equality were all tangled together. Britain needed opium to pay for tea and to fund British India, it wanted freer trade and access, and it would not accept Qing rules for foreigners. Industrial military power made it possible to impose all of these at once. The wars also show that Qing defeat was not simply technological: corruption around the smuggling trade, poor information about the enemy, and the court's distrust of its own officials all mattered."
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "kicker": "One question",
+      "title": "Think about it",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "Lin Zexu asked why Britain sold China a drug it would not allow at home. Today, governments and companies still sell abroad products that are restricted in their own countries, such as certain pesticides or tobacco marketing. Where would you draw the line between free trade and harm, and who should decide?"
+        }
+      ]
+    }
+  ],
+  "read": [
+    {
+      "title": "First Opium War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Opium_War",
+      "note": "A detailed overview of the causes, campaigns and Treaty of Nanking."
+    },
+    {
+      "title": "Second Opium War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Opium_War",
+      "note": "The Arrow incident, the Tianjin treaties, the Dagu forts and the burning of the Yuanmingyuan."
+    },
+    {
+      "title": "Lin Zexu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lin_Zexu",
+      "note": "The commissioner's life, the destruction of the opium and his letter to Queen Victoria."
+    },
+    {
+      "title": "Treaty of Nanking (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Nanking",
+      "note": "The terms of the 1842 treaty and the supplementary treaties."
+    },
+    {
+      "title": "MIT Visualizing Cultures: The First Opium War",
+      "url": "https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay01.html",
+      "note": "Peter C. Perdue's illustrated essay on the war, with paintings and prints from both sides."
+    },
+    {
+      "title": "Unequal treaty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Unequal_treaty",
+      "note": "How the term arose and how the treaty system shaped East Asia."
+    }
+  ],
+  "listen": [],
+  "watch": [
+    {
+      "title": "The Opium War 鴉片戰爭 (1997, Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Opium_War_(film)",
+      "note": "Xie Jin's epic film about Lin Zexu and the first war, released in the year of the Hong Kong handover."
+    }
+  ],
+  "fun_fact": {
+    "title": "A president's family fortune",
+    "text": "Warren Delano Jr., the grandfather of the American president Franklin Delano Roosevelt, made much of his fortune as a partner of Russell & Company at Canton, a firm that traded opium in the 1830s and later. He defended the trade in his letters as fair and legal business."
+  },
+  "glossary": [
+    {
+      "term": "Lin Zexu 林則徐",
+      "aliases": [
+        "Lin Zexu",
+        "Lin"
+      ],
+      "explain": "The Qing official sent to Canton in 1839 as imperial commissioner to end the opium trade."
+    },
+    {
+      "term": "The Daoguang Emperor 道光帝",
+      "aliases": [
+        "Daoguang Emperor"
+      ],
+      "explain": "The Qing emperor who chose prohibition over legalisation, sent Lin Zexu to Canton, and then accepted the Treaty of Nanking."
+    },
+    {
+      "term": "Qishan 琦善",
+      "aliases": [
+        "Qishan"
+      ],
+      "explain": "The Manchu official who replaced Lin and negotiated the Convention of Chuenpi with Charles Elliot in January 1841."
+    },
+    {
+      "term": "Qiying 耆英",
+      "aliases": [
+        "Qiying"
+      ],
+      "explain": "The Manchu imperial clansman who signed the Treaty of Nanking in 1842 and the later treaties with the United States and France."
+    },
+    {
+      "term": "Charles Elliot",
+      "aliases": [],
+      "explain": "The British Superintendent of Trade at Canton."
+    },
+    {
+      "term": "Henry Pottinger",
+      "aliases": [],
+      "explain": "Elliot's replacement, who pushed the campaign up the Yangzi in 1842, dictated the Treaty of Nanking and became the first governor of Hong Kong."
+    },
+    {
+      "term": "William Jardine",
+      "aliases": [],
+      "explain": "A Scottish surgeon turned merchant who, with James Matheson, built Jardine, Matheson & Co."
+    },
+    {
+      "term": "James Matheson",
+      "aliases": [],
+      "explain": "Jardine's partner, later a member of Parliament and one of the richest landowners in Scotland."
+    },
+    {
+      "term": "Lord Palmerston",
+      "aliases": [],
+      "explain": "The British Foreign Secretary who sent the expedition of 1840 and, as prime minister in 1857, led Britain into the second war."
+    },
+    {
+      "term": "William Ewart Gladstone",
+      "aliases": [
+        "Gladstone",
+        "William Gladstone"
+      ],
+      "explain": "A young Conservative MP in 1840 who attacked the war in the House of Commons as unjust and disgraceful."
+    },
+    {
+      "term": "Howqua (Wu Bingjian 伍秉鑑)",
+      "aliases": [
+        "Howqua"
+      ],
+      "explain": "The leading Cohong merchant at Canton and one of the richest men in the world in his time."
+    },
+    {
+      "term": "Wei Yuan 魏源",
+      "aliases": [
+        "Wei Yuan"
+      ],
+      "explain": "A scholar who used materials gathered by Lin Zexu to write the Illustrated Treatise on the Maritime Kingdoms 海國圖志, which urged China to 'learn the superior techniques of the barbarians in order to control the barbarians'."
+    },
+    {
+      "term": "Ye Mingchen 葉名琛",
+      "aliases": [
+        "Ye Mingchen"
+      ],
+      "explain": "The governor-general at Canton during the Arrow incident."
+    },
+    {
+      "term": "Harry Parkes",
+      "aliases": [],
+      "explain": "The young British consul at Canton who turned the Arrow incident into a cause for war."
+    },
+    {
+      "term": "Lord Elgin (James Bruce)",
+      "aliases": [
+        "Lord Elgin",
+        "Elgin"
+      ],
+      "explain": "The British envoy who negotiated the Treaty of Tianjin in 1858 and, in October 1860, ordered the burning of the Yuanmingyuan."
+    },
+    {
+      "term": "The Xianfeng Emperor 咸豐帝",
+      "aliases": [
+        "Xianfeng Emperor"
+      ],
+      "explain": "Daoguang's son, who fought both the Taiping rebels and the British and French."
+    },
+    {
+      "term": "Prince Gong (Yixin 恭親王奕訢)",
+      "aliases": [
+        "Prince Gong"
+      ],
+      "explain": "Xianfeng's half-brother, left behind to negotiate the Convention of Peking."
+    },
+    {
+      "term": "Canton system",
+      "aliases": [
+        "Canton"
+      ],
+      "explain": "The rules from 1757 to 1842 that confined Western trade to Canton (Guangzhou) and to licensed Chinese merchants."
+    },
+    {
+      "term": "Cohong",
+      "aliases": [],
+      "explain": "The guild of Chinese merchants licensed to handle all foreign trade at Canton, abolished by the Treaty of Nanking."
+    },
+    {
+      "term": "Thirteen Factories",
+      "aliases": [],
+      "explain": "The row of foreign warehouses and residences on the riverbank outside Canton's walls where Western traders had to live."
+    },
+    {
+      "term": "East India Company",
+      "aliases": [],
+      "explain": "The British chartered company that ruled much of India and controlled opium production in Bengal; it held the monopoly on British trade with China until 1834."
+    },
+    {
+      "term": "Jardine, Matheson & Co.",
+      "aliases": [],
+      "explain": "The largest British opium-trading firm on the China coast, founded in 1832 by William Jardine and James Matheson; it still exists today as Jardine Matheson."
+    },
+    {
+      "term": "Russell & Company",
+      "aliases": [],
+      "explain": "An American trading firm at Canton that dealt in tea, silk and opium."
+    },
+    {
+      "term": "Macartney embassy",
+      "aliases": [],
+      "explain": "The British mission of 1793 to the Qianlong Emperor, which failed to win wider trade rights."
+    },
+    {
+      "term": "Kowtow",
+      "aliases": [],
+      "explain": "The ritual of kneeling and touching the head to the ground before the emperor; arguments over it wrecked British embassies."
+    },
+    {
+      "term": "Humen",
+      "aliases": [],
+      "explain": "The fortified narrows at the mouth of the Pearl River (the Bogue) where Lin Zexu destroyed the confiscated opium in 1839."
+    },
+    {
+      "term": "Nemesis",
+      "aliases": [],
+      "explain": "An iron-hulled steam warship of the East India Company that could operate in shallow rivers and proved decisive in the first war."
+    },
+    {
+      "term": "Convention of Chuenpi",
+      "aliases": [],
+      "explain": "The January 1841 agreement between Elliot and Qishan, rejected by both governments."
+    },
+    {
+      "term": "Sanyuanli",
+      "aliases": [],
+      "explain": "The village north of Canton where local militia confronted British and Indian troops in May 1841, later a symbol of popular resistance."
+    },
+    {
+      "term": "Treaty of Nanking",
+      "aliases": [
+        "Nanking"
+      ],
+      "explain": "The 1842 treaty that ended the first war, ceded Hong Kong Island, opened five ports and imposed an indemnity of 21 million silver dollars."
+    },
+    {
+      "term": "Treaty of the Bogue",
+      "aliases": [],
+      "explain": "The 1843 supplementary treaty that gave Britain extraterritoriality and most-favoured-nation treatment."
+    },
+    {
+      "term": "Treaty of Wangxia",
+      "aliases": [],
+      "explain": "The 1844 treaty that gave the United States the same rights as Britain."
+    },
+    {
+      "term": "Treaty of Whampoa",
+      "aliases": [],
+      "explain": "The 1844 treaty that gave France rights similar to Britain's."
+    },
+    {
+      "term": "Extraterritoriality",
+      "aliases": [],
+      "explain": "The right of foreigners to be tried by their own country's courts rather than by local courts."
+    },
+    {
+      "term": "Most-favoured-nation clause",
+      "aliases": [
+        "most-favoured-nation"
+      ],
+      "explain": "A treaty clause that automatically extends to one country any privilege granted to another."
+    },
+    {
+      "term": "Treaty ports",
+      "aliases": [
+        "treaty port"
+      ],
+      "explain": "Chinese ports opened to foreign trade and residence by treaty, often with foreign concessions and consuls."
+    },
+    {
+      "term": "Unequal treaties",
+      "aliases": [
+        "unequal treaties"
+      ],
+      "explain": "The Chinese term for treaties imposed by foreign powers that gave rights without reciprocity."
+    },
+    {
+      "term": "Arrow incident",
+      "aliases": [
+        "Arrow"
+      ],
+      "explain": "The October 1856 arrest of the crew of a Hong Kong-registered ship at Canton, used by Britain as the reason for the second war."
+    },
+    {
+      "term": "Auguste Chapdelaine",
+      "aliases": [],
+      "explain": "A French missionary executed in Guangxi in 1856, whose death France used as its reason to join the war."
+    },
+    {
+      "term": "Treaties of Tianjin",
+      "aliases": [
+        "Tianjin treaties"
+      ],
+      "explain": "The 1858 treaties that opened more ports, including ports on Taiwan, and allowed foreign diplomats in Beijing."
+    },
+    {
+      "term": "Dagu forts",
+      "aliases": [],
+      "explain": "The forts guarding the mouth of the Hai River below Tianjin, which repelled the British and French in 1859 and fell in 1860."
+    },
+    {
+      "term": "Yuanmingyuan",
+      "aliases": [
+        "Old Summer Palace"
+      ],
+      "explain": "The imperial garden palace northwest of Beijing, looted and burned by British and French troops in October 1860."
+    },
+    {
+      "term": "Conventions of Peking",
+      "aliases": [
+        "Convention of Peking"
+      ],
+      "explain": "The 1860 agreements that ended the second war, ceded Kowloon to Britain and gave Russia the land east of the Ussuri."
+    },
+    {
+      "term": "Treaty of Aigun",
+      "aliases": [],
+      "explain": "The 1858 treaty in which Russia gained the land north of the Amur River."
+    },
+    {
+      "term": "Zongli Yamen",
+      "aliases": [],
+      "explain": "The Qing office for foreign affairs founded in 1861, China's first foreign ministry."
+    },
+    {
+      "term": "Self-Strengthening Movement",
+      "aliases": [],
+      "explain": "The Qing reform effort from the 1860s to the 1890s to adopt Western military technology and industry."
+    },
+    {
+      "term": "Illustrated Treatise on the Maritime Kingdoms 海國圖志",
+      "aliases": [
+        "Illustrated Treatise on the Maritime Kingdoms"
+      ],
+      "explain": "Wei Yuan's geography of the wider world, first published in 1843–1844 and widely read in Japan."
+    },
+    {
+      "term": "Century of humiliation 百年國恥",
+      "aliases": [
+        "century of humiliation"
+      ],
+      "explain": "The Chinese nationalist name for the period from 1839 to the 1940s of foreign invasion and unequal treaties."
+    },
+    {
+      "term": "Taiping Rebellion",
+      "aliases": [],
+      "explain": "The vast civil war of 1850–1864 led by Hong Xiuquan, which overlapped with the second war."
+    },
+    {
+      "term": "Indian Rebellion of 1857",
+      "aliases": [],
+      "explain": "The uprising against East India Company rule that delayed the second war and ended Company government in India."
+    },
+    {
+      "term": "Xu Naiji",
+      "aliases": [],
+      "explain": "The Qing official who proposed legalising and taxing opium in 1836."
+    },
+    {
+      "term": "Yao Ying 姚瑩",
+      "aliases": [
+        "Yao Ying"
+      ],
+      "explain": "The Qing circuit intendant of Taiwan during the first war, punished after the execution of shipwrecked British crews."
+    },
+    {
+      "term": "Dahonga 達洪阿",
+      "aliases": [
+        "Dahonga"
+      ],
+      "explain": "The Qing military commander in Taiwan during the first war, punished alongside Yao Ying."
+    },
+    {
+      "term": "Tamsui",
+      "aliases": [],
+      "explain": "The port in northern Taiwan opened to foreign trade under the Treaties of Tianjin."
+    },
+    {
+      "term": "George Leslie Mackay",
+      "aliases": [],
+      "explain": "A Canadian Presbyterian missionary who arrived in Tamsui in 1872 and founded schools and clinics in northern Taiwan."
+    },
+    {
+      "term": "James Laidlaw Maxwell",
+      "aliases": [],
+      "explain": "A Scottish Presbyterian missionary doctor who began work in southern Taiwan in 1865."
+    },
+    {
+      "term": "Warren Delano Jr.",
+      "aliases": [],
+      "explain": "An American merchant at Canton with Russell & Company and the grandfather of Franklin D. Roosevelt."
+    },
+    {
+      "term": "John Quincy Adams",
+      "aliases": [],
+      "explain": "The former US president who argued in 1841 that the kowtow, not opium, caused the first war."
+    },
+    {
+      "term": "John King Fairbank",
+      "aliases": [],
+      "explain": "An American historian of China who wrote influential studies of the treaty ports and the treaty system."
+    },
+    {
+      "term": "Julia Lovell",
+      "aliases": [],
+      "explain": "A British historian whose The Opium War (2011) examines the war and the myths both sides built from it."
+    },
+    {
+      "term": "The Opium War (Lovell)",
+      "aliases": [
+        "The Opium War"
+      ],
+      "explain": "Julia Lovell's 2011 history of the first war and its afterlife in memory; also the title of Xie Jin's 1997 film."
+    },
+    {
+      "term": "Xie Jin 謝晉",
+      "aliases": [
+        "Xie Jin"
+      ],
+      "explain": "A leading Chinese film director whose late epic The Opium War was released in 1997."
+    },
+    {
+      "term": "Macau",
+      "aliases": [],
+      "explain": "The Portuguese-held port near Canton where foreign traders lived outside the trading season."
+    }
+  ]
+}
