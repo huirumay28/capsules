@@ -1,0 +1,576 @@
+{
+  "slug": "positioning",
+  "date": "2026-12-05",
+  "subject": "business",
+  "related": [
+    "experience-economy",
+    "five-forces",
+    "blue-ocean-strategy",
+    "playing-to-win",
+    "jobs-to-be-done",
+    "good-strategy-bad-strategy"
+  ],
+  "title": "Positioning: the battle for a place in the customer's mind",
+  "dek": "In 1969 Jack Trout wrote that a product does not win in the market but in the prospect's mind, and in 1972 he and Al Ries told the readers of Advertising Age that the age of clever creative advertising was over and the positioning era had begun. Their idea is simple: in a crowded market, people keep only a short list of brands for each category, so a company must choose one clear place on that list and defend it. This lesson explains the framework first, including the ladder in the mind, being first, positioning against the leader and repositioning the competition. It then follows how Avis, 7Up, Tylenol and Volvo used the idea, contrasts it with Michael Porter's meaning of strategic positioning, and ends with what it means for a small vintage shop.",
+  "era": "1969 article, 1972 Advertising Age series and 1981 book; cases from 1959 to 1996",
+  "reading_minutes": 14,
+  "honesty": "The 1969 article is quoted from the full text reproduced by Innis Maggiore; the 1972 series dates come from the Ries company's archive and Brave New Hive. The ladder, the 'against' position, repositioning the competition and the Tylenol example are described as Ries and Trout present them in Positioning: The Battle for Your Mind (1981). The Avis loss and profit figures come from Time (29 November 1963) and Campaign's history of the Townsend memo. The 7Up campaign details come from Duke University's Hartman Center blog. The Volvo case and the cool dairy section are my own reading of the framework; Volvo did not say it was following Ries and Trout. The Taiwan section relies on the National Museum of Taiwan History's collection article on soda history. The lesson is text only.",
+  "timeline": [
+    {
+      "year": "1959",
+      "label": "Volvo's three-point seat belt",
+      "detail": "Volvo engineer Nils Bohlin's three-point belt goes into Volvo cars, and the company leaves the design open for other carmakers to use."
+    },
+    {
+      "year": "1962",
+      "label": "Avis: 'We try harder'",
+      "detail": "New chief executive Robert Townsend hires Doyle Dane Bernbach; copywriter Paula Green and art director Helmut Krone turn second place into a promise."
+    },
+    {
+      "year": "1963",
+      "label": "Avis turns a profit",
+      "detail": "Time reports that Avis moved from a $3.2 million loss in 1962 to a $1.2 million profit in 1963, its first profit in 13 years."
+    },
+    {
+      "year": "1968",
+      "label": "7Up becomes 'the Uncola'",
+      "detail": "J. Walter Thompson's Chicago office repositions the lemon-lime drink as the alternative to cola. In the same year Coca-Cola officially goes on sale in Taiwan."
+    },
+    {
+      "year": "1969",
+      "label": "Trout names positioning",
+      "detail": "Jack Trout's article ''Positioning' is a game people play in today's me-too market place' appears in Industrial Marketing in June."
+    },
+    {
+      "year": "1972",
+      "label": "'The Positioning Era Cometh'",
+      "detail": "Al Ries and Jack Trout publish a three-part series in Advertising Age on 24 April, 1 May and 8 May."
+    },
+    {
+      "year": "1981",
+      "label": "The book",
+      "detail": "McGraw-Hill publishes Positioning: The Battle for Your Mind."
+    },
+    {
+      "year": "1996",
+      "label": "Porter's 'What Is Strategy?'",
+      "detail": "Michael Porter argues in Harvard Business Review that strategic positioning means choosing different activities and making trade-offs."
+    },
+    {
+      "year": "2017",
+      "label": "Jack Trout dies",
+      "detail": "Trout dies on 4 June 2017 in Old Greenwich, Connecticut, at 82."
+    },
+    {
+      "year": "2022",
+      "label": "Al Ries dies",
+      "detail": "Ries dies on 7 October 2022 at his home in Atlanta, at 95."
+    }
+  ],
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "Advertising in the age of the big idea",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the 1950s and 1960s, American advertising was dominated by two styles. One was the 'unique selling proposition', associated with Rosser Reeves of the Ted Bates agency, which repeated a single product claim until people remembered it. The other was the so-called creative revolution led by agencies such as Doyle Dane Bernbach, which won attention with wit, honesty and clean layouts. Both styles assumed that the main job of advertising was to say something about the product, and to say it well."
+        },
+        {
+          "type": "p",
+          "text": "By the late 1960s this assumption was under strain. Television, magazines and radio carried far more advertising than a decade earlier, and many products in a category were close copies of one another. Jack Trout, then working in advertising in New York, argued that the problem was no longer how to describe the product. The problem was that buyers were flooded with messages and protected themselves by ignoring most of them."
+        }
+      ]
+    },
+    {
+      "id": "framework",
+      "kicker": "The framework",
+      "title": "The ladder in the mind",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Trout's June 1969 article in Industrial Marketing was titled ''Positioning' is a game people play in today's me-too market place'. Its central claim was that a company does not position a product; it positions the product in the mind of the prospect. Because people can only hold a small amount of information about any category, they rank brands on something like a mental ladder, with the leader on the top rung and only a few others below it. A new message succeeds only if it connects to what is already in the mind."
+        },
+        {
+          "type": "p",
+          "text": "In April and May 1972, Trout and his partner Al Ries expanded the idea in a three-part series in Advertising Age called 'The Positioning Era Cometh'. They argued that creativity alone was no longer the key to success, and that marketers had to start from the customer's existing perceptions. In 1981 they turned the material into the book Positioning: The Battle for Your Mind. The book's main ideas can be summarized as a few rules."
+        },
+        {
+          "type": "list",
+          "items": [
+            "We live in an over-communicated society. Because there are too many products and too many messages, the mind filters out almost everything, so the message must be simple and focused on one idea.",
+            "Being first in the mind is the easiest way to win. People remember the first brand that occupies a category, and that brand tends to keep its lead for a long time. A newcomer usually cannot win by claiming to be better than the leader.",
+            "If you are not first, position against the leader. A brand can relate itself to the brand already on the top rung, as Avis did with Hertz and 7Up did with the colas, instead of pretending the leader does not exist.",
+            "Find a hole in the mind. A brand can claim an open position, such as a price level, a size, a user group or a single attribute, that no competitor already owns.",
+            "Reposition the competition. Sometimes the only way to make room for a new idea is to change how people see an existing one, as Tylenol did with aspirin.",
+            "Beware of line extension. Putting a strong brand name on many different products can blur what the name stands for in the mind."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Positioning, in this sense, is a theory about perception rather than about the product. The product still has to be good, but the strategy starts with the question of what customers already believe and which single word or idea the company can own."
+        },
+        {
+          "type": "people",
+          "people": [
+            {
+              "name": "Jack Trout",
+              "text": "American marketing strategist (1935–2017) who introduced the term positioning in a 1969 Industrial Marketing article and co-wrote Positioning: The Battle for Your Mind."
+            },
+            {
+              "name": "Al Ries",
+              "text": "American marketing strategist (1926–2022), Trout's partner, co-author of the 1972 Advertising Age series and the 1981 book, and later founder with his daughter Laura Ries of Ries & Ries."
+            },
+            {
+              "name": "Rosser Reeves",
+              "text": "Ted Bates agency executive associated with the 'unique selling proposition', the repeated single product claim that dominated 1950s advertising."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cases",
+      "kicker": "Cases",
+      "title": "Avis, 7Up, Tylenol and Volvo",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avis is the classic example of positioning against the leader, and Ries and Trout use it in their book. In 1962 Avis was a distant second to Hertz in car rental and had been losing money for years. Its new chief executive, Robert Townsend, hired Doyle Dane Bernbach. The copywriter Paula Green and the art director Helmut Krone produced ads that admitted the company's weakness: 'Avis is only No. 2 in rent a cars. So why go with us? We try harder.' The ads turned second place into a reason to choose Avis, because a company that is not the leader has to work harder for every customer. According to Time, Avis moved from a $3.2 million loss in 1962 to a $1.2 million profit in 1963, its first profit in 13 years. The campaign also worked because it was true inside the company: Townsend used it as a standard for staff, so the promise matched the service."
+        },
+        {
+          "type": "p",
+          "text": "Seven-Up shows how a brand can escape a narrow position. In 1967, as the Hartman Center at Duke University recounts, most Americans thought of 7Up as a mixer or as something to settle an upset stomach. The Seven-Up Company in St. Louis hired J. Walter Thompson's Chicago office, which in 1968 launched 'the Uncola'. Instead of saying that 7Up tasted good, the campaign defined it by what it was not. Coca-Cola and Pepsi were the colas; 7Up was the clear, fresh alternative. The idea fitted the counterculture of the late 1960s, and the campaign later used psychedelic posters and billboards. For Ries and Trout, this was a perfect example of linking a product to the category leader in the customer's mind."
+        },
+        {
+          "type": "p",
+          "text": "Tylenol illustrates repositioning the competition. Johnson & Johnson's acetaminophen pain reliever entered a market where aspirin was the default. Rather than claim to be a better pain reliever, Tylenol's advertising stressed that aspirin could irritate the stomach and was unsuitable for some people, presenting Tylenol as the choice 'for the millions who should not take aspirin'. The ads did not change aspirin itself. They changed what people believed about aspirin, and that opened a space for Tylenol in the mind."
+        },
+        {
+          "type": "p",
+          "text": "Volvo is a case of owning a single word over a long time. In 1959 Volvo put Nils Bohlin's three-point seat belt into its cars and allowed other manufacturers to use the design. Over the following decades the company kept connecting its name to safety in its engineering, its research and its advertising. My reading is that Volvo followed the positioning rule of owning one idea: many buyers who know little about cars still associate Volvo with safety, and that association has lasted longer than any single model."
+        },
+        {
+          "type": "people",
+          "people": [
+            {
+              "name": "Robert Townsend",
+              "text": "Chief executive of Avis from 1962 who hired Doyle Dane Bernbach and later wrote the management book Up the Organization (1970)."
+            },
+            {
+              "name": "Paula Green",
+              "text": "Doyle Dane Bernbach copywriter (1923–2015) who wrote the Avis 'We try harder' campaign and later 'Look for the Union Label' for the ILGWU."
+            },
+            {
+              "name": "Helmut Krone",
+              "text": "Doyle Dane Bernbach art director who designed the Avis 'We try harder' ads."
+            },
+            {
+              "name": "Nils Bohlin",
+              "text": "Swedish Volvo engineer who designed the three-point seat belt introduced in 1959."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "porter",
+      "kicker": "Another meaning",
+      "title": "Porter's strategic positioning",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Business schools use the word positioning in a second sense, which comes from Michael Porter. In his 1996 Harvard Business Review article 'What Is Strategy?', Porter argued that operational effectiveness, meaning doing the same things better than rivals, is not strategy, because competitors can copy best practices. Strategy is the creation of a unique and valuable position through a different set of activities, and it requires trade-offs: choosing what not to do. He described three sources of position: serving a variety of products (variety-based), serving most needs of a particular group (needs-based), and serving customers who are reached in a different way (access-based). His examples include Southwest Airlines and IKEA."
+        },
+        {
+          "type": "p",
+          "text": "The two meanings fit together. Ries and Trout ask what place a brand occupies in the customer's mind; Porter asks what activities the company must perform to deserve that place and make it hard to copy. Avis needed both: an advertising position as the hard-working number two, and operations that actually delivered faster, cleaner service."
+        },
+        {
+          "type": "people",
+          "people": [
+            {
+              "name": "Michael Porter",
+              "text": "Harvard Business School professor known for the five forces and for the 1996 HBR article 'What Is Strategy?'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "kicker": "Limits",
+      "title": "What positioning cannot do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The first limit is that a position must be true. The Avis line worked because the company changed its behaviour; a position that the product does not support will be exposed by experience and word of mouth."
+        },
+        {
+          "type": "p",
+          "text": "The second limit is that positions can become traps. 7Up's earlier identity as a mixer and a stomach remedy shows how a narrow position can hold a brand back, and a brand that owns one word may struggle when the market moves past that word."
+        },
+        {
+          "type": "p",
+          "text": "The third limit is that the original theory was written for mass advertising in a world of a few television networks and many magazines. In a world of search, social media and recommendations, customers meet brands in more fragmented ways. The core insight, that people simplify crowded categories into a few names, still holds, but the channels for building a position have changed."
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere",
+      "title": "Taiwan in 1968: the cola arrives",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In 1968, the same year 7Up became the Uncola in the United States, Coca-Cola officially went on sale in Taiwan through a local licensed bottler. According to the National Museum of Taiwan History's collection article on the island's soda history, the local leader 黑松 (HeySong) had already launched its own 黑松可樂 and relied on its dense distribution network, production capacity and advertising to resist the newcomer, and it kept its lead in carbonated drinks. Its 黑松沙士, a sarsaparilla soda with no direct American cola rival, also gave it a flavour position that Coca-Cola could not easily attack. The episode is a local example of a leader defending its rung on the ladder rather than a challenger climbing it."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "What the idea became",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ries and Trout went on to write Marketing Warfare (1986) and The 22 Immutable Laws of Marketing (1993), and positioning became a standard part of marketing textbooks, where a 'positioning statement' describes the target customer, the category, the point of difference and the reason to believe. When Trout died in 2017 and Ries in 2022, The New York Times obituaries described both men as the strategists who taught companies to fight for space in consumers' minds."
+        },
+        {
+          "type": "p",
+          "text": "For a small shop, the lesson is to choose. A vintage shop that tries to be cheap, luxurious, trendy, archival and charitable all at once gives customers nothing simple to remember. A shop that owns one clear idea, and then makes its selection, prices and service consistent with that idea, is easier to recommend to a friend."
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "kicker": "One question",
+      "title": "For cool dairy",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "If a customer in Taipei could remember only one word or short phrase about cool dairy, what should it be? Is it the era of the clothes, the quality of the pieces, the fact that proceeds go to Taiwan women's organizations, or something else? Which existing vintage shop or brand is on the top rung of that ladder now, and should cool dairy position itself against that leader or find an open hole in the mind?"
+        }
+      ]
+    }
+  ],
+  "read": [
+    {
+      "title": "Jack Trout, ''Positioning' is a game people play in today's me-too market place' (Industrial Marketing, June 1969)",
+      "url": "https://innismaggiore.com/jack-trout-original-positioning-article-industrial-marketing-1969",
+      "note": "The full text of the article that introduced the term."
+    },
+    {
+      "title": "Ries, 'The Original Positioning Articles'",
+      "url": "https://ries.com/about/positioning-articles",
+      "note": "The Ries company's archive of the 1969 and 1972 articles."
+    },
+    {
+      "title": "Michael E. Porter, 'What Is Strategy?' (Harvard Business Review, November–December 1996)",
+      "url": "https://hbr.org/1996/11/what-is-strategy",
+      "note": "The other meaning of positioning: activities, trade-offs and fit."
+    },
+    {
+      "title": "'Al Ries, Adman Who Sought a Portal Into Consumers' Brains, Dies at 95' (The New York Times, 19 October 2022)",
+      "url": "https://www.nytimes.com/2022/10/19/business/media/al-ries-dead.html",
+      "note": "Obituary that summarizes Ries's career and the positioning idea."
+    },
+    {
+      "title": "'Jack Trout, Who Fought for Consumers' Minds and Money, Dies at 82' (The New York Times, 7 June 2017)",
+      "url": "https://www.nytimes.com/2017/06/07/business/jack-trout-dead-marketing-strategist-product-positioning.html",
+      "note": "Obituary of the man who coined the term."
+    },
+    {
+      "title": "'Hertz vs. Avis advertising wars' (Slate, August 2013)",
+      "url": "https://slate.com/business/2013/08/hertz-vs-avis-advertising-wars-how-an-ad-firm-made-a-virtue-out-of-second-place.html",
+      "note": "How Doyle Dane Bernbach made a virtue out of second place."
+    },
+    {
+      "title": "'Uncola: Seven-Up, Counterculture and the Making of an American Brand' (Duke University Libraries, 2017)",
+      "url": "https://blogs.library.duke.edu/rubenstein/2017/12/04/uncola/",
+      "note": "The archive story of the 1968 campaign."
+    },
+    {
+      "title": "國立臺灣歷史博物館，〈從彈珠汽水到黑松沙士，回顧百年來臺灣的汽水爭霸戰〉",
+      "url": "https://collections.nmth.gov.tw/article.aspx?a=248",
+      "note": "Taiwan's soda history, including Coca-Cola's 1968 arrival."
+    }
+  ],
+  "listen": [],
+  "watch": [],
+  "fun_fact": {
+    "title": "7Up once contained lithium",
+    "text": "When Charles Leiper Grigg launched his lemon-lime drink in St. Louis in October 1929, it was called Bib-Label Lithiated Lemon-Lime Soda and contained lithium citrate, the same compound later used as a mood-stabilizing medicine. The lithium was removed in 1948. Long before it became the Uncola, the drink's first position was something close to a tonic, which helps explain why it took a whole campaign in 1968 to make people see it as an everyday soda."
+  },
+  "glossary": [
+    {
+      "term": "Positioning",
+      "aliases": [
+        "positioning",
+        "position"
+      ],
+      "explain": "Ries and Trout's idea that a brand must win one clear place in the customer's mind, defined in relation to competitors."
+    },
+    {
+      "term": "Ladder in the mind",
+      "aliases": [
+        "mental ladder",
+        "ladder"
+      ],
+      "explain": "The short ranked list of brands a person keeps for each product category, with the leader on the top rung."
+    },
+    {
+      "term": "Over-communicated society",
+      "aliases": [
+        "over-communicated"
+      ],
+      "explain": "Ries and Trout's description of a market so full of messages that people filter out almost all of them."
+    },
+    {
+      "term": "Positioning against the leader",
+      "aliases": [
+        "against the leader",
+        "position against the leader"
+      ],
+      "explain": "A challenger's strategy of defining itself in relation to the brand on the top rung, as Avis did with Hertz."
+    },
+    {
+      "term": "Repositioning the competition",
+      "aliases": [
+        "reposition the competition"
+      ],
+      "explain": "Changing how customers see an existing rival so that a space opens for a new product, as Tylenol did with aspirin."
+    },
+    {
+      "term": "Line extension",
+      "aliases": [
+        "line extension"
+      ],
+      "explain": "Putting an established brand name on new kinds of products, which Ries and Trout warned can blur what the name means."
+    },
+    {
+      "term": "Unique selling proposition",
+      "aliases": [
+        "unique selling proposition",
+        "USP"
+      ],
+      "explain": "Rosser Reeves's approach of repeating one specific product claim that competitors do not make."
+    },
+    {
+      "term": "Creative revolution",
+      "aliases": [
+        "creative revolution"
+      ],
+      "explain": "The 1960s style of witty, honest, design-led advertising associated with agencies such as Doyle Dane Bernbach."
+    },
+    {
+      "term": "Strategic positioning",
+      "aliases": [
+        "strategic positioning"
+      ],
+      "explain": "Porter's meaning: a unique and valuable position created by a different set of activities and protected by trade-offs."
+    },
+    {
+      "term": "Operational effectiveness",
+      "aliases": [
+        "operational effectiveness"
+      ],
+      "explain": "Porter's term for performing similar activities better than rivals, which he argued is necessary but is not strategy."
+    },
+    {
+      "term": "Trade-off",
+      "aliases": [
+        "trade-offs",
+        "trade-off"
+      ],
+      "explain": "In Porter's account, a choice to do one thing that rules out doing another, which makes a position hard to copy."
+    },
+    {
+      "term": "Positioning statement",
+      "aliases": [
+        "positioning statement"
+      ],
+      "explain": "A textbook summary of a brand's target customer, category, point of difference and reason to believe."
+    },
+    {
+      "term": "Jack Trout",
+      "aliases": [
+        "Trout"
+      ],
+      "explain": "American marketing strategist (1935–2017) who coined positioning in 1969 and co-wrote the 1981 book."
+    },
+    {
+      "term": "Al Ries",
+      "aliases": [
+        "Ries"
+      ],
+      "explain": "American marketing strategist (1926–2022) and Trout's co-author on positioning."
+    },
+    {
+      "term": "Rosser Reeves",
+      "aliases": [],
+      "explain": "Ted Bates advertising executive associated with the unique selling proposition."
+    },
+    {
+      "term": "Robert Townsend",
+      "aliases": [
+        "Townsend"
+      ],
+      "explain": "Avis chief executive from 1962 who hired Doyle Dane Bernbach."
+    },
+    {
+      "term": "Paula Green",
+      "aliases": [],
+      "explain": "Doyle Dane Bernbach copywriter (1923–2015) who wrote 'We try harder' for Avis."
+    },
+    {
+      "term": "Helmut Krone",
+      "aliases": [
+        "Krone"
+      ],
+      "explain": "Doyle Dane Bernbach art director of the Avis campaign."
+    },
+    {
+      "term": "Nils Bohlin",
+      "aliases": [
+        "Bohlin"
+      ],
+      "explain": "Volvo engineer who designed the three-point seat belt introduced in 1959."
+    },
+    {
+      "term": "Michael Porter",
+      "aliases": [
+        "Porter"
+      ],
+      "explain": "Harvard Business School strategist, author of the five forces and 'What Is Strategy?'."
+    },
+    {
+      "term": "Charles Leiper Grigg",
+      "aliases": [
+        "Grigg"
+      ],
+      "explain": "St. Louis businessman who launched the drink that became 7Up in 1929."
+    },
+    {
+      "term": "Doyle Dane Bernbach",
+      "aliases": [
+        "DDB"
+      ],
+      "explain": "New York advertising agency at the centre of the 1960s creative revolution, which made the Avis campaign."
+    },
+    {
+      "term": "J. Walter Thompson",
+      "aliases": [
+        "JWT"
+      ],
+      "explain": "Advertising agency whose Chicago office created the 1968 Uncola campaign for 7Up."
+    },
+    {
+      "term": "Avis",
+      "aliases": [],
+      "explain": "American car-rental company, second to Hertz in the early 1960s, famous for 'We try harder'."
+    },
+    {
+      "term": "Hertz",
+      "aliases": [],
+      "explain": "The leading American car-rental company that Avis positioned itself against."
+    },
+    {
+      "term": "7Up",
+      "aliases": [
+        "Seven-Up"
+      ],
+      "explain": "Lemon-lime soft drink repositioned as 'the Uncola' in 1968."
+    },
+    {
+      "term": "The Uncola",
+      "aliases": [
+        "Uncola"
+      ],
+      "explain": "J. Walter Thompson's 1968 campaign defining 7Up as the alternative to Coca-Cola and Pepsi."
+    },
+    {
+      "term": "We try harder",
+      "aliases": [
+        "We try harder"
+      ],
+      "explain": "Doyle Dane Bernbach's 1962 Avis slogan that turned being number two into a promise."
+    },
+    {
+      "term": "Tylenol",
+      "aliases": [],
+      "explain": "Johnson & Johnson's acetaminophen pain reliever, positioned for people who should not take aspirin."
+    },
+    {
+      "term": "Volvo",
+      "aliases": [],
+      "explain": "Swedish carmaker whose name has long been associated with safety."
+    },
+    {
+      "term": "Three-point seat belt",
+      "aliases": [
+        "three-point belt"
+      ],
+      "explain": "The lap-and-shoulder belt designed by Nils Bohlin and introduced by Volvo in 1959."
+    },
+    {
+      "term": "Positioning: The Battle for Your Mind",
+      "aliases": [
+        "Positioning: The Battle for Your Mind"
+      ],
+      "explain": "Ries and Trout's 1981 book published by McGraw-Hill."
+    },
+    {
+      "term": "The Positioning Era Cometh",
+      "aliases": [
+        "The Positioning Era Cometh"
+      ],
+      "explain": "Ries and Trout's three-part Advertising Age series of April and May 1972."
+    },
+    {
+      "term": "Industrial Marketing",
+      "aliases": [],
+      "explain": "Trade magazine that published Trout's first positioning article in June 1969."
+    },
+    {
+      "term": "Advertising Age",
+      "aliases": [],
+      "explain": "American advertising trade paper that ran 'The Positioning Era Cometh' in 1972."
+    },
+    {
+      "term": "What Is Strategy?",
+      "aliases": [
+        "What Is Strategy?"
+      ],
+      "explain": "Michael Porter's 1996 Harvard Business Review article on strategic positioning."
+    },
+    {
+      "term": "Marketing Warfare",
+      "aliases": [],
+      "explain": "Ries and Trout's 1986 book applying military strategy to competition between brands."
+    },
+    {
+      "term": "The 22 Immutable Laws of Marketing",
+      "aliases": [],
+      "explain": "Ries and Trout's 1993 book of marketing rules."
+    },
+    {
+      "term": "Up the Organization",
+      "aliases": [],
+      "explain": "Robert Townsend's 1970 management book."
+    },
+    {
+      "term": "黑松",
+      "aliases": [
+        "HeySong"
+      ],
+      "explain": "Taiwan's long-time leading soft-drink company, maker of 黑松汽水 and 黑松沙士."
+    },
+    {
+      "term": "黑松沙士",
+      "aliases": [],
+      "explain": "HeySong's sarsaparilla soda, a flavour position without a direct American cola rival."
+    }
+  ]
+}
