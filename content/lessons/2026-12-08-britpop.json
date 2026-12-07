@@ -1,0 +1,901 @@
+{
+  "slug": "britpop",
+  "date": "2026-12-08",
+  "subject": "music",
+  "related": [
+    "british-invasion",
+    "glam-rock",
+    "punk",
+    "indie-rock",
+    "shoegaze",
+    "riot-grrrl",
+    "two-tone",
+    "taiwan-campus-folk"
+  ],
+  "title": "Britpop: Guitars, Union Jacks and Cool Britannia (c. 1992–1997)",
+  "dek": "In the early 1990s British guitar music was losing to Seattle. Within three years a handful of London, Manchester and Sheffield bands had turned that around: Suede, Blur, Oasis and Pulp filled the charts with catchy songs about British life, the newspapers staged a chart war between Blur and Oasis, and a new Labour prime minister invited rock stars to Downing Street. This lesson follows Britpop from its roots in the Kinks and the Smiths to Knebworth, 'Common People' and the hangover of 1997, and looks closely at the women who fronted bands in a scene the press often sold as a lads' party.",
+  "era": "About 1992 to 1997, centred on London (especially Camden), Manchester and Sheffield, with roots in 1960s British pop and 1980s indie, and an afterlife in the post-Britpop bands of the late 1990s and the 2025 Oasis reunion tour",
+  "reading_minutes": 20,
+  "honesty": "This lesson keeps to dates, names, chart positions, sales figures and quotations documented in the English Wikipedia articles Britpop, Cool Britannia, Suede (band), Blur (band), Oasis (band), Pulp (band), Elastica, Sleeper (band), Echobelly, Common People, Wonderwall (song), Supergrass, Justine Frischmann, Louise Wener, Shibuya-kei and Spring Scream, and the Chinese Wikipedia article 魔岩唱片. Where sources disagree (for example, about which debut album was the 'fastest-selling' and when), the lesson says so instead of picking one. The analysis sections are my own summary, not claims from a single source.",
+  "timeline": [
+    {
+      "year": "1988",
+      "label": "'There She Goes'",
+      "detail": "The Liverpool band the La's release 'There She Goes'. Rolling Stone later called it a founding piece of Britpop, and Noel Gallagher said Oasis wanted to finish what the La's started."
+    },
+    {
+      "year": "Dec 1988",
+      "label": "Blur form as Seymour",
+      "detail": "Damon Albarn, Graham Coxon, Alex James and Dave Rowntree come together around Goldsmiths College in London. Food Records signs them and renames them Blur."
+    },
+    {
+      "year": "1989",
+      "label": "Suede form in London",
+      "detail": "Brett Anderson, Justine Frischmann and Mat Osman start Suede. Bernard Butler soon joins on guitar."
+    },
+    {
+      "year": "1991",
+      "label": "Oasis form in Manchester",
+      "detail": "A band called the Rain takes Liam Gallagher as singer and becomes Oasis. His older brother Noel joins a few months later and takes over the songwriting."
+    },
+    {
+      "year": "Spring 1992",
+      "label": "'The Drowners' and 'Popscene'",
+      "detail": "Suede's first single and Blur's 'Popscene' come out around the same time. The journalist John Harris later suggested this is where Britpop began."
+    },
+    {
+      "year": "Apr 1993",
+      "label": "'Yanks go home!'",
+      "detail": "Select magazine puts Brett Anderson in front of a Union Flag with the headline 'Yanks go home!', with features on Suede, Pulp, Saint Etienne, the Auteurs and Denim."
+    },
+    {
+      "year": "May 1993",
+      "label": "Oasis at King Tut's",
+      "detail": "Creation Records boss Alan McGee sees Oasis play at King Tut's Wah Wah Hut in Glasgow, a gig they were not booked for, and signs them."
+    },
+    {
+      "year": "Apr 1994",
+      "label": "Parklife and the death of Kurt Cobain",
+      "detail": "Blur release Parklife the same month that Nirvana's Kurt Cobain dies. British guitar music becomes the dominant rock sound in the country."
+    },
+    {
+      "year": "Aug 1994",
+      "label": "Definitely Maybe",
+      "detail": "Oasis's debut album is reported as breaking Suede's record for the fastest-selling debut. It is later certified 7× Platinum in the UK."
+    },
+    {
+      "year": "Mar 1995",
+      "label": "Elastica's debut",
+      "detail": "Justine Frischmann's band Elastica release their first album, whose first-week sales pass Definitely Maybe's."
+    },
+    {
+      "year": "May 1995",
+      "label": "'Common People'",
+      "detail": "Pulp release 'Common People', a satire of rich people who want to live like the poor. It reaches No. 2 and becomes the scene's signature song."
+    },
+    {
+      "year": "Aug 1995",
+      "label": "The Battle of Britpop",
+      "detail": "Blur's 'Country House' and Oasis's 'Roll with It' are released on the same day. Blur win the week, 274,000 copies to 216,000."
+    },
+    {
+      "year": "Oct 1995",
+      "label": "(What's the Story) Morning Glory?",
+      "detail": "Oasis's second album, with 'Wonderwall', goes on to sell more than four million copies in the UK."
+    },
+    {
+      "year": "Aug 1996",
+      "label": "Knebworth",
+      "detail": "Oasis play two nights at Knebworth Park to 125,000 people each night. About 2.5 million people applied for tickets."
+    },
+    {
+      "year": "May 1997",
+      "label": "New Labour wins",
+      "detail": "Tony Blair wins a landslide general election and invites high-profile musicians to 10 Downing Street. 'Cool Britannia' becomes a political slogan."
+    },
+    {
+      "year": "Aug 1997",
+      "label": "Be Here Now",
+      "detail": "Oasis's third album sells 696,000 copies in its first week, the fastest-selling album in UK chart history, but is soon criticised as bloated. Jon Savage later called it the moment Britpop ended."
+    },
+    {
+      "year": "1997",
+      "label": "OK Computer and Urban Hymns",
+      "detail": "Radiohead and the Verve release acclaimed, more melancholy albums, and attention moves to them and to the post-Britpop bands that follow."
+    }
+  ],
+  "read": [
+    {
+      "title": "Wikipedia — Britpop",
+      "url": "https://en.wikipedia.org/wiki/Britpop",
+      "note": "The whole movement: roots, the 'big four', the Battle of Britpop, decline, revivals and the gender critiques."
+    },
+    {
+      "title": "Wikipedia — Cool Britannia",
+      "url": "https://en.wikipedia.org/wiki/Cool_Britannia",
+      "note": "How a 1967 joke song title became a Ben & Jerry's flavour and then a New Labour slogan."
+    },
+    {
+      "title": "Wikipedia — Suede (band)",
+      "url": "https://en.wikipedia.org/wiki/Suede_(band)",
+      "note": "The first band the British press sold as an answer to grunge."
+    },
+    {
+      "title": "Wikipedia — Blur (band)",
+      "url": "https://en.wikipedia.org/wiki/Blur_(band)",
+      "note": "From Seymour at Goldsmiths to the 'Life' trilogy and the American-influenced Blur."
+    },
+    {
+      "title": "Wikipedia — Oasis (band)",
+      "url": "https://en.wikipedia.org/wiki/Oasis_(band)",
+      "note": "The Gallagher brothers, Creation Records, Knebworth and the reunions."
+    },
+    {
+      "title": "Wikipedia — Pulp (band)",
+      "url": "https://en.wikipedia.org/wiki/Pulp_(band)",
+      "note": "A Sheffield band that formed in 1978 and waited sixteen years to become famous."
+    },
+    {
+      "title": "Wikipedia — Common People",
+      "url": "https://en.wikipedia.org/wiki/Common_People",
+      "note": "The story behind the song, from the Greek art student to the Casiotone keyboard."
+    },
+    {
+      "title": "Wikipedia — Elastica",
+      "url": "https://en.wikipedia.org/wiki/Elastica",
+      "note": "Justine Frischmann's band, its record-breaking debut and its slow collapse."
+    },
+    {
+      "title": "Wikipedia — Sleeper (band)",
+      "url": "https://en.wikipedia.org/wiki/Sleeper_(band)",
+      "note": "Louise Wener's band, including the fake NME review she sent to labels."
+    },
+    {
+      "title": "Wikipedia — Echobelly",
+      "url": "https://en.wikipedia.org/wiki/Echobelly",
+      "note": "Sonya Madan's band, admired by Morrissey and courted by Madonna's label."
+    },
+    {
+      "title": "Wikipedia — Shibuya-kei",
+      "url": "https://en.wikipedia.org/wiki/Shibuya-kei",
+      "note": "The Tokyo record-shop scene that was happening at the same time."
+    }
+  ],
+  "watch": [],
+  "listen": [],
+  "fun_fact": {
+    "title": "Oasis were named after a leisure centre in Swindon",
+    "text": "When the Manchester band the Rain needed a new name, Liam Gallagher took one from a poster in the bedroom he had shared with his brother Noel as a child. It was an Inspiral Carpets tour poster, and one of the venues listed on it was the Oasis Leisure Centre in Swindon, a sports and swimming complex. Noel Gallagher had worked as a roadie for the Inspiral Carpets, so one of the biggest British bands of the decade was, in a roundabout way, named after a municipal swimming pool on another band's tour."
+  },
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "Before Britpop: the Kinks, the Smiths, Madchester and the grunge invasion",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Britpop was less a single musical style than a moment, and the bands it grouped together had different influences. What they shared was a reverence for older British pop. Blur drew on the Kinks and early Pink Floyd, Oasis on the Beatles, and Elastica on arty punk bands such as Wire and Adam and the Ants. The Kinks' Ray Davies and XTC's Andy Partridge are sometimes called the 'godfathers' of Britpop, although Davies has disputed the title. From the 1970s the bands took glam rock and punk, and from the 1980s they took indie pop."
+        },
+        {
+          "type": "p",
+          "text": "The most direct ancestors were the British indie bands of the 1980s. Almost every Britpop band was influenced by the Smiths. The Madchester scene of the late 1980s, led by the Stone Roses, Happy Mondays, James and Inspiral Carpets, showed that indie bands could write catchy songs about having a good time and get into the charts. In 1991 James's 'Sit Down' reached No. 2. The Liverpool band the La's had already released 'There She Goes' in 1988, a song Rolling Stone later described as part of Britpop's foundation."
+        },
+        {
+          "type": "p",
+          "text": "By the early 1990s, however, the energy had moved across the Atlantic. The Stone Roses had gone quiet, and American grunge bands such as Nirvana dominated the music papers and the indie charts. In Britain, the most admired new guitar bands were the shoegazers, whose music was dreamy, loud and introspective, and whose members famously stared at their effects pedals on stage. Britpop was, in part, a reaction against both. It was bright and catchy where grunge was dark, and outward-looking where shoegaze was inward."
+        },
+        {
+          "type": "p",
+          "text": "The name itself has a messy history. The music journalist John Robb said he used the word 'Britpop' in the late 1980s in Sounds magazine for bands like the La's and the Stone Roses. Stuart Maconie used it in 1993. The press also tried other labels, such as 'the New Mod' and 'Lion Pop', and the NME's 'new wave of new wave' for the more punk-sounding bands. Only in 1994 did 'Britpop' become the standard word for the scene."
+        }
+      ]
+    },
+    {
+      "id": "origins",
+      "kicker": "Origins",
+      "title": "1992–1994: Suede, Blur and 'Yanks go home!'",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "John Harris suggested that Britpop started in the spring of 1992, when Suede's first single 'The Drowners' and Blur's 'Popscene' came out around the same time. Suede, formed in London in 1989 by Brett Anderson, Justine Frischmann and Mat Osman, were the first of the new guitar bands that the British press embraced as an answer to grunge. Melody Maker called them 'The Best New Band in Britain' in 1992. Their glam-influenced debut album, Suede, reached No. 1 in 1993 and won the Mercury Music Prize. Sources describe it either as the fastest-selling debut in nearly a decade or as the fastest-selling debut in UK history."
+        },
+        {
+          "type": "p",
+          "text": "In April 1993 Select magazine put Brett Anderson on its cover in front of a Union Flag with the headline 'Yanks go home!', alongside features on Suede, the Auteurs, Denim, Saint Etienne and Pulp. The issue helped create the idea that a new British movement was emerging. Suede themselves never liked the label. Their second album, Dog Man Star (1994), was a dark and ambitious record whose sessions ended with guitarist Bernard Butler leaving the band. It sold disappointingly at the time but is now often called one of the great rock albums."
+        },
+        {
+          "type": "p",
+          "text": "Blur had started in December 1988 as a band called Seymour, named after the J. D. Salinger story 'Seymour: An Introduction'. Damon Albarn, Alex James and Graham Coxon knew each other through Goldsmiths College in London, and Dave Rowntree played drums. Food Records signed them and asked them to change their name. After an unhappy American tour in the spring of 1992, Albarn began to resent the way American culture was seeping into Britain. Frischmann, who was by then his girlfriend, later said they felt there should be 'some sort of manifesto for the return of Britishness'."
+        },
+        {
+          "type": "p",
+          "text": "Blur's answer was Modern Life Is Rubbish (1993), an album full of English characters and places. Asked in 1993 whether Blur were an anti-grunge band, Albarn said: 'If punk was about getting rid of hippies, then I'm getting rid of grunge.' The next album, Parklife (1994), with 'Girls & Boys' and the title track, made Blur arguably the most popular band in the UK. It came out in April 1994, the month Kurt Cobain died, and in the year that followed British guitar music became the dominant rock sound in the country. At the 1995 Brit Awards Blur won four awards, including Best British Album for Parklife."
+        }
+      ]
+    },
+    {
+      "id": "oasis",
+      "kicker": "Deep dive",
+      "title": "Oasis: two brothers from Manchester",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Oasis were formed in Manchester in 1991, when a band called the Rain replaced its singer with Liam Gallagher. A few months later Liam asked his older brother Noel to join. Noel, who had worked as a roadie for the Inspiral Carpets, became the band's leader and wrote the songs. In May 1993 the band drove to Glasgow to play at King Tut's Wah Wah Hut, although they were not on the bill. The band and Alan McGee, co-owner of Creation Records, give different accounts of how they got on stage, but McGee saw them play and signed them."
+        },
+        {
+          "type": "p",
+          "text": "Their debut album, Definitely Maybe (1994), was reported as breaking Suede's record for the fastest-selling debut and was eventually certified 7× Platinum in the UK, about 2.1 million copies. Their second album, (What's the Story) Morning Glory? (1995), was even bigger. It sold more than four million copies in the UK, becoming the best-selling British album of the 1990s and the fifth best-selling album in UK chart history. Its single 'Wonderwall' reached No. 2 in the UK and No. 8 in the United States, the band's only top-40 hit on the main American chart."
+        },
+        {
+          "type": "p",
+          "text": "Where Blur sang about suburban characters with a knowing, arty distance, Oasis sold directness: big choruses, loud guitars, and two working-class brothers who said whatever they thought. The Gallaghers were in the tabloids constantly, for their fights with each other and their wild lifestyles. Noel Gallagher dismissed the label altogether: 'We're not Britpop, we're universal rock.' By 1996 Oasis were so influential that the NME used the word 'Noelrock' for bands such as Ocean Colour Scene, Cast and the Boo Radleys that seemed to copy them."
+        },
+        {
+          "type": "p",
+          "text": "The peak came on 10 and 11 August 1996, when Oasis played two nights at Knebworth Park in Hertfordshire to 125,000 people each night, the largest outdoor concerts in UK history at the time. About 2.5 million people applied for the 250,000 tickets. A year later Be Here Now sold 696,000 copies in its first week, the fastest-selling album in UK chart history, but critics, fans and eventually Noel Gallagher himself turned against its long, overproduced songs."
+        }
+      ]
+    },
+    {
+      "id": "battle",
+      "kicker": "The scene",
+      "title": "The Battle of Britpop, Pulp and 'Common People'",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In August 1995 the rivalry between Blur and Oasis became national news. The two bands had praised each other at first, but by the summer they were trading insults: Oasis called Blur's music 'Chas & Dave chimney sweep music', and Blur called Oasis 'Oasis Quo', after the famously unchanging band Status Quo. When Blur's 'Country House' and Oasis's 'Roll with It' were scheduled for release on the same day, the NME's 12 August cover called it the 'British Heavyweight Championship'. The battle was also read as a contest of class and region: northern, working-class Oasis against southern, art-school Blur."
+        },
+        {
+          "type": "p",
+          "text": "In what was the best week for UK singles sales in a decade, 'Country House' sold 274,000 copies and 'Roll with It' sold 216,000. Blur took No. 1, and their bassist Alex James wore an Oasis T-shirt when they performed it on Top of the Pops. In the long run, though, Oasis sold far more records at home and abroad. Many years later Noel Gallagher said he thought both songs were bad, and he and Damon Albarn have since become friends and collaborators."
+        },
+        {
+          "type": "p",
+          "text": "Pulp, from Sheffield, were the oldest of the 'big four'. Jarvis Cocker had formed the band in 1978, and they struggled through the 1980s before His 'n' Hers (1994) brought them a Mercury Prize nomination. Their line-up at their peak included Candida Doyle on keyboards, one of the few women in the major Britpop bands. Cocker's lyrics were 'kitchen sink drama': close, funny and often uncomfortable stories about sex, class and ordinary British life."
+        },
+        {
+          "type": "p",
+          "text": "'Common People', released in May 1995, is the clearest example. Cocker wrote it after meeting a Greek art student while he was studying at Central Saint Martins in London; in the song she wants to 'live like common people', and the narrator explains, with growing anger, that poverty is not a costume she can take off. He worked out the tune on a cheap Casiotone keyboard. The song reached No. 2, and Pulp's album Different Class (1995) reached No. 1, won the Mercury Prize and sold more than 1.3 million copies in the UK. In 2014 BBC Radio 6 Music listeners voted 'Common People' their favourite Britpop song."
+        },
+        {
+          "type": "p",
+          "text": "Around the big four came many other bands. Supergrass, from Oxford, had a debut, I Should Coco (1995), that was Parlophone's best-selling debut since the Beatles' Please Please Me, and their single 'Alright' stayed in the UK top three for a month. Sleeper, Menswear, Cast, Ocean Colour Scene and the Boo Radleys all had hits. Melody Maker declared that 'Camden is to 1995 what Seattle was to 1992'. In Wales the Manic Street Preachers and later Catatonia led what the press called 'Cool Cymru'."
+        }
+      ]
+    },
+    {
+      "id": "women",
+      "kicker": "Deep dive",
+      "title": "The women of Britpop",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Britpop was often sold as a boys' scene. The era overlapped with 'lad culture', the binge drinking and unashamed maleness associated with Loaded magazine, and scholars and journalists have since argued that the way the press packaged Britpop pushed women's voices to the edges. BBC presenters Jo Whiley and Steve Lamacq have revisited the scene's attitudes to sex and gender in anniversary programmes. Yet several of the period's most successful bands were fronted by women."
+        },
+        {
+          "type": "p",
+          "text": "Justine Frischmann was a founder of Suede before she left in 1991 and formed Elastica in 1992 with Suede's drummer Justin Welch. With Annie Holland on bass and Donna Matthews on guitar, Elastica played short, sharp songs that owed a lot to punk and post-punk. Their debut single 'Stutter' came out in late 1993, and their first album, Elastica (March 1995), broke the record for first-week sales of a debut album in the UK. It also sold well in the United States, where 'Connection' was their biggest hit. The band were later accused of borrowing too heavily from Wire and the Stranglers, and the claims were settled out of court. A long struggle to make a second album, including Frischmann's heroin addiction, produced The Menace in 2000, and the band split up amicably in 2001. Frischmann then helped launch M.I.A., her friend and flatmate, co-writing and producing her early demos including 'Galang', before leaving music to become a painter."
+        },
+        {
+          "type": "p",
+          "text": "Louise Wener met guitarist Jon Stewart in a political philosophy class at Manchester University in 1987, and in London they formed Sleeper. To get record companies interested, Wener sent out a fake NME review, a trick she later called 'pure cheek and cut-and-paste fakery'. Sleeper had eight UK top-40 singles, including 'Inbetweener', three top-ten albums and a song on the Trainspotting soundtrack. After the band split in 1998, Wener wrote four novels and a memoir, Different for Girls (2010), about being a woman in the Britpop music business."
+        },
+        {
+          "type": "p",
+          "text": "Echobelly's singer Sonya Madan was born in Delhi and moved to England at the age of two, which made her one of very few British Asian women in the charts at the time. The band's 1994 album Everyone's Got One reached No. 8. Morrissey became a fan, Madonna wanted to sign them to her Maverick label, and R.E.M. asked them to open on tour. The guitarist Debbie Smith, formerly of Curve, joined in 1994. These women complicated the Union Jack image of Britpop: they wrote about desire, ambition and boredom from a woman's point of view."
+        }
+      ]
+    },
+    {
+      "id": "coolbritannia",
+      "kicker": "Politics",
+      "title": "Cool Britannia and New Labour",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The phrase 'Cool Britannia' began as a joke: it was the title of the first song on the Bonzo Dog Doo-Dah Band's 1967 album Gorilla, a pun on the patriotic song 'Rule, Britannia!'. In 1996 it reappeared as a Ben & Jerry's ice cream flavour. That year the American journalist Stryker McGuire wrote a Newsweek cover story, 'London Rules', calling London 'the coolest city on the planet', and the Conservative government of John Major used 'Cool Britannia' in a November 1996 press release to promote tourism."
+        },
+        {
+          "type": "p",
+          "text": "The term came to describe a whole mid-1990s mood: Britpop, the Spice Girls, the Young British Artists such as Damien Hirst, fashion designers, films like Four Weddings and a Funeral, and the patriotism around the Euro 96 football tournament, which England hosted. The Lightning Seeds' 'Three Lions', with its refrain 'It's coming home', reached No. 1. Noel Gallagher's Union Jack guitar and Geri Halliwell's Union Jack dress at the 1997 Brit Awards became the era's symbols. A few years earlier, Morrissey had been heavily criticised for performing draped in the same flag."
+        },
+        {
+          "type": "p",
+          "text": "Tony Blair, the young leader of the Labour Party, worked hard to associate himself with this optimism. He liked to mention that he had played in a student rock band called Ugly Rumours, and after New Labour won a landslide election in May 1997 he invited high-profile musicians to 10 Downing Street for photographs. For many fans this was the moment the movement lost its edge. A scene that had started in small clubs had become part of a government's image."
+        }
+      ]
+    },
+    {
+      "id": "decline",
+      "kicker": "Decline",
+      "title": "1997: the hangover",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Britpop faded quickly after 1997. Be Here Now disappointed. Blur deliberately turned away from Britishness on their self-titled 1997 album, which borrowed from American lo-fi bands such as Pavement; its 'Song 2' became their best-known song in the United States. Many smaller bands broke up. The Spice Girls, who were part of Cool Britannia but not of Britpop, have been described as having 'snatched the spirit of the age' from the guitar bands."
+        },
+        {
+          "type": "p",
+          "text": "At the same time, attention turned to bands the Britpop press had overlooked. Radiohead's OK Computer and the Verve's Urban Hymns, both released in 1997, were more melancholy and less tied to British places and jokes. They opened the way for the post-Britpop bands, Travis, Stereophonics and especially Coldplay, who wrote introspective songs and sold much better around the world. Cornershop's 'Brimful of Asha', remixed by Fatboy Slim, reached No. 1 in 1998, a late Britpop hit by a band of British Asian musicians singing about Indian film playback singer Asha Bhosle."
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "kicker": "Analysis",
+      "title": "What Britpop was really about",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Britpop is best understood as a story about national identity at a particular moment. After the economic struggles of the 1970s and 1980s and the long years of Conservative government, many young British people wanted to feel that their own culture mattered again, and Britpop gave them songs about their own towns, accents and habits. That was its strength. It was also its limit: the songs were so full of British reference points that most Britpop bands never succeeded in the United States."
+        },
+        {
+          "type": "p",
+          "text": "The movement's relationship to the past was also double-edged. Britpop bands borrowed openly from the 1960s, and the press loved comparing them with the Beatles, the Stones and the Kinks. At its best, as on Parklife or Different Class, this nostalgia was used to say something sharp about the present. At its worst, as critics such as John Harris argued, it became 'a dewy-eyed love of the 1960s' and a belief that 'real music' meant guitars and nothing else."
+        },
+        {
+          "type": "p",
+          "text": "Finally, Britpop shows how easily a music scene can be packaged by others. The Battle of Britpop was largely a media creation, Cool Britannia was used by two prime ministers, and the lad image of the era sold magazines while pushing many women musicians to the margins. Almost every major figure, from Noel Gallagher to Jarvis Cocker, who in 2025 still called it 'a terrible word', later rejected the label."
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere",
+      "title": "What was happening elsewhere at the same time",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the United States, the early 1990s belonged to grunge and alternative rock, the very sound Britpop defined itself against. Riot grrrl was also at its height in Olympia and Washington, D.C., and its feminist punk was far more openly political about gender than anything in the Britpop mainstream."
+        },
+        {
+          "type": "p",
+          "text": "In Tokyo, a scene called Shibuya-kei grew up around the record shops of the Shibuya district, such as HMV Shibuya, Tower Records and Wave, which stocked rare imported records from the West. Its leading acts, Flipper's Guitar and Pizzicato Five, borrowed images from British mod, Italian cinema, op-art and the French New Wave. Like Britpop, it was built on a deep love of 1960s pop, but it looked outward at the whole world rather than at one nation, and Shibuya's shops accounted for more than half of these artists' record sales."
+        },
+        {
+          "type": "p",
+          "text": "In Taiwan, the 1990s were also a time when rock and independent music grew in confidence. In 1992 Landy Chang 張培仁, a former vice-president of Rock Records 滾石唱片, set up 魔岩文化 (Magic Stone), which ran the 中國火 China Fire brand for Beijing rock music and later became the rock and experimental label 魔岩唱片. In 1995 two American residents, Wade Davis and Jimi Moe, held the first Spring Scream 春天吶喊 festival in Kenting, a small gathering of bands that grew into one of Taiwan's best-known independent music festivals. Where Britpop was carried by national tabloids and a prime minister, Taiwan's independent scene was built more slowly, through small labels, festivals and live houses."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "After Britpop: revivals and reunions",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the 2000s a new wave of British guitar bands, the Libertines, Arctic Monkeys, Kaiser Chiefs, Bloc Party and Razorlight, were sometimes called a 'second wave' of Britpop, although they looked more to punk and post-punk than to the 1960s. Blur, Suede and Pulp all reunited between 2009 and 2011, and Pulp's 2025 album More was their first No. 1 album since 1998."
+        },
+        {
+          "type": "p",
+          "text": "The biggest return came in 2024, when Oasis announced that they had reformed. Their Oasis Live '25 tour was a huge success and revived interest in the whole era, including its clothes, its haircuts and its Union Jack imagery. Thirty years on, Britpop has become a vintage style in its own right."
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "kicker": "Think about it",
+      "title": "A question to take with you",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "Britpop sold nostalgia for the 1960s, and decades later the 1990s themselves are now sold as nostalgia. cool dairy sells vintage clothes and wants its proceeds to help Taiwan women's organizations. How can a vintage shop use the pleasure of looking back without hiding the less attractive parts of an era, such as the way Britpop's 'lad culture' sidelined women? Would you tell those stories on the product pages, or keep the shop's story and the clothes separate?"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Britpop",
+      "aliases": [
+        "Brit pop"
+      ],
+      "explain": "A British music and cultural movement of about 1992–1997: catchy guitar music drawing on 1960s British pop, with lyrics about British life."
+    },
+    {
+      "term": "Cool Britannia",
+      "aliases": [],
+      "explain": "A name for the mid-to-late 1990s mood of pride in British culture, covering Britpop, the Spice Girls, the Young British Artists and New Labour."
+    },
+    {
+      "term": "Battle of Britpop",
+      "aliases": [],
+      "explain": "The August 1995 chart contest between Blur's 'Country House' and Oasis's 'Roll with It', released on the same day."
+    },
+    {
+      "term": "grunge",
+      "aliases": [],
+      "explain": "American alternative rock of the late 1980s and early 1990s, centred on Seattle, with heavy guitars and dark lyrics. Nirvana were its biggest band."
+    },
+    {
+      "term": "shoegaze",
+      "aliases": [
+        "shoegazing",
+        "shoegazers"
+      ],
+      "explain": "A British style of the late 1980s and early 1990s with dreamy, very loud guitar effects; named after musicians who stared at their effects pedals."
+    },
+    {
+      "term": "Madchester",
+      "aliases": [],
+      "explain": "The late-1980s Manchester scene that mixed indie guitar music with dance culture, led by the Stone Roses and Happy Mondays."
+    },
+    {
+      "term": "lad culture",
+      "aliases": [
+        "lads",
+        "laddish"
+      ],
+      "explain": "A 1990s British youth culture that celebrated drinking, football and unashamed maleness, associated with Loaded magazine."
+    },
+    {
+      "term": "Loaded",
+      "aliases": [],
+      "explain": "A British men's magazine of the 1990s that became a symbol of lad culture."
+    },
+    {
+      "term": "New Labour",
+      "aliases": [],
+      "explain": "The rebranded Labour Party led by Tony Blair, which won the 1997 UK general election in a landslide."
+    },
+    {
+      "term": "new wave of new wave",
+      "aliases": [],
+      "explain": "An NME label for the more punk-sounding British bands of 1993–1994, such as Elastica and S*M*A*S*H."
+    },
+    {
+      "term": "Noelrock",
+      "aliases": [],
+      "explain": "An NME term from 1996 for bands that seemed to copy Noel Gallagher's songwriting, such as Ocean Colour Scene and Cast."
+    },
+    {
+      "term": "post-Britpop",
+      "aliases": [],
+      "explain": "The more introspective British guitar bands of the late 1990s and 2000s, such as Travis, Stereophonics and Coldplay."
+    },
+    {
+      "term": "Cool Cymru",
+      "aliases": [],
+      "explain": "A press name for the 1990s Welsh rock scene, including the Manic Street Preachers and Catatonia."
+    },
+    {
+      "term": "Mercury Music Prize",
+      "aliases": [
+        "Mercury Prize"
+      ],
+      "explain": "An annual British prize for the best album by a UK or Irish act, started in 1992."
+    },
+    {
+      "term": "Brit Awards",
+      "aliases": [
+        "Brits"
+      ],
+      "explain": "The British music industry's annual awards ceremony."
+    },
+    {
+      "term": "Union Jack",
+      "aliases": [
+        "Union Flag"
+      ],
+      "explain": "The flag of the United Kingdom, also called the Union Flag; a prominent Britpop symbol."
+    },
+    {
+      "term": "kitchen sink drama",
+      "aliases": [],
+      "explain": "A British tradition of realist stories about ordinary, often working-class domestic life; used to describe Pulp's lyrics."
+    },
+    {
+      "term": "Shibuya-kei",
+      "aliases": [],
+      "explain": "A Tokyo music scene of the 1990s around the record shops of Shibuya, led by Flipper's Guitar and Pizzicato Five."
+    },
+    {
+      "term": "Suede",
+      "aliases": [
+        "the London Suede"
+      ],
+      "explain": "London band formed in 1989 by Brett Anderson, Justine Frischmann and Mat Osman; the first band hailed as Britain's answer to grunge."
+    },
+    {
+      "term": "Blur",
+      "aliases": [],
+      "explain": "London band formed in 1988 by Damon Albarn, Graham Coxon, Alex James and Dave Rowntree; one of Britpop's 'big four'."
+    },
+    {
+      "term": "Oasis",
+      "aliases": [],
+      "explain": "Manchester band formed in 1991, led by Liam and Noel Gallagher; the most commercially successful Britpop band."
+    },
+    {
+      "term": "Pulp",
+      "aliases": [],
+      "explain": "Sheffield band formed in 1978 by Jarvis Cocker; one of Britpop's 'big four', known for 'Common People'."
+    },
+    {
+      "term": "Elastica",
+      "aliases": [],
+      "explain": "London band formed in 1992 by Justine Frischmann and Justin Welch; their 1995 debut broke UK first-week sales records."
+    },
+    {
+      "term": "Sleeper",
+      "aliases": [],
+      "explain": "London band formed in 1992 by Louise Wener and Jon Stewart, with eight UK top-40 singles."
+    },
+    {
+      "term": "Echobelly",
+      "aliases": [],
+      "explain": "English band fronted by Sonya Madan whose 1994 debut Everyone's Got One reached No. 8."
+    },
+    {
+      "term": "Supergrass",
+      "aliases": [],
+      "explain": "Oxford band whose 1995 debut I Should Coco included the hit 'Alright'."
+    },
+    {
+      "term": "the Kinks",
+      "aliases": [
+        "Kinks"
+      ],
+      "explain": "1960s British Invasion band led by Ray Davies, often called a model for Britpop."
+    },
+    {
+      "term": "the Smiths",
+      "aliases": [
+        "Smiths"
+      ],
+      "explain": "1980s Manchester indie band of Morrissey and Johnny Marr, an influence on almost all Britpop bands."
+    },
+    {
+      "term": "the Stone Roses",
+      "aliases": [
+        "Stone Roses"
+      ],
+      "explain": "Leading Madchester band of the late 1980s."
+    },
+    {
+      "term": "the La's",
+      "aliases": [
+        "La's"
+      ],
+      "explain": "Liverpool band whose 1988 single 'There She Goes' is seen as a Britpop forerunner."
+    },
+    {
+      "term": "Inspiral Carpets",
+      "aliases": [],
+      "explain": "Madchester band for whom Noel Gallagher worked as a roadie."
+    },
+    {
+      "term": "Nirvana",
+      "aliases": [],
+      "explain": "Seattle grunge band whose singer Kurt Cobain died in April 1994."
+    },
+    {
+      "term": "Radiohead",
+      "aliases": [],
+      "explain": "Oxford band whose 1997 album OK Computer helped move attention away from Britpop."
+    },
+    {
+      "term": "the Verve",
+      "aliases": [
+        "Verve"
+      ],
+      "explain": "Wigan band whose 1997 album Urban Hymns was widely acclaimed."
+    },
+    {
+      "term": "Coldplay",
+      "aliases": [],
+      "explain": "London band formed in the late 1990s; the most successful post-Britpop act."
+    },
+    {
+      "term": "Spice Girls",
+      "aliases": [],
+      "explain": "British girl group of the mid-1990s, a face of Cool Britannia."
+    },
+    {
+      "term": "Cornershop",
+      "aliases": [],
+      "explain": "British band whose 'Brimful of Asha', remixed by Fatboy Slim, reached No. 1 in 1998."
+    },
+    {
+      "term": "Brett Anderson",
+      "aliases": [],
+      "explain": "Singer of Suede."
+    },
+    {
+      "term": "Bernard Butler",
+      "aliases": [],
+      "explain": "Suede guitarist and co-songwriter who left during the Dog Man Star sessions in 1994."
+    },
+    {
+      "term": "Damon Albarn",
+      "aliases": [
+        "Albarn"
+      ],
+      "explain": "Singer and songwriter of Blur."
+    },
+    {
+      "term": "Graham Coxon",
+      "aliases": [],
+      "explain": "Guitarist of Blur."
+    },
+    {
+      "term": "Alex James",
+      "aliases": [],
+      "explain": "Bassist of Blur."
+    },
+    {
+      "term": "Liam Gallagher",
+      "aliases": [],
+      "explain": "Singer of Oasis."
+    },
+    {
+      "term": "Noel Gallagher",
+      "aliases": [],
+      "explain": "Guitarist and songwriter of Oasis, Liam's older brother."
+    },
+    {
+      "term": "Alan McGee",
+      "aliases": [],
+      "explain": "Co-owner of Creation Records, who signed Oasis in 1993."
+    },
+    {
+      "term": "Creation Records",
+      "aliases": [],
+      "explain": "Independent London label run by Alan McGee that released Oasis's records."
+    },
+    {
+      "term": "Jarvis Cocker",
+      "aliases": [
+        "Cocker"
+      ],
+      "explain": "Singer and lyricist of Pulp."
+    },
+    {
+      "term": "Candida Doyle",
+      "aliases": [],
+      "explain": "Keyboard player of Pulp."
+    },
+    {
+      "term": "Justine Frischmann",
+      "aliases": [
+        "Frischmann"
+      ],
+      "explain": "Founder of Suede and leader of Elastica; later helped launch M.I.A. and became a painter."
+    },
+    {
+      "term": "Louise Wener",
+      "aliases": [
+        "Wener"
+      ],
+      "explain": "Singer and songwriter of Sleeper, later a novelist and author of the memoir Different for Girls."
+    },
+    {
+      "term": "Sonya Madan",
+      "aliases": [],
+      "explain": "Delhi-born singer of Echobelly."
+    },
+    {
+      "term": "M.I.A.",
+      "aliases": [],
+      "explain": "British rapper and artist whose early demos Justine Frischmann co-wrote and produced."
+    },
+    {
+      "term": "John Harris",
+      "aliases": [],
+      "explain": "British music journalist and author of Britpop!: Cool Britannia and the Spectacular Demise of English Rock (2004)."
+    },
+    {
+      "term": "Stuart Maconie",
+      "aliases": [],
+      "explain": "Music journalist who used the word Britpop in 1993."
+    },
+    {
+      "term": "Jon Savage",
+      "aliases": [],
+      "explain": "Music critic who called Be Here Now the moment Britpop ended."
+    },
+    {
+      "term": "Tony Blair",
+      "aliases": [],
+      "explain": "Labour leader and Prime Minister from 1997, who courted Britpop stars."
+    },
+    {
+      "term": "Geri Halliwell",
+      "aliases": [],
+      "explain": "Spice Girl whose Union Jack dress at the 1997 Brit Awards became a symbol of Cool Britannia."
+    },
+    {
+      "term": "Kurt Cobain",
+      "aliases": [],
+      "explain": "Singer of Nirvana, who died in April 1994."
+    },
+    {
+      "term": "Ray Davies",
+      "aliases": [],
+      "explain": "Songwriter of the Kinks, sometimes called a 'godfather' of Britpop."
+    },
+    {
+      "term": "Morrissey",
+      "aliases": [],
+      "explain": "Singer of the Smiths and a fan of Echobelly."
+    },
+    {
+      "term": "Damien Hirst",
+      "aliases": [],
+      "explain": "Leading Young British Artist of the 1990s."
+    },
+    {
+      "term": "Young British Artists",
+      "aliases": [
+        "YBAs",
+        "Britart"
+      ],
+      "explain": "A group of British artists of the 1990s, such as Damien Hirst, associated with Cool Britannia."
+    },
+    {
+      "term": "Flipper's Guitar",
+      "aliases": [],
+      "explain": "Tokyo duo that led the Shibuya-kei scene."
+    },
+    {
+      "term": "Pizzicato Five",
+      "aliases": [],
+      "explain": "Tokyo group that led the Shibuya-kei scene."
+    },
+    {
+      "term": "Landy Chang",
+      "aliases": [
+        "張培仁"
+      ],
+      "explain": "張培仁, founder of the Taiwanese rock label 魔岩 Magic Stone."
+    },
+    {
+      "term": "Magic Stone",
+      "aliases": [
+        "魔岩唱片",
+        "魔岩文化"
+      ],
+      "explain": "魔岩, Taiwanese rock and experimental label under Rock Records, founded in 1992 and closed in 2002."
+    },
+    {
+      "term": "Rock Records",
+      "aliases": [
+        "滾石唱片"
+      ],
+      "explain": "滾石唱片, major Taiwanese record company and parent of Magic Stone."
+    },
+    {
+      "term": "Spring Scream",
+      "aliases": [
+        "春天吶喊"
+      ],
+      "explain": "春天吶喊, an independent music festival held in Kenting, Taiwan, since 1995."
+    },
+    {
+      "term": "Modern Life Is Rubbish",
+      "aliases": [],
+      "explain": "Blur's 1993 album that began their very English 'Life' trilogy."
+    },
+    {
+      "term": "Parklife",
+      "aliases": [],
+      "explain": "Blur's 1994 album, winner of Best British Album at the 1995 Brit Awards."
+    },
+    {
+      "term": "The Great Escape",
+      "aliases": [],
+      "explain": "Blur's 1995 album, the third of the 'Life' trilogy."
+    },
+    {
+      "term": "Definitely Maybe",
+      "aliases": [],
+      "explain": "Oasis's 1994 debut album."
+    },
+    {
+      "term": "(What's the Story) Morning Glory?",
+      "aliases": [
+        "Morning Glory"
+      ],
+      "explain": "Oasis's 1995 album, the best-selling British album of the 1990s."
+    },
+    {
+      "term": "Be Here Now",
+      "aliases": [],
+      "explain": "Oasis's 1997 album, the fastest-selling album in UK chart history."
+    },
+    {
+      "term": "Wonderwall",
+      "aliases": [],
+      "explain": "Oasis's 1995 single, their biggest US hit."
+    },
+    {
+      "term": "Country House",
+      "aliases": [],
+      "explain": "Blur's 1995 No. 1 single in the Battle of Britpop."
+    },
+    {
+      "term": "Roll with It",
+      "aliases": [],
+      "explain": "Oasis's 1995 single in the Battle of Britpop."
+    },
+    {
+      "term": "Common People",
+      "aliases": [],
+      "explain": "Pulp's 1995 single satirising rich people who romanticise poverty."
+    },
+    {
+      "term": "Different Class",
+      "aliases": [],
+      "explain": "Pulp's 1995 album, winner of the Mercury Prize."
+    },
+    {
+      "term": "His 'n' Hers",
+      "aliases": [],
+      "explain": "Pulp's 1994 breakthrough album."
+    },
+    {
+      "term": "Dog Man Star",
+      "aliases": [],
+      "explain": "Suede's ambitious 1994 second album."
+    },
+    {
+      "term": "Song 2",
+      "aliases": [],
+      "explain": "Blur's 1997 single, their best-known song in the US."
+    },
+    {
+      "term": "OK Computer",
+      "aliases": [],
+      "explain": "Radiohead's acclaimed 1997 album."
+    },
+    {
+      "term": "Urban Hymns",
+      "aliases": [],
+      "explain": "The Verve's acclaimed 1997 album."
+    },
+    {
+      "term": "Knebworth",
+      "aliases": [],
+      "explain": "Knebworth Park in Hertfordshire, where Oasis played to 125,000 people a night in August 1996."
+    },
+    {
+      "term": "King Tut's Wah Wah Hut",
+      "aliases": [],
+      "explain": "Glasgow club where Alan McGee saw Oasis in 1993."
+    },
+    {
+      "term": "Select",
+      "aliases": [],
+      "explain": "British music magazine whose April 1993 'Yanks go home!' cover helped launch Britpop."
+    },
+    {
+      "term": "NME",
+      "aliases": [],
+      "explain": "New Musical Express, the leading British weekly music paper of the era."
+    },
+    {
+      "term": "Melody Maker",
+      "aliases": [],
+      "explain": "British weekly music paper that called Suede 'The Best New Band in Britain' in 1992."
+    },
+    {
+      "term": "Three Lions",
+      "aliases": [],
+      "explain": "The Lightning Seeds' 1996 Euro 96 football song, with the refrain 'It's coming home'."
+    },
+    {
+      "term": "Euro 96",
+      "aliases": [],
+      "explain": "The 1996 European football championship, hosted by England."
+    },
+    {
+      "term": "Camden",
+      "aliases": [
+        "Camden Town"
+      ],
+      "explain": "Camden Town in north London, the social centre of the Britpop scene."
+    }
+  ]
+}
