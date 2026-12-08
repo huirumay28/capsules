@@ -1,0 +1,719 @@
+{
+  "slug": "new-queer-cinema",
+  "date": "2026-12-09",
+  "subject": "film",
+  "related": [
+    "feminist-film-theory",
+    "pre-code-hollywood",
+    "new-german-cinema",
+    "taiwan-new-cinema",
+    "hong-kong-new-wave",
+    "new-hollywood",
+    "tongzhi-hotline"
+  ],
+  "title": "New Queer Cinema, 1989 to 1997",
+  "dek": "In the late 1980s, while AIDS was killing tens of thousands of gay men and governments in the United States and Britain were treating homosexuality as something to be kept out of schools and off public funding lists, a group of young, mostly independent filmmakers began making low-budget films that were angry, funny, formally strange and openly queer. In 1992 the critic B. Ruby Rich gave them a name: New Queer Cinema. This lesson covers what came before, why the movement appeared when it did, the main directors and films, the political fights over public money, what was happening in Taiwan, Hong Kong, Britain and elsewhere at the same time, and what the movement left behind.",
+  "era": "c. 1989 to 1997: from the AIDS activism of ACT UP and Britain's Section 28, through the 1991 and 1992 Sundance and festival breakthroughs, to the mainstreaming of gay and lesbian film in the later 1990s",
+  "reading_minutes": 18,
+  "honesty": "This lesson keeps to facts documented in B. Ruby Rich's writing (her 1992 essay and her 2013 book New Queer Cinema: The Director's Cut), contemporary reporting in the New York Times and Los Angeles Times, the Criterion Collection's essays, and the English Wikipedia articles on the films and people named. Where a detail could not be confirmed, it was left out. There are no images today rather than risk pictures that do not match their captions.",
+  "timeline": [
+    {
+      "year": "1987",
+      "label": "ACT UP is founded",
+      "detail": "The AIDS Coalition to Unleash Power forms in New York. Its direct actions, graphics and video collectives teach a generation of queer artists to make media fast, cheaply and with a political point."
+    },
+    {
+      "year": "1988",
+      "label": "Section 28",
+      "detail": "Britain passes a law banning local authorities from 'promoting' homosexuality. British queer filmmakers such as Derek Jarman and Isaac Julien respond in their work."
+    },
+    {
+      "year": "1989",
+      "label": "Tongues Untied and Looking for Langston",
+      "detail": "Marlon Riggs releases Tongues Untied, about Black gay men in America, and Isaac Julien releases Looking for Langston, a dreamlike film about the Harlem Renaissance and Langston Hughes."
+    },
+    {
+      "year": "1990",
+      "label": "Paris Is Burning",
+      "detail": "Jennie Livingston's documentary about the drag ball culture of Black and Latino queer New Yorkers is released and becomes a surprise success."
+    },
+    {
+      "year": "1991",
+      "label": "Poison wins at Sundance",
+      "detail": "Todd Haynes's Poison wins the Grand Jury Prize for dramatic feature at Sundance. Because it had received a $25,000 grant from the National Endowment for the Arts, it becomes the center of a national fight over public arts money."
+    },
+    {
+      "year": "1991",
+      "label": "Tongues Untied on PBS",
+      "detail": "Tongues Untied airs on the public television series POV. Many PBS stations refuse to show it, and in 1992 Pat Buchanan's presidential campaign uses clips from it in an attack advertisement."
+    },
+    {
+      "year": "1991",
+      "label": "My Own Private Idaho and Edward II",
+      "detail": "Gus Van Sant's story of two hustlers in the Pacific Northwest and Derek Jarman's modern-dress version of Marlowe's play about a gay English king are both released."
+    },
+    {
+      "year": "1992",
+      "label": "The name",
+      "detail": "B. Ruby Rich publishes 'A Queer Sensation' in the Village Voice in March, and the fuller version, 'New Queer Cinema', in Sight & Sound in September. Gregg Araki's The Living End and Tom Kalin's Swoon come out the same year."
+    },
+    {
+      "year": "1993",
+      "label": "The Wedding Banquet",
+      "detail": "Ang Lee's comedy about a gay Taiwanese man in New York who stages a fake marriage shares the Golden Bear at Berlin and becomes a commercial hit."
+    },
+    {
+      "year": "1994",
+      "label": "Go Fish",
+      "detail": "Rose Troche and Guinevere Turner's black-and-white comedy about lesbian friends in Chicago is picked up by a distributor after Sundance."
+    },
+    {
+      "year": "1996",
+      "label": "The Watermelon Woman",
+      "detail": "Cheryl Dunye's The Watermelon Woman is released; a congressman tries to cut the $31,500 NEA grant connected to it from the endowment's budget."
+    },
+    {
+      "year": "1997",
+      "label": "Happy Together and The River",
+      "detail": "Wong Kar-wai's Happy Together wins him Best Director at Cannes, and Tsai Ming-liang's The River wins a Silver Bear at Berlin. Queer stories are now part of mainstream art-house cinema in Asia as well."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Paris Is Burning (1990) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paris_Is_Burning_(film)",
+      "note": "Start here. Watch how Livingston lets the ball walkers and house mothers explain their own world, and then think about the later debate over who profited from the film."
+    },
+    {
+      "title": "Poison (1991) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Poison_(1991_film)",
+      "note": "Three stories in three different styles, inspired by Jean Genet. Notice how each style borrows from an old genre: a TV documentary, a 1950s science-fiction horror film and a prison melodrama."
+    },
+    {
+      "title": "Tongues Untied (1989) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tongues_Untied",
+      "note": "Riggs mixes poetry, dance, autobiography and street footage. It is short, about 55 minutes, and very direct."
+    },
+    {
+      "title": "The Living End (1992) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Living_End_(film)",
+      "note": "Araki's punk road movie about two HIV-positive men. It is the most rock-and-roll film of the movement, with an industrial and alternative soundtrack."
+    },
+    {
+      "title": "The Watermelon Woman (1996) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Watermelon_Woman",
+      "note": "Dunye plays a version of herself, a young Black lesbian video-store clerk researching a forgotten 1930s actress. Watch it as a film about archives and who gets left out of them."
+    },
+    {
+      "title": "The Wedding Banquet (1993) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Wedding_Banquet",
+      "note": "Not usually counted as New Queer Cinema, but made in the same years in New York and a good comparison: a warm comedy aimed at a broad audience, about family pressure many Taiwanese viewers recognise."
+    }
+  ],
+  "read": [
+    {
+      "title": "Wikipedia — New Queer Cinema",
+      "url": "https://en.wikipedia.org/wiki/New_Queer_Cinema",
+      "note": "A short overview with a list of films."
+    },
+    {
+      "title": "Sight & Sound — New Queer Cinema (B. Ruby Rich)",
+      "url": "https://www.bfi.org.uk/sight-and-sound/features/new-queer-cinema",
+      "note": "The essay that named the movement, republished by the BFI."
+    },
+    {
+      "title": "Criterion — The Watermelon Woman: Faking It/Making It",
+      "url": "https://www.criterion.com/current/posts/8196-the-watermelon-woman-faking-it-making-it",
+      "note": "Cassie da Costa's essay on Dunye's film, its invented archive and the NEA controversy."
+    },
+    {
+      "title": "New York Times (1991) — Frohnmayer Defends Grant for Prize Film",
+      "url": "https://www.nytimes.com/1991/03/30/movies/frohnmayer-defends-grant-for-prize-film.html",
+      "note": "Contemporary report on the fight over Poison's NEA grant."
+    },
+    {
+      "title": "Sundance — Transcendent Transgression: Looking Back at Todd Haynes' Poison",
+      "url": "https://www.sundance.org/blogs/transcendent-transgression-looking-back-at-todd-haynes-poison",
+      "note": "The festival's own look back at the film that launched the movement there."
+    }
+  ],
+  "fun_fact": {
+    "title": "The Watermelon Woman's archive was invented, and became art",
+    "text": "Fae Richards, the 1930s Black actress whom Cheryl Dunye's character spends The Watermelon Woman trying to trace, never existed. Dunye invented her because, as the film's closing title says, sometimes you have to create your own history. The photographer Zoe Leonard made the fake 'archival' photographs of Fae Richards for the film, and that set of images, The Fae Richards Photo Archive, has since been exhibited as an artwork in its own right."
+  },
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "Hidden, coded and tragic: queer people on screen before 1989",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For most of the twentieth century, mainstream films could show queer people only in disguise. In Hollywood, the Production Code, enforced strictly from 1934, banned any reference to 'sex perversion', which in practice meant homosexuality. Studios got around this with coding: a fussy, effeminate villain, a mannish woman in a suit, a hint in the dialogue that only some viewers would catch. When the Code was loosened in 1961 and finally replaced by the ratings system in 1968, gay and lesbian characters started to appear openly, but usually as sad, lonely or doomed figures, as in The Children's Hour (1961) or The Boys in the Band (1970)."
+        },
+        {
+          "type": "p",
+          "text": "Outside the studios, there was a long underground tradition. Mädchen in Uniform (1931), made in Weimar Germany, told a love story between a schoolgirl and her teacher. Kenneth Anger made Fireworks (1947) in Los Angeles while still in his early twenties, and Jean Genet made Un chant d'amour (1950) in France, a short silent film about prisoners that was banned in many places. In the 1960s Andy Warhol's Factory films and the experimental films of Jack Smith treated queer life as ordinary and even glamorous. In West Germany, Rosa von Praunheim's 1971 film It Is Not the Homosexual Who Is Perverse, But the Society in Which He Lives helped start the German gay movement, and Rainer Werner Fassbinder, covered in the New German Cinema lesson, made Fox and His Friends (1975) and other films about gay men and class."
+        },
+        {
+          "type": "p",
+          "text": "By the mid-1980s there were also a few gentle, realistic independent films aimed at gay and lesbian audiences, such as Donna Deitch's Desert Hearts (1985) and Bill Sherwood's Parting Glances (1986), one of the first fiction films to include a character living with AIDS. These films mostly asked for acceptance. They wanted to show that gay people were normal and likeable. The films that came after them would ask for something different."
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "kicker": "Why then",
+      "title": "AIDS, Section 28, cheap video and the festival circuit",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "New Queer Cinema grew out of an emergency. By the end of the 1980s AIDS had killed tens of thousands of people in the United States alone, and for years the Reagan administration said little about it. In Britain, the Thatcher government passed Section 28 of the Local Government Act in 1988, which banned local councils and schools from 'promoting' homosexuality. In the United States, conservative politicians and religious groups attacked the National Endowment for the Arts for funding work they called obscene, including photographs by Robert Mapplethorpe."
+        },
+        {
+          "type": "p",
+          "text": "The activist group ACT UP, founded in New York in 1987, answered with direct action: demonstrations at the Food and Drug Administration and at St. Patrick's Cathedral, bold graphic posters such as SILENCE = DEATH, and video collectives that filmed the protests themselves. Many of the movement's filmmakers came from this world. Tom Kalin, for example, was a member of the art collective Gran Fury, which made ACT UP's graphics. They had learned that queer people could tell their own stories quickly and cheaply, and that anger could be a style."
+        },
+        {
+          "type": "p",
+          "text": "Technology and money also mattered. Video cameras and cheap 16mm equipment lowered the cost of filmmaking. Independent American cinema was booming after Steven Soderbergh's sex, lies, and videotape won at Sundance and Cannes in 1989, so festivals and distributors were looking for new voices. Lesbian and gay film festivals in San Francisco, New York and London had built audiences for more than a decade. When Poison won the top dramatic prize at Sundance in January 1991, it showed that queer films could win the most important prize in American independent film."
+        },
+        {
+          "type": "list",
+          "items": [
+            "The word 'queer' itself was being reclaimed in these years. It had been an insult; activists in groups such as Queer Nation, founded in 1990, began to use it proudly, and academics such as Teresa de Lauretis used the phrase 'queer theory' from 1990. The word suggested something more defiant and less tidy than 'gay and lesbian'.",
+            "The films were made by people who were often in their twenties, often HIV-positive or caring for friends who were, and often uninterested in pleasing straight audiences."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "kicker": "The name",
+      "title": "B. Ruby Rich and 'Homo Pomo'",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The critic B. Ruby Rich had watched many of these films at festivals, including Toronto in 1991 and Sundance in 1992. In March 1992 she wrote about them in the Village Voice under the headline 'A Queer Sensation', and in September 1992 the British magazine Sight & Sound published the full version as 'New Queer Cinema'. The essay is the source of the movement's name."
+        },
+        {
+          "type": "p",
+          "text": "Rich did not describe a unified school with a manifesto. She described a shared attitude. The films, she wrote, were irreverent, energetic and full of pastiche; they borrowed freely from old genres and from the history of art, and they did not care whether their characters were 'positive images'. She called the style 'Homo Pomo', short for homosexual postmodernism. The characters were sometimes murderers, thieves or hustlers. The point was no longer to prove that gay people were respectable; it was to show queer lives, desires and histories on their own terms, including the ugly parts."
+        },
+        {
+          "type": "p",
+          "text": "Rich also pointed out a problem from the start. Most of the celebrated films were made by white gay men, and lesbian filmmakers, and filmmakers of colour, found it harder to raise money and get distribution. That criticism shaped how the movement is remembered, and it is why films such as Tongues Untied, Looking for Langston, Go Fish and The Watermelon Woman are now treated as central rather than marginal."
+        },
+        {
+          "type": "question",
+          "text": "Rich praised films whose characters were not 'positive images'. In a campaign or a charity story today, there is often pressure to show only sympathetic, respectable people. When does showing difficult or flawed people help a cause, and when can it hurt?"
+        }
+      ]
+    },
+    {
+      "id": "directors",
+      "kicker": "Deep dive",
+      "title": "The main filmmakers and what each was after",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Todd Haynes (born 1961). His short film Superstar: The Karen Carpenter Story (1987) told the singer's life with Barbie dolls and was withdrawn after a legal complaint from Richard Carpenter. Poison (1991) weaves together three stories inspired by Jean Genet, each in a different film style. Haynes went on to make Safe (1995), Velvet Goldmine (1998), a glam-rock fantasy, Far from Heaven (2002) and Carol (2015). He is the movement's most successful director and the one most interested in old film styles.",
+            "Jennie Livingston (born 1962). Paris Is Burning (1990) spent years filming the ballroom scene of Harlem, where Black and Latino gay men and trans women competed in 'categories' and lived in chosen families called houses. It introduced the wider world to voguing, reading and 'shade', and to people such as Pepper LaBeija, Dorian Corey, Willi Ninja and Venus Xtravaganza, who was murdered before the film was finished. Later critics, including bell hooks, asked whether a white filmmaker had gained more from the film than its subjects did.",
+            "Marlon Riggs (1957–1994). A Black gay documentary maker and professor at Berkeley. Tongues Untied (1989) combines poetry by Essex Hemphill and others with dance, testimony and Riggs's own story. Its line 'Black men loving Black men is the revolutionary act' became famous. Riggs died of AIDS-related illness in 1994 while finishing Black Is... Black Ain't.",
+            "Isaac Julien (born 1960). A British artist and co-founder of the Sankofa Film and Video Collective in London. Looking for Langston (1989) is a black-and-white meditation on Langston Hughes and the gay life of the Harlem Renaissance, linking to the Harlem Renaissance lesson. Julien later became a major gallery artist.",
+            "Derek Jarman (1942–1994). An English painter, set designer and director who had worked with Ken Russell and made punk-era films such as Jubilee (1978). Edward II (1991) puts Marlowe's play in modern dress, with gay rights protesters as the king's army. Jarman was open about being HIV-positive and spoke against Section 28. His last feature, Blue (1993), is a single blue screen with voices and music, made as he was losing his sight.",
+            "Gregg Araki (born 1959). A Los Angeles director whose films look like punk zines and sound like the alternative radio of the time. The Living End (1992) follows two HIV-positive men on the run, and its tagline was 'an irresponsible movie'. His 'Teenage Apocalypse' trilogy, Totally F***ed Up (1993), The Doom Generation (1995) and Nowhere (1997), followed.",
+            "Tom Kalin (born 1962). Swoon (1992) retells the 1924 Leopold and Loeb murder case in Chicago, which earlier films had told without admitting that the two killers were lovers. Kalin made the homophobia of the 1920s courtroom part of the story.",
+            "Gus Van Sant (born 1952). Mala Noche (1986) and My Own Private Idaho (1991), with River Phoenix and Keanu Reeves as hustlers, brought queer independent style close to Hollywood stars.",
+            "Rose Troche and Guinevere Turner. Go Fish (1994) is a low-budget black-and-white comedy about a group of lesbian friends in Chicago, made over several years. It was one of the first lesbian films from the movement to get wide distribution.",
+            "Cheryl Dunye (born 1966). The Watermelon Woman (1996) is described as the first feature film directed by a Black lesbian. It mixes fiction with mock documentary and invented archive material."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "kicker": "The fights",
+      "title": "Public money and the culture war",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The movement arrived during a long American argument over whether taxpayers should fund art that offended some of them. Poison had received $25,000 from the National Endowment for the Arts for post-production. After its Sundance win, the Reverend Donald Wildmon of the American Family Association attacked the grant, claiming the film contained explicit gay sex scenes. The NEA chairman, John Frohnmayer, defended the film publicly in March 1991, calling it serious art that was not obscene. The controversy gave the small film far more attention than it would otherwise have had."
+        },
+        {
+          "type": "p",
+          "text": "Tongues Untied was shown in 1991 on POV, a PBS series of independent documentaries. Many public stations refused to broadcast it. In the 1992 Republican primary, Pat Buchanan's campaign used clips from it in a television advertisement attacking President George H. W. Bush's administration for funding 'pornographic and blasphemous art'. The Watermelon Woman had received a $31,500 NEA grant through the distributor Women Make Movies, and in 1996 Representative Pete Hoekstra of Michigan proposed cutting exactly that sum from the endowment's budget. He later withdrew the amendment."
+        },
+        {
+          "type": "p",
+          "text": "These fights matter for anyone who runs a cause that depends on outside money. Funders, whether a government, a foundation or a corporate sponsor, can be pressured by people who dislike the work. The filmmakers' response was usually not to apologise but to use the attention, and their audiences grew because of it."
+        },
+        {
+          "type": "question",
+          "text": "If Cool Dairy gives money to a women's organisation that later becomes controversial, for example over an LGBTQ+ or abortion-related campaign, how would you decide whether to keep supporting it, and what would you say publicly?"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "kicker": "Elsewhere",
+      "title": "Taipei, Hong Kong, Beijing, Madrid and Toronto in the same years",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Taiwan was going through its own opening. Martial law ended in 1987, and in 1986 the film Outsiders (孽子), directed by Yu Kan-ping from Pai Hsien-yung's novel Crystal Boys, had already brought the gay men of Taipei's New Park to cinemas, though in a cautious form. In 1993 Ang Lee's The Wedding Banquet (囍宴), set in New York, shared the Golden Bear at Berlin and was a box-office success in Taiwan. Its gentle comedy was very different from the anger of New Queer Cinema, but it was made in the same city at the same time, partly with the same independent producers: James Schamus and Ted Hope's company Good Machine."
+        },
+        {
+          "type": "p",
+          "text": "Tsai Ming-liang, a director of the second wave after Taiwan New Cinema, made Rebels of the Neon God (1992), Vive L'Amour (1994), which won the Golden Lion at Venice, and The River (1997), which deals directly with a father and son who meet unknowingly in a gay sauna. In 1998 the director Mickey Chen (陳俊志) made the documentary Boys for Beauty (美麗少年) about three young gay men. These films and the student and activist groups of the 1990s helped prepare the ground for the Tongzhi Hotline, founded in 1998, which is covered in its own lesson."
+        },
+        {
+          "type": "p",
+          "text": "In Hong Kong, Stanley Kwan's Hold You Tight (1998) and Wong Kar-wai's Happy Together (1997), about two men from Hong Kong whose relationship falls apart in Buenos Aires, won major festival attention; Leslie Cheung starred in Happy Together. In mainland China, Zhang Yuan's East Palace, West Palace (1996), about a gay writer interrogated by a policeman in a Beijing park, was made without official permission. In Spain, Pedro Almodóvar's Law of Desire (1987) had already shown openly gay desire with melodrama and humour after the end of Franco's dictatorship. In Canada, John Greyson's musical Zero Patience (1993) mocked the myth of 'Patient Zero' in the AIDS epidemic."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "How it ended and what it left behind",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "By the late 1990s, Rich and others felt the movement had faded. Distributors had learned that gay and lesbian films could make money, and they preferred romantic comedies and coming-out stories that were easier to sell. Rich later argued that the radical movement had turned into a niche market. At the same time, new HIV drug combinations, available from 1996, changed AIDS in wealthy countries from a near-certain death sentence into a manageable illness for many people, and some of the urgency that had driven the films eased."
+        },
+        {
+          "type": "p",
+          "text": "The movement's directors did not disappear. Haynes, Van Sant, Araki and Dunye kept working, and Kimberly Peirce's Boys Don't Cry (1999), about the murder of the trans man Brandon Teena, carried some of the earlier energy into a more mainstream film. The success of Brokeback Mountain (2005), directed by Ang Lee, Carol (2015) by Haynes and Moonlight (2016) by Barry Jenkins, which won the Academy Award for Best Picture, would have been difficult to imagine without the ground the 1990s films broke. Paris Is Burning also had a long second life through ballroom culture, the television series Pose and RuPaul's Drag Race, which borrows much of its vocabulary."
+        },
+        {
+          "type": "p",
+          "text": "The most lasting lesson of the movement may be about who tells a community's story. The most remembered films were made cheaply, by people from inside the communities they showed, and they were willing to be difficult. The criticism that the movement favoured white gay men also stuck, and it pushed later festivals, funders and critics to pay more attention to lesbian, trans and non-white filmmakers."
+        },
+        {
+          "type": "question",
+          "text": "New Queer Cinema was named by a critic, not by the filmmakers. Think of another movement covered in Capsules that got its name from outside. Does being named help a movement or trap it?"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "New Queer Cinema",
+      "aliases": [
+        "NQC",
+        "Homo Pomo"
+      ],
+      "explain": "A term coined by B. Ruby Rich in 1992 for a wave of bold, low-budget, openly queer independent films from about 1989 to the mid-1990s."
+    },
+    {
+      "term": "B. Ruby Rich",
+      "explain": "American film critic and scholar who named New Queer Cinema in the Village Voice and Sight & Sound in 1992 and later wrote New Queer Cinema: The Director's Cut (2013)."
+    },
+    {
+      "term": "queer",
+      "explain": "A word once used as an insult and reclaimed around 1990 by activists and academics as a proud, broad label for people who are not straight or not cisgender."
+    },
+    {
+      "term": "queer theory",
+      "explain": "An academic field, named around 1990, that studies how ideas about sex, gender and normality are made and enforced."
+    },
+    {
+      "term": "Production Code",
+      "aliases": [
+        "Hays Code"
+      ],
+      "explain": "Hollywood's self-censorship rules, strictly enforced from 1934, which banned references to homosexuality until it was loosened in 1961 and replaced in 1968."
+    },
+    {
+      "term": "coding",
+      "explain": "Hinting at a character's queerness through mannerisms, costume or dialogue when it could not be shown openly."
+    },
+    {
+      "term": "ACT UP",
+      "aliases": [
+        "AIDS Coalition to Unleash Power"
+      ],
+      "explain": "An AIDS activist group founded in New York in 1987, known for direct action and powerful graphics."
+    },
+    {
+      "term": "Gran Fury",
+      "explain": "An art collective linked to ACT UP that made protest posters and public artworks; Tom Kalin was a member."
+    },
+    {
+      "term": "SILENCE = DEATH",
+      "explain": "An AIDS activism slogan and poster with a pink triangle, adopted by ACT UP."
+    },
+    {
+      "term": "Queer Nation",
+      "explain": "An activist group founded in New York in 1990 that popularised the reclaimed word 'queer'."
+    },
+    {
+      "term": "Section 28",
+      "explain": "A 1988 British law banning local authorities from 'promoting' homosexuality; repealed in Scotland in 2000 and in the rest of Britain in 2003."
+    },
+    {
+      "term": "National Endowment for the Arts",
+      "aliases": [
+        "NEA"
+      ],
+      "explain": "The United States federal agency that funds the arts; in the late 1980s and 1990s it was at the centre of fights over controversial art."
+    },
+    {
+      "term": "John Frohnmayer",
+      "explain": "Chairman of the NEA from 1989 to 1992, who publicly defended the grant to Poison."
+    },
+    {
+      "term": "Donald Wildmon",
+      "explain": "American Methodist minister who founded the American Family Association and attacked the NEA's funding of Poison."
+    },
+    {
+      "term": "Pat Buchanan",
+      "explain": "Conservative commentator who challenged George H. W. Bush for the 1992 Republican nomination and used clips from Tongues Untied in an advertisement."
+    },
+    {
+      "term": "Pete Hoekstra",
+      "explain": "Michigan congressman who in 1996 proposed cutting $31,500 from the NEA's budget over The Watermelon Woman."
+    },
+    {
+      "term": "Women Make Movies",
+      "explain": "A New York non-profit distributor of films by and about women, founded in 1972."
+    },
+    {
+      "term": "Sundance Film Festival",
+      "aliases": [
+        "Sundance"
+      ],
+      "explain": "The leading American festival for independent film, held each January in Utah; Poison won its Grand Jury Prize in 1991."
+    },
+    {
+      "term": "Todd Haynes",
+      "explain": "American director (born 1961) of Superstar, Poison, Safe, Velvet Goldmine, Far from Heaven and Carol."
+    },
+    {
+      "term": "Poison",
+      "explain": "Todd Haynes's 1991 feature in three stories inspired by Jean Genet; winner of the Sundance Grand Jury Prize."
+    },
+    {
+      "term": "Superstar: The Karen Carpenter Story",
+      "explain": "Todd Haynes's 1987 short film telling the singer's life with Barbie dolls; withdrawn after a legal complaint."
+    },
+    {
+      "term": "Velvet Goldmine",
+      "explain": "Todd Haynes's 1998 film about a fictional 1970s glam-rock star."
+    },
+    {
+      "term": "Carol",
+      "explain": "Todd Haynes's 2015 film, from Patricia Highsmith's novel, about a love affair between two women in 1950s New York."
+    },
+    {
+      "term": "Jennie Livingston",
+      "explain": "American filmmaker (born 1962) who directed Paris Is Burning."
+    },
+    {
+      "term": "Paris Is Burning",
+      "explain": "Jennie Livingston's 1990 documentary about the drag ball culture of New York's Black and Latino queer communities."
+    },
+    {
+      "term": "ballroom culture",
+      "aliases": [
+        "ball culture",
+        "balls"
+      ],
+      "explain": "An underground scene of competitions in dance, fashion and 'realness', organised by chosen families called houses."
+    },
+    {
+      "term": "house",
+      "aliases": [
+        "houses"
+      ],
+      "explain": "In ballroom culture, a chosen family led by a 'mother', who competes together at balls."
+    },
+    {
+      "term": "voguing",
+      "explain": "A dance style from Harlem ballrooms built on model poses; Madonna's 1990 single Vogue brought it to the pop charts."
+    },
+    {
+      "term": "Pepper LaBeija",
+      "explain": "Mother of the House of LaBeija and one of the main voices in Paris Is Burning."
+    },
+    {
+      "term": "Dorian Corey",
+      "explain": "Drag performer and ballroom elder who explains the scene's history in Paris Is Burning."
+    },
+    {
+      "term": "Willi Ninja",
+      "explain": "Dancer and mother of the House of Ninja, known as a great voguer."
+    },
+    {
+      "term": "Venus Xtravaganza",
+      "explain": "Young trans woman featured in Paris Is Burning who was murdered in 1988 before the film was released."
+    },
+    {
+      "term": "bell hooks",
+      "explain": "American feminist writer who criticised Paris Is Burning for how it presented its subjects to white audiences."
+    },
+    {
+      "term": "Marlon Riggs",
+      "explain": "Black gay American documentary maker (1957–1994) who made Tongues Untied and Black Is... Black Ain't."
+    },
+    {
+      "term": "Tongues Untied",
+      "explain": "Marlon Riggs's 1989 film about Black gay men in America, mixing poetry, dance and testimony."
+    },
+    {
+      "term": "Essex Hemphill",
+      "explain": "Black gay American poet whose work appears in Tongues Untied."
+    },
+    {
+      "term": "POV",
+      "explain": "A PBS television series of independent documentaries, which aired Tongues Untied in 1991."
+    },
+    {
+      "term": "Isaac Julien",
+      "explain": "British artist and filmmaker (born 1960), co-founder of the Sankofa collective, who directed Looking for Langston."
+    },
+    {
+      "term": "Looking for Langston",
+      "explain": "Isaac Julien's 1989 black-and-white film about Langston Hughes and the gay life of the Harlem Renaissance."
+    },
+    {
+      "term": "Langston Hughes",
+      "explain": "American poet (1901–1967) and leading figure of the Harlem Renaissance."
+    },
+    {
+      "term": "Sankofa Film and Video Collective",
+      "aliases": [
+        "Sankofa"
+      ],
+      "explain": "A London collective of Black British filmmakers founded in 1983."
+    },
+    {
+      "term": "Derek Jarman",
+      "explain": "English director, painter and designer (1942–1994) who made Jubilee, Edward II and Blue and campaigned against Section 28."
+    },
+    {
+      "term": "Edward II",
+      "explain": "Derek Jarman's 1991 modern-dress film of Christopher Marlowe's play about a gay English king."
+    },
+    {
+      "term": "Blue",
+      "explain": "Derek Jarman's last feature (1993), a single blue screen with voices and music, made as he lost his sight."
+    },
+    {
+      "term": "Jubilee",
+      "explain": "Derek Jarman's 1978 punk film set in a ruined England."
+    },
+    {
+      "term": "Gregg Araki",
+      "explain": "Los Angeles director (born 1959) of The Living End and the Teenage Apocalypse trilogy."
+    },
+    {
+      "term": "The Living End",
+      "explain": "Gregg Araki's 1992 punk road movie about two HIV-positive men."
+    },
+    {
+      "term": "Teenage Apocalypse trilogy",
+      "explain": "Gregg Araki's films Totally F***ed Up (1993), The Doom Generation (1995) and Nowhere (1997)."
+    },
+    {
+      "term": "Tom Kalin",
+      "explain": "American director (born 1962) and Gran Fury member who made Swoon."
+    },
+    {
+      "term": "Swoon",
+      "explain": "Tom Kalin's 1992 black-and-white film about the 1924 Leopold and Loeb murder case."
+    },
+    {
+      "term": "Leopold and Loeb",
+      "explain": "Two wealthy Chicago university students who murdered a fourteen-year-old boy in 1924; they were also lovers."
+    },
+    {
+      "term": "Gus Van Sant",
+      "explain": "American director (born 1952) of Mala Noche, My Own Private Idaho and later Milk."
+    },
+    {
+      "term": "My Own Private Idaho",
+      "explain": "Gus Van Sant's 1991 film about two street hustlers, starring River Phoenix and Keanu Reeves."
+    },
+    {
+      "term": "Rose Troche",
+      "explain": "American director who made Go Fish with Guinevere Turner."
+    },
+    {
+      "term": "Guinevere Turner",
+      "explain": "American writer and actor who co-wrote and starred in Go Fish."
+    },
+    {
+      "term": "Go Fish",
+      "explain": "A 1994 black-and-white comedy about lesbian friends in Chicago."
+    },
+    {
+      "term": "Cheryl Dunye",
+      "explain": "Liberian-born American director (born 1966) of The Watermelon Woman."
+    },
+    {
+      "term": "The Watermelon Woman",
+      "explain": "Cheryl Dunye's 1996 film, described as the first feature directed by a Black lesbian."
+    },
+    {
+      "term": "Fae Richards",
+      "explain": "The invented 1930s actress whom Dunye's character researches in The Watermelon Woman."
+    },
+    {
+      "term": "Zoe Leonard",
+      "explain": "American artist and photographer who made The Fae Richards Photo Archive for The Watermelon Woman."
+    },
+    {
+      "term": "Mädchen in Uniform",
+      "explain": "A 1931 German film about a schoolgirl's love for her teacher."
+    },
+    {
+      "term": "Kenneth Anger",
+      "explain": "American experimental filmmaker (1927–2023) who made Fireworks (1947) and Scorpio Rising (1963)."
+    },
+    {
+      "term": "Jean Genet",
+      "explain": "French writer (1910–1986) and director of Un chant d'amour (1950), whose novels inspired Poison."
+    },
+    {
+      "term": "Andy Warhol",
+      "explain": "American pop artist whose Factory films of the 1960s showed queer life openly."
+    },
+    {
+      "term": "Rosa von Praunheim",
+      "explain": "German director whose 1971 film helped start the West German gay movement."
+    },
+    {
+      "term": "Rainer Werner Fassbinder",
+      "explain": "German director (1945–1982) of New German Cinema; Fox and His Friends (1975) is about a gay working-class man."
+    },
+    {
+      "term": "Desert Hearts",
+      "explain": "Donna Deitch's 1985 lesbian love story set in 1950s Nevada."
+    },
+    {
+      "term": "Parting Glances",
+      "explain": "Bill Sherwood's 1986 film about gay friends in New York, one of the first fiction films to include a character with AIDS."
+    },
+    {
+      "term": "The Children's Hour",
+      "explain": "William Wyler's 1961 film, from Lillian Hellman's play, in which a rumour of lesbianism destroys two teachers."
+    },
+    {
+      "term": "The Boys in the Band",
+      "explain": "William Friedkin's 1970 film of Mart Crowley's play about a party of gay men in New York."
+    },
+    {
+      "term": "sex, lies, and videotape",
+      "explain": "Steven Soderbergh's 1989 independent film whose Sundance and Cannes success boosted American indie cinema."
+    },
+    {
+      "term": "Ang Lee",
+      "explain": "Taiwanese director (李安) of The Wedding Banquet and Brokeback Mountain."
+    },
+    {
+      "term": "The Wedding Banquet",
+      "aliases": [
+        "囍宴"
+      ],
+      "explain": "Ang Lee's 1993 comedy about a gay Taiwanese man in New York; co-winner of the Golden Bear at Berlin."
+    },
+    {
+      "term": "Good Machine",
+      "explain": "The New York production company of James Schamus and Ted Hope, which produced Ang Lee's early films and many American independents."
+    },
+    {
+      "term": "Pai Hsien-yung",
+      "aliases": [
+        "白先勇"
+      ],
+      "explain": "Taiwanese writer whose 1983 novel Crystal Boys (孽子) is about gay youth in Taipei's New Park."
+    },
+    {
+      "term": "Outsiders",
+      "aliases": [
+        "孽子"
+      ],
+      "explain": "Yu Kan-ping's 1986 film of Pai Hsien-yung's Crystal Boys."
+    },
+    {
+      "term": "Tsai Ming-liang",
+      "aliases": [
+        "蔡明亮"
+      ],
+      "explain": "Malaysian-born Taiwanese director of Rebels of the Neon God, Vive L'Amour and The River."
+    },
+    {
+      "term": "The River",
+      "aliases": [
+        "河流"
+      ],
+      "explain": "Tsai Ming-liang's 1997 film, winner of a Silver Bear at Berlin."
+    },
+    {
+      "term": "Vive L'Amour",
+      "aliases": [
+        "愛情萬歲"
+      ],
+      "explain": "Tsai Ming-liang's 1994 film, winner of the Golden Lion at Venice."
+    },
+    {
+      "term": "Mickey Chen",
+      "aliases": [
+        "陳俊志"
+      ],
+      "explain": "Taiwanese documentary maker and writer whose Boys for Beauty (美麗少年, 1998) followed three young gay men."
+    },
+    {
+      "term": "Wong Kar-wai",
+      "explain": "Hong Kong director whose Happy Together (1997) won him Best Director at Cannes."
+    },
+    {
+      "term": "Happy Together",
+      "aliases": [
+        "春光乍洩"
+      ],
+      "explain": "Wong Kar-wai's 1997 film about two Hong Kong men in Buenos Aires, starring Leslie Cheung and Tony Leung Chiu-wai."
+    },
+    {
+      "term": "Leslie Cheung",
+      "aliases": [
+        "張國榮"
+      ],
+      "explain": "Hong Kong singer and actor (1956–2003) who starred in Happy Together."
+    },
+    {
+      "term": "Stanley Kwan",
+      "aliases": [
+        "關錦鵬"
+      ],
+      "explain": "Hong Kong director of Rouge and Hold You Tight (1998)."
+    },
+    {
+      "term": "Zhang Yuan",
+      "explain": "Chinese independent director of East Palace, West Palace (1996)."
+    },
+    {
+      "term": "Pedro Almodóvar",
+      "explain": "Spanish director whose Law of Desire (1987) told an openly gay love story."
+    },
+    {
+      "term": "John Greyson",
+      "explain": "Canadian director of the AIDS musical Zero Patience (1993)."
+    },
+    {
+      "term": "Boys Don't Cry",
+      "explain": "Kimberly Peirce's 1999 film about the murder of the trans man Brandon Teena."
+    },
+    {
+      "term": "Brokeback Mountain",
+      "explain": "Ang Lee's 2005 film about two cowboys' long secret love affair."
+    },
+    {
+      "term": "Moonlight",
+      "explain": "Barry Jenkins's 2016 film about a gay Black man growing up in Miami; Academy Award for Best Picture."
+    }
+  ]
+}
