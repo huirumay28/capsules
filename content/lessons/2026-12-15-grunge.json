@@ -1,0 +1,975 @@
+{
+  "slug": "grunge",
+  "date": "2026-12-15",
+  "subject": "music",
+  "related": [
+    "punk",
+    "post-punk",
+    "indie-rock",
+    "riot-grrrl",
+    "shoegaze",
+    "britpop",
+    "glam-rock",
+    "taiwan-campus-folk"
+  ],
+  "title": "Grunge: Seattle, Sub Pop and the Flannel Revolution (c. 1985–1997)",
+  "dek": "In the mid-1980s Seattle was a remote, rainy port city that the American music industry ignored. Within a few years, a tiny local label called Sub Pop had packaged its loud, slow, punk-meets-metal bands as 'grunge', and in January 1992 Nirvana's Nevermind knocked Michael Jackson off the top of the Billboard chart. This lesson follows grunge from its basement origins to its mainstream peak and fast collapse, looks closely at Nirvana, Pearl Jam and the women of the scene, and asks what happened when a thrift-store style became a luxury fashion collection.",
+  "era": "About 1985 to 1997, centred on Seattle, Olympia and Aberdeen in Washington State, with roots in 1960s garage rock, 1970s heavy metal and 1980s hardcore punk, and an afterlife in post-grunge and repeated fashion revivals",
+  "reading_minutes": 22,
+  "honesty": "This lesson keeps to dates, names, chart positions, certifications and quotations documented in the English Wikipedia articles Grunge, Grunge speak, Grunge fashion, Sub Pop, Nirvana (band), Nevermind, Smells Like Teen Spirit, Kurt Cobain, Pearl Jam, Ten (Pearl Jam album), Soundgarden, Alice in Chains, Mother Love Bone, Temple of the Dog, Melvins, Green River (band), Deep Six (album), Hole (band), L7 (band), Babes in Toyland (band), Tina Bell, Marc Jacobs, Hype! and Singles (1992 film), and the Chinese Wikipedia articles 濁水溪公社 and 春天吶喊. Where sources give different dates (for example, for the founding of 濁水溪公社), the lesson gives a range instead of choosing one. The analysis sections are my own summary, not claims from a single source.",
+  "timeline": [
+    {
+      "year": "1965",
+      "label": "Here Are the Sonics",
+      "detail": "The Tacoma garage band the Sonics release a raw, distorted debut album that is often called the earliest 'proto-grunge' record."
+    },
+    {
+      "year": "1981",
+      "label": "'Pure grunge!'",
+      "detail": "In a satirical letter to the Seattle fanzine Desperate Times, Mark Arm describes his own band as 'Pure grunge! Pure noise! Pure shit!', the first known use of the word for a Seattle band."
+    },
+    {
+      "year": "1983",
+      "label": "Bam Bam and Susan Silver",
+      "detail": "Bam Bam, fronted by Tina Bell, forms in Seattle; the same year Susan Silver begins managing local bands."
+    },
+    {
+      "year": "1984",
+      "label": "Melvins",
+      "detail": "Buzz Osborne and Dale Crover settle in as the Melvins' constant core; their slow, heavy sound becomes a major influence on grunge."
+    },
+    {
+      "year": "1985",
+      "label": "Come on Down",
+      "detail": "Green River release their debut EP, which many people cite as the first grunge record."
+    },
+    {
+      "year": "1986",
+      "label": "Deep Six and Sub Pop 100",
+      "detail": "C/Z Records releases the Deep Six compilation (Green River, Soundgarden, Melvins, Malfunkshun, Skin Yard, the U-Men), and Bruce Pavitt releases Sub Pop 100."
+    },
+    {
+      "year": "1988",
+      "label": "Sub Pop incorporates",
+      "detail": "Pavitt and Jonathan Poneman raise $43,000 and incorporate Sub Pop on 1 April 1988. Mudhoney release Superfuzz Bigmuff, and Soundgarden become the first grunge band to sign with a major label (A&M)."
+    },
+    {
+      "year": "1989",
+      "label": "Bleach",
+      "detail": "Nirvana release their debut album Bleach on Sub Pop; the recording cost was listed as $606.17."
+    },
+    {
+      "year": "1990",
+      "label": "Andrew Wood dies",
+      "detail": "Mother Love Bone singer Andrew Wood dies of a heroin overdose on 19 March. Chris Cornell writes the songs that become Temple of the Dog; Stone Gossard and Jeff Ament go on to form Pearl Jam."
+    },
+    {
+      "year": "1991",
+      "label": "Ten and Nevermind",
+      "detail": "Pearl Jam release Ten in August; Nirvana release Nevermind on 24 September. Alice in Chains' Facelift becomes the first grunge album certified gold. L7 co-found Rock for Choice."
+    },
+    {
+      "year": "1992",
+      "label": "Number one",
+      "detail": "On 11 January Nevermind replaces Michael Jackson's Dangerous at number one in the United States. Cameron Crowe's Singles opens, and in November the New York Times prints the hoax 'Lexicon of Grunge'."
+    },
+    {
+      "year": "1992",
+      "label": "Grunge on the runway",
+      "detail": "Marc Jacobs designs a grunge collection for Perry Ellis; it is praised by some critics but fails commercially, and he is dismissed."
+    },
+    {
+      "year": "1993",
+      "label": "In Utero and Vs.",
+      "detail": "Nirvana's deliberately abrasive In Utero still goes to number one; Pearl Jam's Vs. sells 950,378 copies in its first week."
+    },
+    {
+      "year": "1994",
+      "label": "Cobain's death",
+      "detail": "Kurt Cobain is found dead in his Seattle home on 8 April. Hole's Live Through This is released on 12 April. Hole bassist Kristen Pfaff dies on 16 June. Pearl Jam begin their boycott of Ticketmaster."
+    },
+    {
+      "year": "1996",
+      "label": "Hype!",
+      "detail": "Doug Pray's documentary Hype! looks back at how the media turned the Seattle scene into a product."
+    },
+    {
+      "year": "1997",
+      "label": "Soundgarden split",
+      "detail": "Soundgarden break up; some historians treat this as the end of grunge's first era, as post-grunge bands take over rock radio."
+    }
+  ],
+  "read": [
+    {
+      "title": "Wikipedia — Grunge",
+      "url": "https://en.wikipedia.org/wiki/Grunge",
+      "note": "The whole genre: sound, lyrics, fashion, the role of women, history and revivals."
+    },
+    {
+      "title": "Wikipedia — Sub Pop",
+      "url": "https://en.wikipedia.org/wiki/Sub_Pop",
+      "note": "How a fanzine became the label that sold the 'Seattle sound'."
+    },
+    {
+      "title": "Wikipedia — Nevermind",
+      "url": "https://en.wikipedia.org/wiki/Nevermind",
+      "note": "The recording, the baby on the cover and the album's surprise success."
+    },
+    {
+      "title": "Wikipedia — Smells Like Teen Spirit",
+      "url": "https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit",
+      "note": "The song, the Kathleen Hanna graffiti behind its title, and its video."
+    },
+    {
+      "title": "Wikipedia — Pearl Jam",
+      "url": "https://en.wikipedia.org/wiki/Pearl_Jam",
+      "note": "From Mother Love Bone to Ten and the Ticketmaster fight."
+    },
+    {
+      "title": "Wikipedia — Hole (band)",
+      "url": "https://en.wikipedia.org/wiki/Hole_(band)",
+      "note": "Courtney Love's band and the making of Live Through This."
+    },
+    {
+      "title": "Wikipedia — L7 (band)",
+      "url": "https://en.wikipedia.org/wiki/L7_(band)",
+      "note": "The Los Angeles band that founded Rock for Choice."
+    },
+    {
+      "title": "Wikipedia — Tina Bell",
+      "url": "https://en.wikipedia.org/wiki/Tina_Bell",
+      "note": "The Bam Bam singer now called 'the Godmother of Grunge'."
+    },
+    {
+      "title": "Wikipedia — Grunge speak",
+      "url": "https://en.wikipedia.org/wiki/Grunge_speak",
+      "note": "The full hoax lexicon and how it was exposed."
+    },
+    {
+      "title": "Wikipedia — Grunge fashion",
+      "url": "https://en.wikipedia.org/wiki/Grunge_fashion",
+      "note": "Flannel, Doc Martens, kinderwhore and the Marc Jacobs collection."
+    },
+    {
+      "title": "維基百科 — 濁水溪公社",
+      "url": "https://zh.wikipedia.org/wiki/%E6%BF%81%E6%B0%B4%E6%BA%AA%E5%85%AC%E7%A4%BE",
+      "note": "Taiwan's noisy, political student band of the same years."
+    }
+  ],
+  "watch": [],
+  "listen": [],
+  "fun_fact": {
+    "title": "The 'Lexicon of Grunge' was a prank by a future Sub Pop CEO",
+    "text": "In 1992 a New York Times reporter asked Sub Pop for help writing about grunge slang. Jonathan Poneman passed him to Megan Jasper, a 25-year-old former Sub Pop employee then working for Caroline Records, partly because she liked pranks. Jasper made up words on the spot and made them more ridiculous as she went: 'lamestain' for an uncool person, 'harsh realm' for a bummer, 'swingin' on the flippity-flop' for hanging out, and 'wack slacks' for old ripped jeans. On 15 November 1992 the Times printed them as a sidebar called 'Lexicon of Grunge: Breaking the Code'. The writer Thomas Frank exposed the hoax in The Baffler in 1993. Fans began wearing the sidebar pinned to their shirts, C/Z Records turned it into a T-shirt, and in 2016 Jasper was named CEO of Sub Pop, the label she had joined as an intern in 1989."
+  },
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "Before grunge: a remote city, garage rock, metal and hardcore",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the 1980s Seattle was far from the centres of the American music business. Sub Pop's Jonathan Poneman later called it 'a perfect example of a secondary city with an active music scene that was completely ignored by an American media fixated on Los Angeles and New York.' Bruce Pavitt described the city as very working class and poor, and said the scene's look of work clothes, thrift-store trucker hats and pawnshop guitars was not a style choice at first but a matter of money. Mark Arm of Green River and Mudhoney said the isolation meant that 'this one corner of the map was being really inbred and ripping off each other's ideas.'"
+        },
+        {
+          "type": "p",
+          "text": "The region already had a loud tradition. The Tacoma band the Sonics released Here Are the Sonics in 1965, a distorted garage-rock album now often called proto-grunge. Neil Young's Rust Never Sleeps (1979), the Stooges' Fun House (1970) and the Portland band Wipers' Youth of America (1981) are also named as ancestors. From the 1970s, heavy metal bands such as Black Sabbath gave the future grunge bands their slow, heavy riffs, and from the early 1980s, American hardcore punk gave them speed, anger and a do-it-yourself attitude."
+        },
+        {
+          "type": "p",
+          "text": "Around 1984, Seattle bands began mixing metal and punk. Much of the early credit goes to the U-Men, although some critics say they sounded closer to post-punk. Other local influences included the Fartz, 10 Minute Warning, the Accüsed and the Fastbacks. The Melvins, led by Buzz Osborne with drummer Dale Crover, played extremely slow and heavy music that shaped the sound of almost every band that followed. Outside the Northwest, the noisy New England and New York indie bands Sonic Youth, Pixies and Dinosaur Jr. were important influences, and several Australian bands, such as the Scientists and Cosmic Psychos, reached Seattle through college radio."
+        },
+        {
+          "type": "p",
+          "text": "The scene was also linked to two colleges: the University of Washington in Seattle and the Evergreen State College in Olympia, a progressive school with no conventional grades and its own radio station, KAOS. Olympia was also the home of the riot grrrl movement, which is covered in an earlier lesson, so the feminist punk scene and the grunge scene grew up about an hour's drive apart and shared friends, venues and fanzines."
+        }
+      ]
+    },
+    {
+      "id": "origins",
+      "kicker": "Origins",
+      "title": "1985–1990: Green River, Deep Six and the Sub Pop machine",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In 1985 Green River released their debut EP Come on Down, which many people cite as the first grunge record. In 1986 the Seattle label C/Z Records, co-founded by Tina Casale and Chris Hanzsek, released the compilation Deep Six, with tracks by Green River, Soundgarden, the Melvins, Malfunkshun, Skin Yard and the U-Men. Each band had only four hours of studio time. The producer Jack Endino remembered people asking, 'This isn't metal, it's not punk, what is it?', and then realising that the bands had something in common."
+        },
+        {
+          "type": "p",
+          "text": "The label that turned that common sound into a brand was Sub Pop. Bruce Pavitt had started Sub Pop as a fanzine about American independent music, moved to Seattle in 1983 and wrote a column called 'Sub Pop U.S.A.' for the local paper The Rocket. In 1986 he released the compilation Sub Pop 100, and Green River recorded their EP Dry as a Bone for him. Pavitt's partner Jonathan Poneman handled business and legal matters while Pavitt chose the bands. In early 1988 both quit their jobs, raised $43,000 and incorporated the company on 1 April 1988. Pavitt later said the money was spent in about thirty days and the label nearly went bankrupt after a month."
+        },
+        {
+          "type": "p",
+          "text": "Sub Pop's genius was marketing. A Sub Pop mail-order catalogue described Dry as a Bone as 'Ultra-loose GRUNGE that destroyed the morals of a generation.' Pavitt and Poneman deliberately gave their records a similar style of production, mostly with Jack Endino, and similar packaging, so that the label itself projected a 'Seattle sound'. The photographer Charles Peterson took blurry, close-up pictures of shows that made small gigs, some attended by fewer than a dozen people, look like major events. Sub Pop also flew the British journalist Everett True of Melody Maker to Seattle, and the British music press helped make grunge famous abroad before most Americans had heard of it."
+        },
+        {
+          "type": "p",
+          "text": "Mudhoney, formed by former members of Green River, became Sub Pop's flagship band. Their 1988 debut Superfuzz Bigmuff was, in Pavitt's words, 'the record that really put Sub Pop on the map.' That same year Soundgarden became the first grunge band to sign to a major label, A&M Records. Mother Love Bone, led by the flamboyant singer Andrew Wood, signed with PolyGram. In March 1990, shortly before their debut album Apple came out, Wood died of a heroin overdose. His roommate Chris Cornell of Soundgarden wrote songs in his memory, which became the album Temple of the Dog, recorded with Wood's former bandmates Stone Gossard and Jeff Ament, guitarist Mike McCready and a new singer from San Diego, Eddie Vedder. Gossard and Ament then formed Pearl Jam."
+        }
+      ]
+    },
+    {
+      "id": "nirvana",
+      "kicker": "Deep dive",
+      "title": "Nirvana: from Aberdeen to number one",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kurt Cobain was born on 20 February 1967 in Aberdeen, Washington, a logging town about two hours from Seattle, the son of a waitress and a car mechanic. He formed Nirvana there in 1987 with the bassist Krist Novoselic. Before he was famous, Cobain worked as a roadie for Tina Bell's band Bam Bam and was a fan of the Melvins. Nirvana's first single, a cover of 'Love Buzz', came out on Sub Pop in November 1988, and their debut album Bleach followed in 1989. It was recorded with Jack Endino for a listed cost of $606.17 and was influenced by the Melvins, Mudhoney and Black Sabbath."
+        },
+        {
+          "type": "p",
+          "text": "Unhappy with Sub Pop's promotion of Bleach, Cobain and Novoselic asked Susan Silver, the manager of Soundgarden and Alice in Chains, for advice. She read their contract, told them they needed a lawyer and introduced them to an agent and a music attorney, who sent their demo to major labels. In 1990 the band signed with DGC, a Geffen label, and recruited the drummer Dave Grohl. When Nirvana entered the Rock and Roll Hall of Fame in 2014, Novoselic thanked Silver for 'introducing them to the music industry properly.'"
+        },
+        {
+          "type": "p",
+          "text": "Nevermind was recorded in May and June 1991 at Sound City Studios in Van Nuys, California, and Smart Studios in Madison, Wisconsin, with the producer Butch Vig. It sounded cleaner and more radio-friendly than Bleach. Cobain described its opening track, 'Smells Like Teen Spirit', as an attempt to write 'the ultimate pop song', using the quiet-verse, loud-chorus dynamics of the Pixies. The title came from his friend Kathleen Hanna of Bikini Kill, who had written 'Kurt smells like Teen Spirit'. She meant a deodorant called Teen Spirit, sold to young women, but Cobain read it as a revolutionary slogan. The cover photograph, taken by Kirk Weddle, showed a four-month-old baby, Spencer Elden, swimming underwater towards a dollar bill on a fishhook."
+        },
+        {
+          "type": "p",
+          "text": "Geffen hoped the album might sell about as well as Sonic Youth's Goo. Instead, constant MTV play of the 'Teen Spirit' video, which shows a high-school pep rally falling into chaos, made it a phenomenon. Nevermind was certified gold on 27 November 1991, and on 11 January 1992 it replaced Michael Jackson's Dangerous at number one on the Billboard 200. It was certified diamond in 1999. A Geffen executive told the New York Times, 'We didn't do anything. It was just one of those \"Get out of the way and duck\" records.'"
+        },
+        {
+          "type": "p",
+          "text": "Cobain disliked much of what followed. He told the writer Michael Azerrad, 'Famous is the last thing I wanted to be.' The next album, In Utero (1993), was deliberately harsh, and Novoselic called it 'a true alternative record', but it still went to number one. Cobain struggled with heroin addiction, and on 8 April 1994 he was found dead at his Seattle home from a self-inflicted gunshot wound; he was 27. Nirvana ended with him, and Dave Grohl went on to form the Foo Fighters."
+        }
+      ]
+    },
+    {
+      "id": "big-four",
+      "kicker": "The scene",
+      "title": "Pearl Jam, Soundgarden and Alice in Chains",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The press grouped four Seattle bands together as the 'big four' of grunge, but they sounded quite different. Pearl Jam released Ten in August 1991, a month before Nevermind. Many of its songs began as instrumental jams or old Mother Love Bone ideas, for which Eddie Vedder wrote new melodies and lyrics, and critics often note that it leans more towards 1970s classic rock than other grunge records. Sales took off in 1992, the album reached number two and it was eventually certified 13 times platinum. The follow-up, Vs. (1993), sold 950,378 copies in its first week."
+        },
+        {
+          "type": "p",
+          "text": "Pearl Jam were also the band most visibly uncomfortable with the business side of fame. In 1994 they cancelled a summer tour in protest against the ticket company Ticketmaster's service charges and began a boycott that, with a few exceptions, kept them from touring the United States for about three years. It was an early and very public fight between a rock band and the companies that controlled concert tickets."
+        },
+        {
+          "type": "p",
+          "text": "Soundgarden, with Chris Cornell's wide vocal range and Kim Thayil's heavy guitar, were the closest to heavy metal. They were the first of the bands to sign with a major label, and their 1994 album Superunknown went to number one and was certified five times platinum. Alice in Chains, formed in Seattle in 1987, were also rooted in metal and known for the dark harmonies of Layne Staley and Jerry Cantrell. Their debut Facelift (1990) became the first grunge album certified gold, on 11 September 1991, and their 1994 EP Jar of Flies reached number one."
+        },
+        {
+          "type": "p",
+          "text": "Other names belong in the story too: Mudhoney, Screaming Trees, Tad, the Melvins and Hammerbox in the Northwest, and, once major labels started searching for 'the next Nirvana', Stone Temple Pilots from San Diego, Silverchair from Australia and Bush from Britain. Critics often called these later bands bandwagon-jumpers. In a January 1994 Rolling Stone poll, readers voted Stone Temple Pilots best new band while the magazine's critics voted them worst new band."
+        }
+      ]
+    },
+    {
+      "id": "women",
+      "kicker": "Deep dive",
+      "title": "The women of grunge",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Grunge is often remembered as a scene of long-haired men in flannel, but women played central roles on stage and behind it. Tina Bell, born in Seattle in 1957, fronted Bam Bam from 1983. Bam Bam's line-up included the future Soundgarden and Pearl Jam drummer Matt Cameron, and Kurt Cobain worked for the band as a roadie. As a Black woman leading a band in an overwhelmingly white scene, Bell received little recognition during her life; she died in 2012 and has since been called 'the Godmother of Grunge'. Observers have suggested that sexism and racism explain why she was overlooked."
+        },
+        {
+          "type": "p",
+          "text": "Behind the scenes, Susan Silver began managing bands in 1983, including the U-Men, Soundgarden, Alice in Chains and Screaming Trees, and in 1991 the Seattle Times called her 'the most powerful figure in local rock management'. Tina Casale co-founded C/Z Records, which released Deep Six. The writer Dawn Anderson ran the fanzine Backlash, which supported local bands before they were famous, and riot grrrls wrote zines about grunge bands. Megan Jasper, who joined Sub Pop as an intern in 1989, became the label's CEO in 2016."
+        },
+        {
+          "type": "p",
+          "text": "On stage, L7 came from the Los Angeles art-punk scene. Donita Sparks and Suzi Gardner formed the band in 1985, and they played as loudly as any male band. In 1991 L7 founded Rock for Choice, a series of benefit concerts supporting abortion rights. At the 1992 Reading Festival, when the crowd threw mud at the band during a sound failure, Sparks pulled out her tampon and threw it into the audience, an act she has never apologised for. Babes in Toyland, formed in Minneapolis in 1987 by Kat Bjelland and Lori Barbero, were another important all-female band, and other women-led groups included 7 Year Bitch, the Gits, Dickless and the Lunachicks."
+        },
+        {
+          "type": "p",
+          "text": "Courtney Love's band Hole became one of the most commercially successful rock bands ever fronted by a woman. Their debut Pretty on the Inside (1991) was produced by Kim Gordon of Sonic Youth. The second album, Live Through This, was recorded in October 1993 with the bassist Kristen Pfaff and released on 12 April 1994, days after Love's husband Kurt Cobain was found dead. It went platinum within a year. Two months after its release, Pfaff died of a heroin overdose. Love's 'kinderwhore' style of torn babydoll dresses, Peter Pan collars, smeared make-up and barrettes, a look first defined by Kat Bjelland, used little-girl clothing to make an angry point about how women were looked at."
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "kicker": "Style",
+      "title": "Flannel, thrift stores and the Perry Ellis collection",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Grunge clothing began as what musicians could afford and what suited a wet climate. Bands wore the same clothes on stage that they wore at home: flannel shirts from local thrift stores, thermal underwear, ripped jeans, band T-shirts, oversized knit sweaters, long droopy skirts, ripped tights and Doc Martens or unlaced combat boots. Sub Pop's Poneman described it this way: 'This stuff is cheap, it's durable, and it's kind of timeless. It also runs against the grain of the whole flashy aesthetic that existed in the 80s.' Women in the scene often wore the same plaid shirts, boots and short hair as men, which writers have read as a refusal to be defined by sex appeal."
+        },
+        {
+          "type": "p",
+          "text": "Some of the look was marketed rather than natural. The photographer Charles Peterson said Bruce Pavitt got the members of the band Tad to pose in flannel with a chainsaw to play up a 'mountain man' image. Doc Martens spread partly because Susan Silver managed a John Fluevog shoe shop in Seattle that sold them, and musicians such as Chris Cornell, Layne Staley, Jerry Cantrell and Andrew Wood spent time there. Kurt Cobain mixed men's workwear with women's floral dresses, and Vogue later wrote that he set off 'a radical, millennial idea of androgyny'."
+        },
+        {
+          "type": "p",
+          "text": "When grunge became famous, the fashion industry sold it back at premium prices. Marc Jacobs, then the designer for Perry Ellis, created a grunge collection in 1992 with flannel shirts, printed granny dresses, Doc Martens and knitted skullcaps. The critic Suzy Menkes declared 'Grunge is ghastly', the collection failed commercially and Jacobs was dismissed. Marketers sold grunge air freshener, grunge hair gel and 'grunge light' easy-listening CDs, and Entertainment Weekly wrote in 1993 that there had not been 'this kind of exploitation of a subculture since the media discovered hippies in the '60s.' Grunge fashion has since returned many times, with designer revivals in 2013 and again in the 2020s."
+        }
+      ]
+    },
+    {
+      "id": "decline",
+      "kicker": "Decline",
+      "title": "1993–1997: hype, heroin and the end of the scene",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "By late 1992 many people in Seattle were tired of the attention. Poneman said that in the city 'all things grunge are treated with the utmost cynicism and amusement', because 'the whole thing is a fabricated movement and always has been.' Locals began calling the word 'the G-word'. Cameron Crowe's romantic comedy Singles, filmed in Seattle in 1991 with cameos by members of Pearl Jam, Soundgarden and Alice in Chains, came out in 1992 at the height of the craze, and the New York Times fell for the fake 'Lexicon of Grunge'. Doug Pray's 1996 documentary Hype! later recorded how the media had turned a varied local scene into a single product."
+        },
+        {
+          "type": "p",
+          "text": "Heroin was a constant presence. Andrew Wood died of an overdose in 1990, Kristen Pfaff in 1994 and Layne Staley in 2002. Cobain's death in April 1994 is the event most people treat as the end of grunge's peak. Historians disagree on the exact end point: some say the scene was already unstable by late 1993, when imitators had flooded in, while others place the end as late as Soundgarden's break-up in 1997. In the second half of the 1990s, polished 'post-grunge' bands such as Bush, Candlebox, Collective Soul and later Nickelback took over rock radio with the heavy guitars but without the underground roots."
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "kicker": "Analysis",
+      "title": "What grunge was really about",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Grunge was less a single sound than a story about authenticity. Chris Cornell complained in 1994 that the world thought the Seattle scene was only 'guitar-based rock with punk influences and '70s influences', when it also included free jazz, theatrical bands and gothic bands. The musician Jeff Stetson pointed out that Nirvana, Pearl Jam, Soundgarden and Alice in Chains all sounded different. What united them in the public mind was a set of values: honesty instead of glamour, introspective and often painful lyrics instead of party songs, and cheap clothes instead of the hairspray and spandex of 1980s glam metal."
+        },
+        {
+          "type": "p",
+          "text": "The irony is that this image of authenticity was partly built by marketing. Sub Pop chose a house sound, a house photographer and a house word, and then sold them. Once major labels and fashion houses copied the formula, the bands' anti-commercial stance became a selling point. Grunge also had real effects. It proved that music from outside New York and Los Angeles could top the charts, it opened the mainstream to 'alternative rock' in general, and, through L7, Hole, Babes in Toyland and the friendship between Nirvana and Bikini Kill, it brought feminist ideas and women instrumentalists onto MTV at a time when professional women instrumentalists were rare in rock."
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere",
+      "title": "What was happening elsewhere at the same time",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In Britain, Britpop grew partly as a reaction against grunge. Suede, Blur and Oasis offered catchy songs about British life instead of American angst, and Blur's Damon Albarn was quoted shouting 'fuck grunge' on stage. The Britpop lesson covers this side of the story. In Olympia, only an hour from Seattle, riot grrrl bands such as Bikini Kill and Bratmobile were building a feminist punk network with zines and girls-only spaces at the same moment that Nevermind took over the world."
+        },
+        {
+          "type": "p",
+          "text": "In Taiwan, the late 1980s and early 1990s were the years just after the end of martial law in 1987, when students and artists tested new freedoms. The band 濁水溪公社 (Loh Tsui-kweh Commune) grew out of a joke band formed by students at 師大附中 and took shape at National Taiwan University around 1989 to 1990. Its members ran a student paper that the university banned, staged chaotic shows with fire extinguishers and firecrackers, and were expelled after a 1992 incident at a campus activity centre; their lyrics dealt with social movements, unemployment and rural life. Their first album came out in 1995, the same year that two foreign residents of Taiwan known as Jimi and Wade founded the Spring Scream (春天吶喊) festival in southern Taiwan, later held in Kenting, which became a key stage for independent bands. Like grunge, this Taiwanese scene was loud, cheap and suspicious of the mainstream, but it was far more openly political and much less commercially successful."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "After grunge: post-grunge, revivals and legacy",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Most of the original bands broke up or faded in the late 1990s, although Pearl Jam never stopped, and Alice in Chains and Soundgarden later reunited. Dave Grohl's Foo Fighters became one of the biggest rock bands of the following decades. Sub Pop survived and went on to sign bands such as Sleater-Kinney, Fleet Foxes and Beach House, showing that a regional indie label could outlive the scene that made it famous."
+        },
+        {
+          "type": "p",
+          "text": "Grunge's influence is easiest to see in later generations of guitar bands and in fashion. Flannel shirts, slip dresses over T-shirts, Doc Martens and ripped jeans keep returning, from designer runway revivals in 2013 to TikTok trends in the 2020s. Each revival sells the look while leaving out the poverty, the addiction and the arguments about selling out that were part of the original scene."
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "kicker": "Think about it",
+      "title": "A question to take with you",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "Grunge clothes began as cheap thrift-store finds, and within two years a luxury designer was selling flannel shirts on the runway. Cool dairy will sell vintage clothing and give proceeds to Taiwan women's organizations. When a piece is valuable because it belonged to a famous subculture, such as a 1990s flannel or a babydoll dress, how would you describe it honestly? Would you tell the story of the women of grunge, like Tina Bell or L7, on the product page, or would that turn their history into another marketing hook?"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Grunge",
+      "aliases": [
+        "Seattle sound"
+      ],
+      "explain": "An alternative rock genre and subculture from Washington State in the mid-1980s, mixing punk and heavy metal with introspective, angry lyrics; originally called the 'Seattle sound'."
+    },
+    {
+      "term": "Proto-grunge",
+      "aliases": [],
+      "explain": "Earlier records, such as the Sonics' 1965 debut or Neil Young's Rust Never Sleeps, later described as anticipating grunge."
+    },
+    {
+      "term": "Post-grunge",
+      "aliases": [],
+      "explain": "A polished, radio-friendly late-1990s style that kept grunge's heavy guitars but not its underground roots; bands include Bush, Candlebox and Collective Soul."
+    },
+    {
+      "term": "Alternative rock",
+      "aliases": [],
+      "explain": "A broad label for rock that came out of independent labels and college radio rather than the mainstream; Nevermind made it commercially viable."
+    },
+    {
+      "term": "Heavy metal",
+      "aliases": [],
+      "explain": "A loud, riff-based rock genre from the late 1960s and 1970s; grunge borrowed its slow, heavy riffs and distortion."
+    },
+    {
+      "term": "Hardcore punk",
+      "aliases": [],
+      "explain": "A fast, aggressive American form of punk from the early 1980s, built on independent labels and all-ages shows."
+    },
+    {
+      "term": "Glam metal",
+      "aliases": [
+        "hair metal"
+      ],
+      "explain": "The flashy, hairspray-and-spandex hard rock that dominated MTV in the 1980s and fell out of favour after Nevermind."
+    },
+    {
+      "term": "Sub Pop",
+      "aliases": [],
+      "explain": "The Seattle independent label founded by Bruce Pavitt and Jonathan Poneman, incorporated in 1988, that marketed the 'Seattle sound' and first released Nirvana, Mudhoney and Soundgarden records."
+    },
+    {
+      "term": "C/Z Records",
+      "aliases": [],
+      "explain": "A Seattle indie label co-founded by Tina Casale and Chris Hanzsek that released the Deep Six compilation in 1986."
+    },
+    {
+      "term": "Deep Six",
+      "aliases": [],
+      "explain": "A 1986 C/Z Records compilation of six Seattle bands, often treated as the first document of the grunge sound."
+    },
+    {
+      "term": "Sub Pop 100",
+      "aliases": [],
+      "explain": "Bruce Pavitt's 1986 compilation, the first Sub Pop LP, with Sonic Youth, Wipers, Scratch Acid and others."
+    },
+    {
+      "term": "Bruce Pavitt",
+      "aliases": [],
+      "explain": "Co-founder of Sub Pop, who began it as a fanzine and chose the label's bands."
+    },
+    {
+      "term": "Jonathan Poneman",
+      "aliases": [],
+      "explain": "Co-founder of Sub Pop, who handled business and legal matters; Cobain credited him with coining 'grunge' for the music."
+    },
+    {
+      "term": "Jack Endino",
+      "aliases": [],
+      "explain": "The Seattle producer who recorded many early Sub Pop records, including Nirvana's Bleach."
+    },
+    {
+      "term": "Charles Peterson",
+      "aliases": [],
+      "explain": "Sub Pop's photographer, whose blurry, close-up concert pictures made small shows look like major events."
+    },
+    {
+      "term": "Everett True",
+      "aliases": [],
+      "explain": "A British journalist for Melody Maker whom Sub Pop invited to Seattle; his coverage made grunge known in Britain."
+    },
+    {
+      "term": "Mark Arm",
+      "aliases": [],
+      "explain": "Singer of Green River and Mudhoney, who first used 'grunge' for a Seattle band in a 1981 fanzine letter."
+    },
+    {
+      "term": "Green River",
+      "aliases": [],
+      "explain": "A Seattle band whose 1985 EP Come on Down is often called the first grunge record; its members went on to Mudhoney, Mother Love Bone and Pearl Jam."
+    },
+    {
+      "term": "Come on Down",
+      "aliases": [],
+      "explain": "Green River's 1985 debut EP, widely cited as the first grunge record."
+    },
+    {
+      "term": "Dry as a Bone",
+      "aliases": [],
+      "explain": "Green River's EP on Sub Pop, advertised as 'ultra-loose GRUNGE that destroyed the morals of a generation'."
+    },
+    {
+      "term": "Mudhoney",
+      "aliases": [],
+      "explain": "Sub Pop's flagship band, formed by former Green River members."
+    },
+    {
+      "term": "Superfuzz Bigmuff",
+      "aliases": [],
+      "explain": "Mudhoney's 1988 debut, which Bruce Pavitt said 'really put Sub Pop on the map'."
+    },
+    {
+      "term": "Melvins",
+      "aliases": [],
+      "explain": "A band led by Buzz Osborne and Dale Crover whose very slow, heavy sound shaped grunge and sludge metal."
+    },
+    {
+      "term": "Buzz Osborne",
+      "aliases": [],
+      "explain": "Singer and guitarist of the Melvins and an early influence on Kurt Cobain."
+    },
+    {
+      "term": "Dale Crover",
+      "aliases": [],
+      "explain": "The Melvins' long-time drummer."
+    },
+    {
+      "term": "U-Men",
+      "aliases": [],
+      "explain": "An early-1980s Seattle band often credited with first mixing punk and metal, though some critics hear them as post-punk."
+    },
+    {
+      "term": "The Sonics",
+      "aliases": [
+        "Sonics"
+      ],
+      "explain": "A 1960s garage band from Tacoma whose 1965 album Here Are the Sonics is often called the earliest proto-grunge record."
+    },
+    {
+      "term": "Here Are the Sonics",
+      "aliases": [],
+      "explain": "The Sonics' 1965 debut album, raw and distorted, often called proto-grunge."
+    },
+    {
+      "term": "Neil Young",
+      "aliases": [],
+      "explain": "A Canadian-American songwriter whose loud albums Rust Never Sleeps (1979) and Ragged Glory (1990) are called proto-grunge; Pearl Jam backed him on Mirror Ball (1995)."
+    },
+    {
+      "term": "Wipers",
+      "aliases": [],
+      "explain": "A Portland punk band whose 1981 album Youth of America influenced grunge."
+    },
+    {
+      "term": "Sonic Youth",
+      "aliases": [],
+      "explain": "A New York noise-rock band that championed Seattle bands; their album Goo was Geffen's benchmark for Nevermind."
+    },
+    {
+      "term": "Pixies",
+      "aliases": [],
+      "explain": "A Boston band whose quiet-verse, loud-chorus dynamics inspired 'Smells Like Teen Spirit'."
+    },
+    {
+      "term": "Dinosaur Jr.",
+      "aliases": [],
+      "explain": "A Massachusetts band whose loud, melodic guitar rock influenced grunge."
+    },
+    {
+      "term": "Black Sabbath",
+      "aliases": [],
+      "explain": "A 1970s English heavy metal band whose slow, heavy riffs influenced Bleach and much of grunge."
+    },
+    {
+      "term": "Tina Bell",
+      "aliases": [],
+      "explain": "Singer of the Seattle band Bam Bam from 1983, a Black woman in a mostly white scene, posthumously called 'the Godmother of Grunge'."
+    },
+    {
+      "term": "Bam Bam",
+      "aliases": [],
+      "explain": "Tina Bell's Seattle band, formed in 1983, with future Soundgarden and Pearl Jam drummer Matt Cameron."
+    },
+    {
+      "term": "Matt Cameron",
+      "aliases": [],
+      "explain": "Drummer for Bam Bam, Soundgarden and later Pearl Jam."
+    },
+    {
+      "term": "Susan Silver",
+      "aliases": [],
+      "explain": "The first woman to manage bands in the Seattle scene, including Soundgarden and Alice in Chains; she helped Nirvana move to a major label."
+    },
+    {
+      "term": "Tina Casale",
+      "aliases": [],
+      "explain": "Co-founder of C/Z Records, which released Deep Six."
+    },
+    {
+      "term": "Dawn Anderson",
+      "aliases": [],
+      "explain": "Writer of the Seattle fanzine Backlash, which supported local bands before they were famous."
+    },
+    {
+      "term": "Megan Jasper",
+      "aliases": [],
+      "explain": "The Sub Pop intern turned prankster who invented the 1992 'Lexicon of Grunge' hoax; she became Sub Pop's CEO in 2016."
+    },
+    {
+      "term": "Grunge speak",
+      "aliases": [
+        "Lexicon of Grunge"
+      ],
+      "explain": "The fake grunge slang Megan Jasper invented, printed by the New York Times in 1992 as 'Lexicon of Grunge: Breaking the Code'."
+    },
+    {
+      "term": "Thomas Frank",
+      "aliases": [],
+      "explain": "The writer who exposed the grunge-speak hoax in The Baffler in 1993."
+    },
+    {
+      "term": "Nirvana",
+      "aliases": [],
+      "explain": "A band formed in Aberdeen, Washington, in 1987 by Kurt Cobain and Krist Novoselic; Nevermind made grunge a worldwide phenomenon."
+    },
+    {
+      "term": "Kurt Cobain",
+      "aliases": [],
+      "explain": "Nirvana's singer, guitarist and main songwriter (1967–1994), born in Aberdeen, Washington; he died by suicide in April 1994."
+    },
+    {
+      "term": "Krist Novoselic",
+      "aliases": [],
+      "explain": "Nirvana's bassist and co-founder."
+    },
+    {
+      "term": "Dave Grohl",
+      "aliases": [],
+      "explain": "Nirvana's drummer from 1990, who later formed the Foo Fighters."
+    },
+    {
+      "term": "Foo Fighters",
+      "aliases": [],
+      "explain": "The band Dave Grohl formed after Nirvana ended, one of the biggest rock bands of the following decades."
+    },
+    {
+      "term": "Bleach",
+      "aliases": [],
+      "explain": "Nirvana's 1989 debut album on Sub Pop, recorded for a listed $606.17."
+    },
+    {
+      "term": "Love Buzz",
+      "aliases": [],
+      "explain": "Nirvana's first single, a cover song, released by Sub Pop in November 1988."
+    },
+    {
+      "term": "Nevermind",
+      "aliases": [],
+      "explain": "Nirvana's 1991 major-label album, produced by Butch Vig, which reached number one in January 1992 and was later certified diamond."
+    },
+    {
+      "term": "Smells Like Teen Spirit",
+      "aliases": [],
+      "explain": "Nirvana's 1991 breakthrough single; its title came from Kathleen Hanna's joke about a deodorant."
+    },
+    {
+      "term": "In Utero",
+      "aliases": [],
+      "explain": "Nirvana's deliberately abrasive 1993 album, which still reached number one."
+    },
+    {
+      "term": "Butch Vig",
+      "aliases": [],
+      "explain": "The producer of Nevermind."
+    },
+    {
+      "term": "Sound City Studios",
+      "aliases": [],
+      "explain": "The studio in Van Nuys, California, where much of Nevermind was recorded."
+    },
+    {
+      "term": "DGC Records",
+      "aliases": [
+        "DGC",
+        "Geffen"
+      ],
+      "explain": "The Geffen label that signed Nirvana in 1990 and released Nevermind and Hole's Live Through This."
+    },
+    {
+      "term": "Spencer Elden",
+      "aliases": [],
+      "explain": "The four-month-old baby photographed by Kirk Weddle for the cover of Nevermind."
+    },
+    {
+      "term": "Kirk Weddle",
+      "aliases": [],
+      "explain": "The photographer who took the underwater baby picture used on the cover of Nevermind."
+    },
+    {
+      "term": "Kathleen Hanna",
+      "aliases": [],
+      "explain": "Singer of the riot grrrl band Bikini Kill, whose graffiti 'Kurt smells like Teen Spirit' gave Nirvana's song its title."
+    },
+    {
+      "term": "Bikini Kill",
+      "aliases": [],
+      "explain": "An Olympia riot grrrl band fronted by Kathleen Hanna."
+    },
+    {
+      "term": "Riot grrrl",
+      "aliases": [],
+      "explain": "A feminist punk movement that began in Olympia and Washington, DC, in the early 1990s, with zines and women-led bands."
+    },
+    {
+      "term": "Michael Azerrad",
+      "aliases": [],
+      "explain": "A music writer and Nirvana biographer who called Nevermind a 'sea-change in rock music'."
+    },
+    {
+      "term": "Pearl Jam",
+      "aliases": [],
+      "explain": "A Seattle band formed by Stone Gossard and Jeff Ament with Eddie Vedder; their 1991 debut Ten sold 13 times platinum."
+    },
+    {
+      "term": "Ten",
+      "aliases": [],
+      "explain": "Pearl Jam's 1991 debut album, released a month before Nevermind, which leans towards 1970s classic rock."
+    },
+    {
+      "term": "Vs.",
+      "aliases": [],
+      "explain": "Pearl Jam's 1993 second album, which sold 950,378 copies in its first week."
+    },
+    {
+      "term": "Eddie Vedder",
+      "aliases": [],
+      "explain": "Pearl Jam's singer, a San Diego musician who wrote lyrics over the band's instrumental demo."
+    },
+    {
+      "term": "Stone Gossard",
+      "aliases": [],
+      "explain": "Guitarist in Green River, Mother Love Bone and Pearl Jam."
+    },
+    {
+      "term": "Jeff Ament",
+      "aliases": [],
+      "explain": "Bassist in Green River, Mother Love Bone and Pearl Jam."
+    },
+    {
+      "term": "Mike McCready",
+      "aliases": [],
+      "explain": "Lead guitarist of Pearl Jam, who also played on Temple of the Dog."
+    },
+    {
+      "term": "Ticketmaster",
+      "aliases": [],
+      "explain": "The American ticket company that Pearl Jam boycotted from 1994 over service charges."
+    },
+    {
+      "term": "Mother Love Bone",
+      "aliases": [],
+      "explain": "A Seattle band led by Andrew Wood that signed to PolyGram; it ended when Wood died in 1990."
+    },
+    {
+      "term": "Andrew Wood",
+      "aliases": [],
+      "explain": "Mother Love Bone's flamboyant singer, who died of a heroin overdose on 19 March 1990."
+    },
+    {
+      "term": "Apple",
+      "aliases": [],
+      "explain": "Mother Love Bone's only full-length album, released months after Andrew Wood's death."
+    },
+    {
+      "term": "Temple of the Dog",
+      "aliases": [],
+      "explain": "A 1990–91 tribute project to Andrew Wood led by Chris Cornell, with future Pearl Jam members."
+    },
+    {
+      "term": "Soundgarden",
+      "aliases": [],
+      "explain": "A heavy, metal-leaning Seattle band and the first grunge band to sign with a major label (A&M, 1988)."
+    },
+    {
+      "term": "Chris Cornell",
+      "aliases": [],
+      "explain": "Soundgarden's singer, known for his wide vocal range; he led Temple of the Dog."
+    },
+    {
+      "term": "Kim Thayil",
+      "aliases": [],
+      "explain": "Soundgarden's lead guitarist."
+    },
+    {
+      "term": "Superunknown",
+      "aliases": [],
+      "explain": "Soundgarden's 1994 album, which reached number one and was certified five times platinum."
+    },
+    {
+      "term": "Alice in Chains",
+      "aliases": [],
+      "explain": "A metal-rooted Seattle band formed in 1987, known for the harmonies of Layne Staley and Jerry Cantrell."
+    },
+    {
+      "term": "Layne Staley",
+      "aliases": [],
+      "explain": "Alice in Chains' original singer, who died of an overdose in 2002."
+    },
+    {
+      "term": "Jerry Cantrell",
+      "aliases": [],
+      "explain": "Alice in Chains' guitarist and co-singer."
+    },
+    {
+      "term": "Facelift",
+      "aliases": [],
+      "explain": "Alice in Chains' 1990 debut, the first grunge album certified gold (1991)."
+    },
+    {
+      "term": "Jar of Flies",
+      "aliases": [],
+      "explain": "Alice in Chains' 1994 EP, which reached number one in the United States."
+    },
+    {
+      "term": "Screaming Trees",
+      "aliases": [],
+      "explain": "A Northwest band managed by Susan Silver whose last 1990s album, Dust, came out in 1996."
+    },
+    {
+      "term": "Tad",
+      "aliases": [],
+      "explain": "A Sub Pop band whose members Pavitt styled as flannel-wearing 'mountain men'."
+    },
+    {
+      "term": "Stone Temple Pilots",
+      "aliases": [],
+      "explain": "A San Diego band whose fans loved them and critics dismissed them as grunge imitators."
+    },
+    {
+      "term": "Silverchair",
+      "aliases": [],
+      "explain": "An Australian teenage band whose 1995 debut Frogstomp went double platinum in the US."
+    },
+    {
+      "term": "Bush",
+      "aliases": [],
+      "explain": "A British band whose debut Sixteen Stone (1994) critics saw as imitating Nirvana."
+    },
+    {
+      "term": "L7",
+      "aliases": [],
+      "explain": "An all-female Los Angeles band formed by Donita Sparks and Suzi Gardner in 1985; they founded Rock for Choice in 1991."
+    },
+    {
+      "term": "Donita Sparks",
+      "aliases": [],
+      "explain": "L7's singer and guitarist, known for throwing her tampon at a mud-throwing crowd at the 1992 Reading Festival."
+    },
+    {
+      "term": "Suzi Gardner",
+      "aliases": [],
+      "explain": "L7's co-founder and guitarist."
+    },
+    {
+      "term": "Rock for Choice",
+      "aliases": [],
+      "explain": "Benefit concerts supporting abortion rights, founded by L7 in 1991."
+    },
+    {
+      "term": "Babes in Toyland",
+      "aliases": [],
+      "explain": "An all-female Minneapolis band formed in 1987 by Kat Bjelland and Lori Barbero."
+    },
+    {
+      "term": "Kat Bjelland",
+      "aliases": [],
+      "explain": "Singer and guitarist of Babes in Toyland, credited with first defining the 'kinderwhore' look."
+    },
+    {
+      "term": "Lori Barbero",
+      "aliases": [],
+      "explain": "Drummer and co-founder of Babes in Toyland."
+    },
+    {
+      "term": "Hole",
+      "aliases": [],
+      "explain": "Courtney Love's band, one of the most commercially successful rock bands ever fronted by a woman."
+    },
+    {
+      "term": "Courtney Love",
+      "aliases": [],
+      "explain": "Singer of Hole and Kurt Cobain's wife, who popularised the 'kinderwhore' style."
+    },
+    {
+      "term": "Pretty on the Inside",
+      "aliases": [],
+      "explain": "Hole's 1991 debut album, produced by Kim Gordon."
+    },
+    {
+      "term": "Live Through This",
+      "aliases": [],
+      "explain": "Hole's 1994 album, released on 12 April, days after Cobain was found dead; it went platinum within a year."
+    },
+    {
+      "term": "Kristen Pfaff",
+      "aliases": [],
+      "explain": "Hole's bassist on Live Through This, who died of a heroin overdose on 16 June 1994."
+    },
+    {
+      "term": "Kim Gordon",
+      "aliases": [],
+      "explain": "Sonic Youth's bassist and singer, who produced Hole's debut album."
+    },
+    {
+      "term": "Kinderwhore",
+      "aliases": [],
+      "explain": "A 1990s style of torn babydoll dresses, Peter Pan collars, barrettes and heavy make-up, defined by Kat Bjelland and popularised by Courtney Love."
+    },
+    {
+      "term": "Grunge fashion",
+      "aliases": [],
+      "explain": "Thrift-store clothing worn loose and androgynous: flannel shirts, ripped jeans, band T-shirts, slip dresses and Doc Martens."
+    },
+    {
+      "term": "Doc Martens",
+      "aliases": [
+        "Dr. Martens"
+      ],
+      "explain": "Heavy leather boots that became part of the grunge look."
+    },
+    {
+      "term": "Marc Jacobs",
+      "aliases": [],
+      "explain": "An American designer whose 1992 grunge collection for Perry Ellis failed commercially and led to his dismissal."
+    },
+    {
+      "term": "Perry Ellis",
+      "aliases": [],
+      "explain": "The American fashion house for which Marc Jacobs designed his 1992 grunge collection."
+    },
+    {
+      "term": "Suzy Menkes",
+      "aliases": [],
+      "explain": "The fashion critic who declared 'Grunge is ghastly' after the Perry Ellis show."
+    },
+    {
+      "term": "Singles",
+      "aliases": [],
+      "explain": "Cameron Crowe's 1992 Seattle romantic comedy with cameos by grunge musicians."
+    },
+    {
+      "term": "Cameron Crowe",
+      "aliases": [],
+      "explain": "The writer and director of Singles."
+    },
+    {
+      "term": "Hype!",
+      "aliases": [],
+      "explain": "Doug Pray's 1996 documentary about the media hype around the Seattle scene."
+    },
+    {
+      "term": "Doug Pray",
+      "aliases": [],
+      "explain": "Director of the documentary Hype!"
+    },
+    {
+      "term": "Evergreen State College",
+      "aliases": [],
+      "explain": "A progressive college in Olympia, Washington, with no conventional grades and its own radio station, KAOS."
+    },
+    {
+      "term": "Britpop",
+      "aliases": [],
+      "explain": "A mid-1990s British guitar-pop movement that grew partly as a reaction against grunge; see the Britpop lesson."
+    },
+    {
+      "term": "Damon Albarn",
+      "aliases": [],
+      "explain": "Blur's singer, quoted shouting 'fuck grunge' on stage."
+    },
+    {
+      "term": "濁水溪公社",
+      "aliases": [
+        "Loh Tsui-kweh Commune"
+      ],
+      "explain": "Loh Tsui-kweh Commune, a noisy, political Taiwanese band that took shape at National Taiwan University around 1989–1990 and disbanded in 2020."
+    },
+    {
+      "term": "Spring Scream",
+      "aliases": [
+        "春天吶喊"
+      ],
+      "explain": "春天吶喊, an independent music festival in southern Taiwan founded in 1995 by two foreign residents, Jimi and Wade, later held in Kenting."
+    }
+  ]
+}
