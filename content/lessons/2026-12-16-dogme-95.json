@@ -1,0 +1,818 @@
+{
+  "slug": "dogme-95",
+  "date": "2026-12-16",
+  "subject": "film",
+  "related": [
+    "french-new-wave",
+    "new-german-cinema",
+    "new-hollywood",
+    "hong-kong-new-wave",
+    "taiwan-new-cinema",
+    "iranian-new-wave",
+    "new-queer-cinema",
+    "fifth-generation-chinese-cinema"
+  ],
+  "title": "Dogme 95, 1995 to 2005",
+  "dek": "In March 1995 two Danish directors, Lars von Trier and Thomas Vinterberg, wrote ten strict rules for making films: shoot only on real locations, hold the camera by hand, use no added music, no special lighting, no guns or murders, and do not put the director's name on the screen. Many people took it as a joke or a publicity stunt. Three years later the first two films made under the rules competed at Cannes, and one of them, Festen, won the Jury Prize. This lesson explains where the rules came from, what the films were like, who made them, and why a movement that lasted only ten years changed how the world looked at Danish cinema and at cheap digital filmmaking.",
+  "era": "c. 1995 to 2005: from the manifesto read out in Paris on 20 March 1995, through the Cannes breakthrough of Festen and The Idiots in 1998 and the ten Danish Dogme films, to the closing of the Dogme Secretariat in 2002 and the brothers setting the rules free in 2005",
+  "reading_minutes": 17,
+  "honesty": "This lesson keeps to facts documented in Peter Schepelern's 2013 history of the movement in the Danish Film Institute's journal Kosmorama (Schepelern taught von Trier at the University of Copenhagen), the published text of the Vow of Chastity, Søren Kragh-Jacobsen's published confession for Mifune, and the English Wikipedia articles on the films and people named. Where a detail could not be confirmed, it was left out. There are no images today rather than risk pictures that do not match their captions.",
+  "timeline": [
+    {
+      "year": "1992",
+      "label": "Zentropa is founded",
+      "detail": "Lars von Trier and producer Peter Aalbæk Jensen start the film company Zentropa in Copenhagen. Aalbæk Jensen later said von Trier was already talking about a 'Dogme' idea that year."
+    },
+    {
+      "year": "1994",
+      "label": "The Kingdom on Danish TV",
+      "detail": "Von Trier's hospital ghost series Riget (The Kingdom) is shot quickly with handheld cameras and rough editing. The loose method feeds directly into the Dogme rules."
+    },
+    {
+      "year": "1995",
+      "label": "The manifesto in Paris",
+      "detail": "On 20 March, at a conference at the Odéon theatre in Paris marking 100 years of cinema, von Trier reads the Dogme 95 manifesto aloud and throws red leaflets with the text into the audience."
+    },
+    {
+      "year": "1996",
+      "label": "Breaking the Waves",
+      "detail": "Von Trier's Breaking the Waves uses handheld camera and an intense acting style, but breaks many Dogme rules. It is seen as the movement's forerunner."
+    },
+    {
+      "year": "1997",
+      "label": "Danish TV pays",
+      "detail": "After a promised state grant falls through, the national broadcaster DR agrees in April to fund the first Dogme films. Shooting of Festen and The Idiots begins that year."
+    },
+    {
+      "year": "1998",
+      "label": "Double debut at Cannes",
+      "detail": "Festen (Dogme #1) and The Idiots (Dogme #2) both play in competition at Cannes. Festen wins the Jury Prize, shared with another film."
+    },
+    {
+      "year": "1999",
+      "label": "Mifune wins in Berlin",
+      "detail": "Søren Kragh-Jacobsen's Mifune (Dogme #3) wins the Silver Bear Special Jury Prize at Berlin. Harmony Korine's Julien Donkey-Boy becomes the first American Dogme film."
+    },
+    {
+      "year": "1999",
+      "label": "The Dogme Secretariat",
+      "detail": "Zentropa and Nimbus Film set up a secretariat to check and certify Dogme films from around the world."
+    },
+    {
+      "year": "2000",
+      "label": "A light comedy",
+      "detail": "Lone Scherfig's Italian for Beginners (Dogme #12), made for about US$600,000, becomes one of the movement's biggest box-office successes."
+    },
+    {
+      "year": "2002",
+      "label": "Secretariat closes",
+      "detail": "The certification office shuts down. From now on, directors decide for themselves whether their film is a Dogme film."
+    },
+    {
+      "year": "2004",
+      "label": "The last Danish Dogme film",
+      "detail": "Annette K. Olesen's In Your Hands (Forbrydelser) premieres in January, the tenth and final Danish Dogme film."
+    },
+    {
+      "year": "2005",
+      "label": "The rules are set free",
+      "detail": "On 20 March, exactly ten years after Paris, the four Dogme brothers sign a statement handing the rules over to anyone who wants them."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Festen / The Celebration (1998) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Festen",
+      "note": "Start here. Watch how a shaky camcorder and a single country hotel make a family birthday dinner feel like something you are trapped inside."
+    },
+    {
+      "title": "The Idiots (1998) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Idiots_(1998_film)",
+      "note": "Von Trier's own Dogme film, which he shot himself. It is deliberately uncomfortable; read about it before you decide whether to watch it."
+    },
+    {
+      "title": "Mifune's Last Song (1999) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mifune%27s_Last_Song",
+      "note": "A warmer, funnier Dogme film set on a run-down farm, and the place to read Kragh-Jacobsen's famous confession."
+    },
+    {
+      "title": "Italian for Beginners (2000) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Italian_for_Beginners",
+      "note": "Proof that the rules could produce a gentle romantic comedy. Notice how natural light and real locations make it feel ordinary in a good way."
+    },
+    {
+      "title": "Open Hearts (2002) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Open_Hearts",
+      "note": "Susanne Bier's Dogme #28, a story about a car crash and an affair, with Mads Mikkelsen early in his career."
+    },
+    {
+      "title": "Julien Donkey-Boy (1999) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Julien_Donkey-Boy",
+      "note": "The American branch of Dogme: Harmony Korine, Chloë Sevigny and Werner Herzog in a raw portrait of a family."
+    }
+  ],
+  "read": [
+    {
+      "title": "Peter Schepelern — After the Celebration: The Effect of Dogme on Danish Cinema (Kosmorama, 2013)",
+      "url": "https://www.kosmorama.org/en/kosmorama/artikler/after-celebration-effect-dogme-danish-cinema",
+      "note": "The best single history of the movement, written by von Trier's former teacher."
+    },
+    {
+      "title": "Wikipedia — Dogme 95",
+      "url": "https://en.wikipedia.org/wiki/Dogme_95",
+      "note": "The full Vow of Chastity, a list of films and the 2025 Dogma 25 rules."
+    },
+    {
+      "title": "Dogme95.dk",
+      "url": "http://www.dogme95.dk/",
+      "note": "The movement's own old website."
+    },
+    {
+      "title": "Wikipedia — Breaking the Waves",
+      "url": "https://en.wikipedia.org/wiki/Breaking_the_Waves",
+      "note": "The 1996 film that showed the Dogme style before the rules were applied."
+    },
+    {
+      "title": "Wikipedia — Made in Hong Kong (1997)",
+      "url": "https://en.wikipedia.org/wiki/Made_in_Hong_Kong_(film)",
+      "note": "For the comparison section: another seven-person, low-budget film made in the same years."
+    }
+  ],
+  "fun_fact": {
+    "title": "A director confessed to bringing his favourite comics to the set",
+    "text": "Dogme directors were supposed to confess any breaks of the rules, like sinners in church. Søren Kragh-Jacobsen's published confession for Mifune lists his sins in a straight face. He confessed to one take shot with a black drape over a window, which counted both as bringing in a prop and as a lighting arrangement. He also confessed to moving furniture around the farmhouse, to bringing along several albums of his favourite childhood comic, Valérian and Laureline, and to helping chase the neighbour's free-range hens across the land. The film was still approved as Dogme #3, because only the drape was a real breach."
+  },
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "Danish cinema before 1995: a famous past and a quiet present",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Before Dogme, the outside world knew Danish cinema mainly through its distant past. In the silent years, roughly 1910 to 1914, Denmark had a short golden age with directors such as Benjamin Christensen and stars such as Asta Nielsen. Later came Carl Theodor Dreyer, whose The Passion of Joan of Arc (1928), Day of Wrath (1943), Ordet (1955) and Gertrud (1964) made him the one Danish director every film history book included."
+        },
+        {
+          "type": "p",
+          "text": "In the 1980s Denmark won two Academy Awards for Best Foreign Language Film, with Gabriel Axel's Babette's Feast and Bille August's Pelle the Conqueror. Both were careful, handsome adaptations of literary classics. Danish film was well funded by the state through the Danish Film Institute, founded in 1972, but it was not seen as daring. The country had about five and a half million people and made around twenty feature films a year."
+        },
+        {
+          "type": "p",
+          "text": "Lars von Trier was the exception. He studied film at the University of Copenhagen and then at the National Film School of Denmark, and in the 1980s and early 1990s he made the stylised, dreamlike Europe Trilogy: The Element of Crime (1984), Epidemic (1987) and Europa (1991). Each came with its own small manifesto. In 1994 his television series The Kingdom, a ghost story set in a Copenhagen hospital, was shot fast with handheld cameras and ignored basic rules of film grammar to save time and money. The looseness of that shoot is where Dogme really began."
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "kicker": "Why then",
+      "title": "Cinema's hundredth birthday and a reaction against big budgets",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In 1995 Europe was celebrating 100 years of cinema, counted from the Lumière brothers' first screening for an invited audience in Paris in March 1895. Von Trier was invited to a conference called Le cinéma vers son deuxième siècle (Cinema Towards its Second Century) at the Odéon theatre in Paris, alongside directors such as Claire Denis, Abbas Kiarostami, Costa-Gavras, Youssef Chahine and Manoel de Oliveira. He decided it was the right moment for a new manifesto."
+        },
+        {
+          "type": "p",
+          "text": "He asked Thomas Vinterberg, a recent film school graduate who had not yet made a feature, to write it with him. Vinterberg later said they wrote the rules in about half an hour. He remembered that the rule about music was his idea and the rule against crediting the director was von Trier's. Both men were interested in handheld camera work: Vinterberg had used it in his student film The Wedding Waltz (1991), and von Trier had been impressed by the American police series Homicide."
+        },
+        {
+          "type": "p",
+          "text": "The target was the kind of film that dominated cinemas in the mid-1990s: expensive, polished, full of special effects and carefully lit studio sets. Von Trier and Vinterberg later said they wanted to create 'a new extreme' to balance an industry of enormous budgets. The manifesto's opening copied the tone of François Truffaut's 1954 attack on French 'quality' cinema, and it mocked the French New Wave as 'a ripple that washed ashore and turned to muck', claiming that Dogme would be the real 'rescue action'."
+        },
+        {
+          "type": "p",
+          "text": "On 20 March 1995 von Trier stood up in Paris and said, as recorded in Jesper Jargil's documentary The Purified (2002): 'It seems to me that for the last twenty years, no, let's say ten, then, film has been rubbish.' He read the manifesto aloud, threw red leaflets into the audience, and then refused to answer questions, saying the Dogme group had not authorised him to."
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "kicker": "The rules",
+      "title": "The Vow of Chastity",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The ten rules were called the Vow of Chastity. Each director who made a Dogme film had to promise to follow them. In short form, they say:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1. Shoot on location. Do not bring in props or build sets; if the story needs a prop, find a location where it already is.",
+            "2. Never record sound separately from the images. Music is allowed only if it is played where the scene is filmed.",
+            "3. The camera must be handheld.",
+            "4. The film must be in colour. No special lighting; if it is too dark, cut the scene or attach one lamp to the camera.",
+            "5. No optical effects or filters.",
+            "6. No superficial action, meaning no murders, weapons and so on.",
+            "7. No temporal or geographical alienation: the film takes place here and now.",
+            "8. No genre films.",
+            "9. The format must be Academy 35 mm.",
+            "10. The director must not be credited."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The vow ends with a personal promise: the director swears to give up personal taste, to stop thinking of themselves as an artist making a 'work', and to 'force the truth out of my characters and settings' at the cost of good taste and aesthetics. The point of all this was to strip away the tools a director normally hides behind, so that only the story and the actors were left."
+        },
+        {
+          "type": "p",
+          "text": "The rules also had a practical side. Small digital video cameras had become cheap and light in the mid-1990s. Festen was shot on a Sony consumer camcorder using ordinary Mini-DV tapes and then transferred to 35 mm film for cinemas, which is how it satisfied rule 9. Schepelern points out a paradox: by pioneering digital video, Dogme helped start the same digital revolution that later made mainstream films more artificial than ever."
+        },
+        {
+          "type": "question",
+          "text": "Which of the ten rules would change the look of a film the most, and which would change the story the most? Are they the same rules?"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "kicker": "Getting made",
+      "title": "A state promise, a broken deal and a TV channel to the rescue",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The plan was for the four 'Dogme brothers', von Trier, Vinterberg, Søren Kragh-Jacobsen and Kristian Levring, to make five films together. Denmark's Minister of Culture, Jytte Hilden, was enthusiastic, and according to von Trier she promised fifteen million Danish kroner in 1995. The ministry could not legally make a special grant to one project, so it offered a general pilot fund for low-budget films, run by the Danish Film Institute, that the Dogme directors could apply to one by one."
+        },
+        {
+          "type": "p",
+          "text": "Von Trier refused. In an angry letter he insisted that Dogme was 'a collective project, consisting of five films', and the group did not apply. Hilden left office in December 1996, and the project seemed dead. It was saved by the national broadcaster DR, whose new director Bjørn Erichsen wanted distinctive art films for DR2, a new cultural channel launched in 1996. The agreement was signed in April 1997, and the production companies Nimbus Film (Festen) and Zentropa (The Idiots) started shooting within months."
+        },
+        {
+          "type": "p",
+          "text": "Schepelern notes the irony: in a country where the state is the main supporter of the arts, a challenge to the film establishment still had to be paid for by a state institution, just a different one."
+        }
+      ]
+    },
+    {
+      "id": "films",
+      "kicker": "Deep dive",
+      "title": "The films and the people who made them",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Festen (The Celebration, 1998), Dogme #1, directed by Thomas Vinterberg and written with Mogens Rukov. A wealthy family gathers at a country hotel for the father Helge's sixtieth birthday. At dinner, the eldest son Christian stands up and, in a polite speech, accuses his father of sexually abusing him and his twin sister, who has recently killed herself. The guests try to carry on with the party. Anthony Dod Mantle's jittery camcorder images make the audience feel like an uninvited guest. It won the Jury Prize at Cannes and Vinterberg was named European Discovery of the Year.",
+            "The Idiots (Idioterne, 1998), Dogme #2, directed and filmed by Lars von Trier. A group of middle-class young adults live together in a big house and go out in public pretending to be mentally disabled, which they call 'spassing', to provoke ordinary people. It is a provocation itself, and it divided critics at Cannes. It is also among the first feature films shot entirely on digital cameras.",
+            "Mifune (Mifunes sidste sang, 1999), Dogme #3, by Søren Kragh-Jacobsen. A newly married businessman returns to his family's run-down farm to care for his brother, who has a learning disability, and hires a housekeeper with a secret. Unlike the first two, it was shot on film. It won the Silver Bear Special Jury Prize in Berlin and sold 351,000 tickets in Denmark.",
+            "The King Is Alive (2000), Dogme #4, by Kristian Levring. Tourists stranded in the Namibian desert after their bus runs out of fuel decide to stage Shakespeare's King Lear to keep themselves going. It is in English, with Jennifer Jason Leigh among the cast.",
+            "Lovers (1999), Dogme #5, by the French-American actor Jean-Marc Barr, a frequent von Trier collaborator. It was the first Dogme film made by a non-Dane.",
+            "Julien Donkey-Boy (1999), Dogme #6, by the American Harmony Korine, shot by Anthony Dod Mantle, with Ewen Bremner, Chloë Sevigny and the German director Werner Herzog playing a harsh father. It was the first American Dogme film, though it broke several rules.",
+            "Italian for Beginners (Italiensk for begyndere, 2000), Dogme #12, by Lone Scherfig. Lonely people in a Copenhagen suburb meet at an evening Italian class. It cost about US$600,000, earned more than 27 times that, and won the Silver Bear Grand Jury Prize in Berlin. Roger Ebert called it the most fun and least dogmatic Dogme film.",
+            "Open Hearts (Elsker dig for evigt, 2002), Dogme #28, by Susanne Bier, about two couples whose lives fall apart after a car crash. It won the top Danish film prizes and starred Mads Mikkelsen."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The other Danish Dogme films were Åke Sandgren's Truly Human (2001), Ole Christian Madsen's Kira's Reason: A Love Story (2001), Natasha Arthy's Old, New, Borrowed and Blue (2003) and Annette K. Olesen's In Your Hands (2004), the last of the ten. Four of the ten Danish Dogme films were directed by women: Scherfig, Bier, Arthy and Olesen. For a national cinema around 2000, that was an unusually high share, and Bier and Scherfig went on to major international careers."
+        },
+        {
+          "type": "p",
+          "text": "The rules were broken often. Von Trier used a piece of recorded classical music, Saint-Saëns's The Swan, in The Idiots. Korine's film has music added afterwards and some shots from hidden, fixed cameras. Directors were expected to publish confessions of their breaches, which turned the strictness into a kind of running joke that the brothers themselves enjoyed."
+        },
+        {
+          "type": "question",
+          "text": "Festen is about a family that keeps going with a party after hearing about abuse. How does the shaky, close camera change the way you experience the other guests' denial?"
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "kicker": "Going global",
+      "title": "Thirty foreign Dogme films and famous directors who said no",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Von Trier wanted Dogme to be international but insisted that it must look Danish first. In 1999 Zentropa and Nimbus set up the Dogme Secretariat to certify films from abroad, and about thirty non-Danish films received certificates. They came from France, the United States, South Korea, Argentina, Spain and elsewhere. Daniel H. Byun's Interview (2000), Dogme #7, is the only Asian film in the official list, and Juan Pinzás of Spain was the only director to make three."
+        },
+        {
+          "type": "p",
+          "text": "Most foreign Dogme films attracted little attention. Schepelern's explanation is that the Danish films were made by carefully chosen, experienced directors, while the foreign ones were often by beginners who simply applied. The founders invited major directors to join, including Andrzej Wajda, Akira Kurosawa, Aki Kaurismäki and Ingmar Bergman, and Vinterberg asked Steven Spielberg over breakfast in Hollywood. They all said no."
+        },
+        {
+          "type": "p",
+          "text": "The Secretariat closed in 2002. On 20 March 2005 the four brothers signed a statement saying the rules were now available on the internet for anyone, and whether a film counted as Dogme would be up to its maker 'and his or her conscience'. No Danish filmmaker used that freedom."
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "kicker": "Elsewhere",
+      "title": "Hong Kong, Taipei, China and America in the same years",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dogme was not the only cheap, rough cinema of the late 1990s. In Hong Kong, Fruit Chan made Made in Hong Kong (1997), released in the year of the handover, with a crew of seven and a budget of about half a million Hong Kong dollars, backed by Andy Lau's production company. It won Best Film at the Hong Kong Film Awards. Like Festen, it showed that a tiny production could compete with an industry used to big stars and big money."
+        },
+        {
+          "type": "p",
+          "text": "In Taipei, Tsai Ming-liang was making slow, quiet films about lonely people in the city, using long takes rather than handheld chaos. His The River (1997), about a family that barely speaks, won the Silver Bear Special Jury Prize in Berlin, the same prize Mifune won two years later. Taiwan New Cinema, covered in an earlier lesson, had already shown the value of real locations and non-professional actors, but Tsai pushed toward stillness where Dogme pushed toward movement."
+        },
+        {
+          "type": "p",
+          "text": "In mainland China, Jia Zhangke shot his first feature, Xiao Wu (Pickpocket, 1998), on 16 mm in his hometown of Fenyang, outside the state studio system, and won a prize in the Forum section of the Berlin festival. In the United States, Schepelern links Dogme's influence to films such as Mike Figgis's Timecode and Spike Lee's Bamboozled (both 2000), and perhaps The Blair Witch Project (1999), though American independent cinema already had a long minimalist tradition from John Cassavetes to Jim Jarmusch and Kevin Smith's Clerks (1994)."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "What Dogme left behind",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dogme did not create a world movement on the scale of the French New Wave, and Schepelern admits that the biggest talents never joined it. Its real achievement was to make Denmark a film nation that critics everywhere watched. Since 1998 Danish cinema has received far more international attention than a small country making about twenty films a year could expect, and Dogme is now a standard chapter in film history textbooks."
+        },
+        {
+          "type": "p",
+          "text": "The people involved went on to large careers. Anthony Dod Mantle won the Academy Award for cinematography for Slumdog Millionaire (2008). Lone Scherfig directed An Education (2009). Susanne Bier won the Academy Award for Best Foreign Language Film with In a Better World (2010), and Thomas Vinterberg won the Academy Award for Best International Feature with Another Round (2020). Von Trier kept testing self-imposed limits, for example in Dogville (2003), staged on a bare floor with chalk outlines instead of sets."
+        },
+        {
+          "type": "p",
+          "text": "At Cannes in 2025, five Danish filmmakers, May el-Toukhy, Milad Alami, Isabella Eklöf, Annika Berg and Jesper Just, announced Dogma 25, a new set of ten rules for a world of smartphones and streaming: the script must be handwritten by the director, at least half the film must be without dialogue, the internet is off limits in the creative process, and no more than ten people may work behind the camera. Von Trier and Vinterberg gave it their blessing."
+        },
+        {
+          "type": "question",
+          "text": "If you wrote ten rules for a cool dairy video or a feminist short film made on a phone, which rules would you keep from Dogme, and what would you add?"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Dogme 95",
+      "aliases": [
+        "Dogme",
+        "Dogma 95"
+      ],
+      "explain": "A Danish film movement started in 1995 by Lars von Trier and Thomas Vinterberg, based on ten strict rules meant to strip filmmaking down to story and acting."
+    },
+    {
+      "term": "Vow of Chastity",
+      "explain": "The name of the ten Dogme rules, which each director had to promise to obey, ending with a promise to give up personal taste."
+    },
+    {
+      "term": "Dogme brothers",
+      "aliases": [
+        "Dogme Brethren"
+      ],
+      "explain": "The four Danish founding directors of Dogme: Lars von Trier, Thomas Vinterberg, Søren Kragh-Jacobsen and Kristian Levring."
+    },
+    {
+      "term": "Dogme Secretariat",
+      "explain": "An office set up in 1999 by Zentropa and Nimbus Film to check and certify Dogme films. It closed in 2002."
+    },
+    {
+      "term": "Dogma 25",
+      "explain": "A new ten-rule manifesto announced at Cannes in 2025 by five Danish filmmakers, inspired by Dogme 95 and blessed by its founders."
+    },
+    {
+      "term": "manifesto",
+      "explain": "A public statement of beliefs and aims, often used by art movements to announce a break with the past."
+    },
+    {
+      "term": "handheld camera",
+      "explain": "Filming with the camera held in the operator's hands rather than on a tripod, dolly or crane, giving a moving, unsteady image."
+    },
+    {
+      "term": "diegetic",
+      "aliases": [
+        "non-diegetic"
+      ],
+      "explain": "Diegetic sound comes from inside the world of the film, such as a radio playing in the room. Non-diegetic sound, like a score, is added for the audience only."
+    },
+    {
+      "term": "Academy 35 mm",
+      "explain": "The standard 35 mm film format with a nearly square frame, used by cinemas for decades. Dogme rule 9 required it, so video films were transferred to 35 mm prints."
+    },
+    {
+      "term": "Mini-DV",
+      "explain": "A small digital videotape format for consumer camcorders introduced in the mid-1990s. Festen was shot on it."
+    },
+    {
+      "term": "Lars von Trier",
+      "explain": "Danish director (born 1956), co-founder of Zentropa and Dogme 95, known for The Kingdom, Breaking the Waves, The Idiots, Dancer in the Dark and Dogville."
+    },
+    {
+      "term": "Thomas Vinterberg",
+      "explain": "Danish director (born 1969) who co-wrote the Dogme manifesto and made Festen, Dogme #1. He later won an Academy Award for Another Round."
+    },
+    {
+      "term": "Søren Kragh-Jacobsen",
+      "explain": "Danish director and songwriter, one of the four Dogme brothers, who made Mifune (Dogme #3) and wrote a famous confession of its rule breaks."
+    },
+    {
+      "term": "Kristian Levring",
+      "explain": "Danish director, one of the four Dogme brothers, who made The King Is Alive (Dogme #4) in the Namibian desert."
+    },
+    {
+      "term": "Peter Aalbæk Jensen",
+      "explain": "Danish producer who co-founded Zentropa with Lars von Trier in 1992."
+    },
+    {
+      "term": "Peter Schepelern",
+      "explain": "Danish film scholar at the University of Copenhagen, once von Trier's teacher, who wrote a detailed 2013 history of Dogme for Kosmorama."
+    },
+    {
+      "term": "Mogens Rukov",
+      "explain": "Danish screenwriter and film school teacher who co-wrote Festen with Thomas Vinterberg."
+    },
+    {
+      "term": "Anthony Dod Mantle",
+      "explain": "British cinematographer who shot Festen and Julien Donkey-Boy on small video cameras and later won an Academy Award for Slumdog Millionaire."
+    },
+    {
+      "term": "Lone Scherfig",
+      "explain": "Danish director of Italian for Beginners (Dogme #12) and later the English-language film An Education (2009)."
+    },
+    {
+      "term": "Susanne Bier",
+      "explain": "Danish director of Open Hearts (Dogme #28) who later won the Academy Award for Best Foreign Language Film for In a Better World."
+    },
+    {
+      "term": "Natasha Arthy",
+      "explain": "Danish director of Old, New, Borrowed and Blue (2003), one of the ten Danish Dogme films."
+    },
+    {
+      "term": "Annette K. Olesen",
+      "explain": "Danish director of In Your Hands (2004), the last of the ten Danish Dogme films."
+    },
+    {
+      "term": "Åke Sandgren",
+      "explain": "Director of Truly Human (2001), one of the ten Danish Dogme films."
+    },
+    {
+      "term": "Ole Christian Madsen",
+      "explain": "Danish director of Kira's Reason: A Love Story (2001), one of the ten Danish Dogme films."
+    },
+    {
+      "term": "Jean-Marc Barr",
+      "explain": "French-American actor and director, a frequent von Trier collaborator, who made Lovers (1999), the first Dogme film by a non-Dane."
+    },
+    {
+      "term": "Harmony Korine",
+      "explain": "American writer and director of Julien Donkey-Boy (1999), the first American Dogme film."
+    },
+    {
+      "term": "Daniel H. Byun",
+      "explain": "South Korean director whose Interview (2000), Dogme #7, is the only Asian film in the official Dogme list."
+    },
+    {
+      "term": "Juan Pinzás",
+      "explain": "Spanish director, the only filmmaker to make three certified Dogme films."
+    },
+    {
+      "term": "Chloë Sevigny",
+      "explain": "American actor who starred in Julien Donkey-Boy."
+    },
+    {
+      "term": "Werner Herzog",
+      "explain": "German director, a leader of New German Cinema, who acted as the father in Julien Donkey-Boy."
+    },
+    {
+      "term": "Ewen Bremner",
+      "explain": "Scottish actor who played the title role in Julien Donkey-Boy."
+    },
+    {
+      "term": "Mads Mikkelsen",
+      "explain": "Danish actor who starred in Open Hearts and later became an international star."
+    },
+    {
+      "term": "Jennifer Jason Leigh",
+      "explain": "American actor in the cast of The King Is Alive."
+    },
+    {
+      "term": "Jytte Hilden",
+      "explain": "Danish Minister of Culture in the mid-1990s who backed the Dogme project before a promised grant fell through."
+    },
+    {
+      "term": "Bjørn Erichsen",
+      "explain": "Managing director of the Danish broadcaster DR from 1996, who agreed in 1997 to fund the first Dogme films."
+    },
+    {
+      "term": "Jesper Jargil",
+      "explain": "Danish documentary maker whose The Purified (2002) records the Dogme movement, including the Paris speech."
+    },
+    {
+      "term": "Roger Ebert",
+      "explain": "American film critic who reviewed several Dogme films and called Italian for Beginners the most fun and least dogmatic of them."
+    },
+    {
+      "term": "François Truffaut",
+      "explain": "French critic and director whose 1954 essay attacking French 'quality' cinema helped start the French New Wave; the Dogme manifesto imitated its tone."
+    },
+    {
+      "term": "Carl Theodor Dreyer",
+      "explain": "Danish director (1889 to 1968) of The Passion of Joan of Arc and Ordet, long the only Danish name in the international film canon."
+    },
+    {
+      "term": "Benjamin Christensen",
+      "explain": "Danish director of the silent era, part of Denmark's early film golden age."
+    },
+    {
+      "term": "Asta Nielsen",
+      "explain": "Danish actress who became one of the first international film stars in the 1910s."
+    },
+    {
+      "term": "Gabriel Axel",
+      "explain": "Danish director of Babette's Feast, which won the Academy Award for Best Foreign Language Film."
+    },
+    {
+      "term": "Bille August",
+      "explain": "Danish director of Pelle the Conqueror, which won the Academy Award for Best Foreign Language Film."
+    },
+    {
+      "term": "Lumière brothers",
+      "explain": "Auguste and Louis Lumière, French inventors whose film screenings in 1895 are counted as the birth of cinema."
+    },
+    {
+      "term": "Claire Denis",
+      "explain": "French director who attended the 1995 Paris conference where Dogme was announced."
+    },
+    {
+      "term": "Abbas Kiarostami",
+      "explain": "Iranian director, central to the Iranian New Wave, who attended the 1995 Paris conference."
+    },
+    {
+      "term": "Costa-Gavras",
+      "explain": "Greek-French political filmmaker who attended the 1995 Paris conference."
+    },
+    {
+      "term": "Youssef Chahine",
+      "explain": "Egyptian director who attended the 1995 Paris conference."
+    },
+    {
+      "term": "Manoel de Oliveira",
+      "explain": "Portuguese director, active for most of the twentieth century, who attended the 1995 Paris conference."
+    },
+    {
+      "term": "Andrzej Wajda",
+      "explain": "Polish director who was invited to make a Dogme film and declined."
+    },
+    {
+      "term": "Akira Kurosawa",
+      "explain": "Japanese director who was invited to make a Dogme film and declined."
+    },
+    {
+      "term": "Aki Kaurismäki",
+      "explain": "Finnish director who was invited to make a Dogme film and declined."
+    },
+    {
+      "term": "Ingmar Bergman",
+      "explain": "Swedish director who was invited to make a Dogme film and declined."
+    },
+    {
+      "term": "Steven Spielberg",
+      "explain": "American director whom Vinterberg invited to join Dogme over breakfast in Hollywood; he declined."
+    },
+    {
+      "term": "Fruit Chan",
+      "explain": "Hong Kong director of Made in Hong Kong (1997), an independent film made with a tiny crew and budget."
+    },
+    {
+      "term": "Andy Lau",
+      "explain": "Hong Kong star whose production company backed Made in Hong Kong."
+    },
+    {
+      "term": "Tsai Ming-liang",
+      "explain": "Malaysian-born Taiwanese director 蔡明亮, known for long takes and lonely city characters, who made The River (1997)."
+    },
+    {
+      "term": "Jia Zhangke",
+      "explain": "Chinese director 賈樟柯 whose first feature Xiao Wu (1998) was shot independently on 16 mm in his hometown Fenyang."
+    },
+    {
+      "term": "Mike Figgis",
+      "explain": "British director of Timecode (2000), a film shot on four digital cameras at once."
+    },
+    {
+      "term": "Spike Lee",
+      "explain": "American director whose Bamboozled (2000) was shot largely on digital video."
+    },
+    {
+      "term": "John Cassavetes",
+      "explain": "American actor and director whose low-budget, improvised films such as Shadows (1959) inspired later independent cinema; von Trier admired him."
+    },
+    {
+      "term": "Jim Jarmusch",
+      "explain": "American independent director of Stranger Than Paradise (1984)."
+    },
+    {
+      "term": "Kevin Smith",
+      "explain": "American director of Clerks (1994), made very cheaply in a convenience store."
+    },
+    {
+      "term": "May el-Toukhy",
+      "explain": "Danish director, one of the five founders of Dogma 25 in 2025."
+    },
+    {
+      "term": "Festen",
+      "aliases": [
+        "The Celebration"
+      ],
+      "explain": "Thomas Vinterberg's 1998 film, Dogme #1, about a family birthday dinner where the eldest son exposes his father's abuse. It won the Jury Prize at Cannes."
+    },
+    {
+      "term": "The Idiots",
+      "aliases": [
+        "Idioterne"
+      ],
+      "explain": "Lars von Trier's 1998 film, Dogme #2, about a group who pretend to be mentally disabled in public to provoke people."
+    },
+    {
+      "term": "Mifune",
+      "aliases": [
+        "Mifune's Last Song",
+        "Mifunes sidste sang"
+      ],
+      "explain": "Søren Kragh-Jacobsen's 1999 film, Dogme #3, set on a run-down farm. It won a Silver Bear in Berlin."
+    },
+    {
+      "term": "The King Is Alive",
+      "explain": "Kristian Levring's 2000 film, Dogme #4, about tourists stranded in the Namibian desert who stage King Lear."
+    },
+    {
+      "term": "Lovers",
+      "explain": "Jean-Marc Barr's 1999 film, Dogme #5, the first Dogme film by a non-Dane."
+    },
+    {
+      "term": "Julien Donkey-Boy",
+      "explain": "Harmony Korine's 1999 film, Dogme #6, the first American Dogme film."
+    },
+    {
+      "term": "Interview",
+      "explain": "Daniel H. Byun's 2000 South Korean film, Dogme #7, the only Asian film in the official Dogme list."
+    },
+    {
+      "term": "Italian for Beginners",
+      "aliases": [
+        "Italiensk for begyndere"
+      ],
+      "explain": "Lone Scherfig's 2000 romantic comedy, Dogme #12, about lonely people at an evening Italian class. It won a Silver Bear in Berlin."
+    },
+    {
+      "term": "Open Hearts",
+      "aliases": [
+        "Elsker dig for evigt"
+      ],
+      "explain": "Susanne Bier's 2002 film, Dogme #28, about two couples after a car crash."
+    },
+    {
+      "term": "Truly Human",
+      "explain": "Åke Sandgren's 2001 Danish Dogme film."
+    },
+    {
+      "term": "Kira's Reason: A Love Story",
+      "explain": "Ole Christian Madsen's 2001 Danish Dogme film."
+    },
+    {
+      "term": "Old, New, Borrowed and Blue",
+      "explain": "Natasha Arthy's 2003 Danish Dogme film."
+    },
+    {
+      "term": "In Your Hands",
+      "aliases": [
+        "Forbrydelser"
+      ],
+      "explain": "Annette K. Olesen's 2004 film, the last of the ten Danish Dogme films."
+    },
+    {
+      "term": "Breaking the Waves",
+      "explain": "Lars von Trier's 1996 film, a forerunner of Dogme in style, though it broke many of the rules."
+    },
+    {
+      "term": "Dancer in the Dark",
+      "explain": "Lars von Trier's 2000 musical with Björk, part of his Golden Heart trilogy with Breaking the Waves and The Idiots."
+    },
+    {
+      "term": "Dogville",
+      "explain": "Lars von Trier's 2003 film staged on a bare floor with chalk outlines instead of sets."
+    },
+    {
+      "term": "The Kingdom",
+      "aliases": [
+        "Riget"
+      ],
+      "explain": "Lars von Trier's 1994 Danish TV series set in a haunted hospital, shot quickly with handheld cameras."
+    },
+    {
+      "term": "The Element of Crime",
+      "explain": "Lars von Trier's 1984 first feature, the start of his Europe Trilogy."
+    },
+    {
+      "term": "Epidemic",
+      "explain": "Lars von Trier's 1987 film, the second in his Europe Trilogy."
+    },
+    {
+      "term": "Europa",
+      "explain": "Lars von Trier's 1991 film, the last in his Europe Trilogy."
+    },
+    {
+      "term": "The Wedding Waltz",
+      "explain": "Thomas Vinterberg's 1991 film school project, which used handheld camera in fiction."
+    },
+    {
+      "term": "Homicide",
+      "explain": "American police TV series (1993 to 1999) known for jumpy handheld camera work, which impressed von Trier."
+    },
+    {
+      "term": "The Purified",
+      "explain": "Jesper Jargil's 2002 documentary about the Dogme movement."
+    },
+    {
+      "term": "The Passion of Joan of Arc",
+      "explain": "Carl Theodor Dreyer's 1928 silent film, famous for its close-ups of Renée Falconetti."
+    },
+    {
+      "term": "Ordet",
+      "explain": "Carl Theodor Dreyer's 1955 film about faith in a Danish farming family."
+    },
+    {
+      "term": "Babette's Feast",
+      "explain": "Gabriel Axel's 1987 Danish film, an Academy Award winner."
+    },
+    {
+      "term": "Pelle the Conqueror",
+      "explain": "Bille August's 1987 Danish film, an Academy Award winner."
+    },
+    {
+      "term": "Made in Hong Kong",
+      "explain": "Fruit Chan's 1997 independent film, made with a crew of seven, which won Best Film at the Hong Kong Film Awards."
+    },
+    {
+      "term": "The River",
+      "explain": "Tsai Ming-liang's 1997 film 河流, which won the Silver Bear Special Jury Prize in Berlin."
+    },
+    {
+      "term": "Xiao Wu",
+      "aliases": [
+        "Pickpocket"
+      ],
+      "explain": "Jia Zhangke's 1998 first feature 小武, shot on 16 mm in Fenyang."
+    },
+    {
+      "term": "Timecode",
+      "explain": "Mike Figgis's 2000 film shown as four simultaneous digital camera shots on a split screen."
+    },
+    {
+      "term": "Bamboozled",
+      "explain": "Spike Lee's 2000 satire about race and television, shot largely on digital video."
+    },
+    {
+      "term": "The Blair Witch Project",
+      "explain": "A 1999 American horror film presented as found handheld footage."
+    },
+    {
+      "term": "Clerks",
+      "explain": "Kevin Smith's 1994 low-budget comedy set in a convenience store."
+    },
+    {
+      "term": "Slumdog Millionaire",
+      "explain": "Danny Boyle's 2008 film, shot by Anthony Dod Mantle, who won the Academy Award for cinematography."
+    },
+    {
+      "term": "An Education",
+      "explain": "Lone Scherfig's 2009 English-language film, nominated for the Academy Award for Best Picture."
+    },
+    {
+      "term": "In a Better World",
+      "explain": "Susanne Bier's 2010 film, which won the Academy Award for Best Foreign Language Film."
+    },
+    {
+      "term": "Another Round",
+      "explain": "Thomas Vinterberg's 2020 film, which won the Academy Award for Best International Feature."
+    },
+    {
+      "term": "Zentropa",
+      "explain": "Danish production company founded in 1992 by Lars von Trier and Peter Aalbæk Jensen, producer of The Idiots."
+    },
+    {
+      "term": "Nimbus Film",
+      "explain": "Danish production company founded in 1993 that produced Festen and Mifune."
+    },
+    {
+      "term": "Danish Film Institute",
+      "explain": "The state body, founded in 1972, that distributes public money for Danish film production and culture."
+    },
+    {
+      "term": "DR",
+      "aliases": [
+        "DR2"
+      ],
+      "explain": "Danmarks Radio, Denmark's public broadcaster, which funded the first Dogme films for its cultural channel DR2."
+    },
+    {
+      "term": "Cannes Jury Prize",
+      "aliases": [
+        "Jury Prize"
+      ],
+      "explain": "A main award at the Cannes Film Festival, ranking below the Palme d'Or and Grand Prix."
+    },
+    {
+      "term": "Silver Bear",
+      "explain": "Prizes awarded at the Berlin International Film Festival, below the top Golden Bear."
+    },
+    {
+      "term": "French New Wave",
+      "explain": "The late-1950s and 1960s French film movement of Truffaut and Godard, which the Dogme manifesto mocked as a failed revolution."
+    }
+  ]
+}
