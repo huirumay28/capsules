@@ -1,0 +1,1110 @@
+{
+  "slug": "japanese-i-novel",
+  "date": "2026-12-17",
+  "subject": "literature",
+  "related": [
+    "confessional-poetry",
+    "heian-womens-writing",
+    "seito-bluestocking",
+    "meiji-restoration",
+    "high-modernism",
+    "may-fourth",
+    "taiwan-womens-fiction",
+    "japanese-golden-age",
+    "existentialism"
+  ],
+  "title": "The Japanese I-novel, c. 1906–1950: Futon, Shiga Naoya, Hayashi Fumiko and Dazai Osamu",
+  "dek": "In 1907 a Tokyo writer published a short novel about his own feelings for a young woman who had lived in his house as his student, and Japanese readers decided that this kind of honest self-exposure was what serious literature should be. For the next half-century the I-novel, or shishōsetsu, was the most prestigious form in modern Japanese fiction, and its habits travelled to China, to colonial Taiwan and, much later, to today's 'autofiction'.",
+  "era": "c. 1906–1950, from Shimazaki Tōson's The Broken Commandment (1906) and Tayama Katai's Futon (1907) to Dazai Osamu's No Longer Human (1948), with an afterlife in Ōe Kenzaburō, Nishimura Kenta and the European autofiction of Annie Ernaux and Karl Ove Knausgård.",
+  "reading_minutes": 22,
+  "thumb": null,
+  "hero": null,
+  "honesty": "This lesson keeps to facts documented in the English Wikipedia articles on the I-novel, Tayama Katai, Shimazaki Tōson, Shiga Naoya, the Shirakaba magazine, Kasai Zenzō, Fumiko Hayashi, Chiyo Uno, Osamu Dazai, No Longer Human, Yu Dafu, Sinking, Miss Sophia's Diary, Autofiction, Annie Ernaux, Kenzaburō Ōe and Kenta Nishimura, the Japanese Wikipedia article on Dazai, the Chinese Wikipedia article on 龍瑛宗, and the Wikisource translation of Futon. Japanese names are given family name first (Tayama Katai, not Katai Tayama), as they are written in Japan. Scholars disagree about which works count as I-novels and even about whether the I-novel is a genre at all; the lesson says so where it matters. It is text only today, with no images.",
+  "timeline": [
+    {
+      "year": "1868",
+      "label": "Meiji Restoration",
+      "detail": "The new imperial government begins rapid modernisation, and Western novels, philosophy and science are translated into Japanese in large numbers."
+    },
+    {
+      "year": "1885–86",
+      "label": "Tsubouchi Shōyō",
+      "detail": "Tsubouchi argues that fiction is a serious art whose job is to show human psychology, not to moralise."
+    },
+    {
+      "year": "1906",
+      "label": "The Broken Commandment",
+      "detail": "Shimazaki Tōson's novel about a schoolteacher born into the burakumin outcaste group, often named with Futon as one of the first I-novels."
+    },
+    {
+      "year": "1907",
+      "label": "Futon",
+      "detail": "Tayama Katai's novella about a writer's hidden desire for his female pupil makes his name and sets the pattern for the I-novel."
+    },
+    {
+      "year": "1910",
+      "label": "Shirakaba",
+      "detail": "Shiga Naoya, Mushanokōji Saneatsu and Arishima Takeo found the White Birch magazine, which runs until 1923."
+    },
+    {
+      "year": "1911",
+      "label": "Seitō",
+      "detail": "Hiratsuka Raichō founds the women's literary magazine Seitō (Bluestocking) in Tokyo."
+    },
+    {
+      "year": "1917",
+      "label": "Reconciliation",
+      "detail": "Shiga Naoya's Wakai describes his reconciliation with his father."
+    },
+    {
+      "year": "1918",
+      "label": "With Children in Tow",
+      "detail": "Kasai Zenzō's story of a writer evicted and wandering the streets with his children wins wide attention."
+    },
+    {
+      "year": "1918–19",
+      "label": "Shinsei",
+      "detail": "Shimazaki Tōson's 'New Life' tells the story of his affair with his niece Komako and causes a major scandal."
+    },
+    {
+      "year": "1921",
+      "label": "Sinking",
+      "detail": "Yu Dafu, a Chinese student in Tokyo, publishes Sinking, and co-founds the Creation Society the same year."
+    },
+    {
+      "year": "1921–37",
+      "label": "A Dark Night's Passing",
+      "detail": "Shiga Naoya's only full-length novel is serialised over sixteen years."
+    },
+    {
+      "year": "1925",
+      "label": "Kume Masao's essay",
+      "detail": "Kume Masao publishes his essay on the I-novel and the 'state of mind' novel, defending the I-novel as the core of serious prose."
+    },
+    {
+      "year": "1927–28",
+      "label": "Miss Sophia's Diary",
+      "detail": "Ding Ling's confessional diary novel about a young woman in Beijing appears in China."
+    },
+    {
+      "year": "1930",
+      "label": "Diary of a Vagabond",
+      "detail": "Hayashi Fumiko's autobiographical Hōrōki is published as a book and becomes a bestseller."
+    },
+    {
+      "year": "1933–35",
+      "label": "Confessions of Love",
+      "detail": "Uno Chiyo serialises Iro zange, a bestseller based on the life of her lover, the painter Tōgō Seiji."
+    },
+    {
+      "year": "1935",
+      "label": "Kobayashi Hideo and the first Akutagawa Prize",
+      "detail": "Kobayashi Hideo publishes his critical essay on the I-novel; Dazai Osamu is shortlisted for the first Akutagawa Prize and loses."
+    },
+    {
+      "year": "1937",
+      "label": "龍瑛宗",
+      "detail": "The Taiwanese writer Long Yingzong's Japanese-language story 'The Town with Papaya Trees' wins an honourable mention from the Tokyo magazine Kaizō."
+    },
+    {
+      "year": "1948",
+      "label": "No Longer Human",
+      "detail": "Dazai Osamu publishes his last completed novel; he drowns in the Tamagawa Aqueduct in June."
+    },
+    {
+      "year": "1964",
+      "label": "A Personal Matter",
+      "detail": "Ōe Kenzaburō writes about a father accepting his brain-damaged son, drawing on the birth of his own son Hikari."
+    },
+    {
+      "year": "1977",
+      "label": "Autofiction",
+      "detail": "The French writer Serge Doubrovsky coins the word 'autofiction' for his novel Fils."
+    },
+    {
+      "year": "2010",
+      "label": "Kueki Ressha",
+      "detail": "Nishimura Kenta, often described as a late practitioner of the I-novel, wins the Akutagawa Prize."
+    },
+    {
+      "year": "2022",
+      "label": "Annie Ernaux",
+      "detail": "The French writer of autobiographical books wins the Nobel Prize in Literature."
+    }
+  ],
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "A new country looking for a new kind of novel",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To understand why the I-novel mattered so much, it helps to remember how quickly Japan changed in the late nineteenth century. After the Meiji Restoration of 1868, the new government set out to build a modern state that could stand up to the Western powers. Books on politics, philosophy and science were translated into Japanese in large numbers, and so were European novels. Young Japanese readers suddenly met Turgenev, Zola, Maupassant and Ibsen, writers who treated ordinary people's inner lives as worthy of serious art."
+        },
+        {
+          "type": "p",
+          "text": "Before this, most popular Japanese fiction came from the Edo-period tradition of entertaining, moralising stories. In 1885 and 1886 the critic and translator Tsubouchi Shōyō published The Essence of the Novel, which argued that fiction was an art in its own right and that its real subject was human psychology. That idea became the starting point for modern Japanese literature. Writers then spent twenty years trying to work out what a modern Japanese novel should look like, and even how it should be written, since the written language itself was being reformed to sound closer to everyday speech."
+        },
+        {
+          "type": "p",
+          "text": "There was also a political reason for turning inward. The Meiji Constitution of 1889 placed the emperor at the centre of the nation, and the government's slogan was 'rich country, strong army'. Many young writers who had been excited by Western ideas of individual freedom felt that public life had no room for them. The English Wikipedia article on the I-novel, following the scholar Irmela Hijiya-Kirschnereit, describes these writers as turning to 'the path that leads inwards'. If they could not change the state, they could at least tell the truth about themselves."
+        },
+        {
+          "type": "p",
+          "text": "The literary movement that took up this task was Japanese naturalism. In France, naturalism under Émile Zola meant studying society almost like a scientist, with heredity and environment shaping the characters. In Japan the word came to mean something narrower: telling the plain, unflattering truth, especially about the writer's own desires and failures. That shift, from the truth about society to the truth about oneself, is the seed of the I-novel."
+        }
+      ]
+    },
+    {
+      "id": "futon",
+      "kicker": "Deep dive",
+      "title": "Futon (1907): the book that started it",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tayama Katai (1872–1930) was born into a former samurai family in Gunma; his father, a policeman, was killed in 1877 during the Satsuma Rebellion. Tayama worked his way into Tokyo literary life as a travel writer, read Maupassant through his friend Kunikida Doppo, and in 1904 went to Manchuria as a war correspondent in the Russo-Japanese War."
+        },
+        {
+          "type": "p",
+          "text": "In 1903 a young woman named Okada Michiyo wrote to him as an admirer and asked to become his literary pupil. She came to Tokyo in 1904 and lived in his household for long periods until January 1906. According to his English Wikipedia biography, Tayama did not have an affair with her, but he used the emotional tension of those years as material for his novella Futon (The Quilt), published in 1907."
+        },
+        {
+          "type": "p",
+          "text": "In Futon, a married writer in his thirties, Takenaka Tokio, takes in a modern young woman named Yoshiko as his student. He becomes obsessed with her, plays the role of a strict and proper teacher, and is jealous of her relationship with a young man. In the end he sends her back to her family in the countryside. The famous last scene shows him alone in her empty room, pulling out her bedding and pressing his face into it to breathe in her smell, overcome by desire, sadness and despair."
+        },
+        {
+          "type": "p",
+          "text": "Readers were shocked, and many were thrilled. What made Futon feel new was not that it described desire, but that everyone knew it was about Tayama himself. A respected writer had exposed his own embarrassing, petty and lustful feelings, and that act of exposure was taken as proof of sincerity. Interestingly, Futon is told mostly in the third person, not with the word 'I'. The 'I' of the I-novel was less about grammar than about the reader's belief that the author and the main character were the same person."
+        },
+        {
+          "type": "p",
+          "text": "There is a second story inside Futon that a modern reader should notice. Okada Michiyo's private life became public material without her having any say in it. In January 1909 her family disinherited her, and Tayama formally adopted her as his daughter. The I-novel promised the truth about the author, but very often it also exposed the women around him."
+        }
+      ]
+    },
+    {
+      "id": "toson",
+      "kicker": "Deep dive",
+      "title": "Shimazaki Tōson: from a hidden identity to a family scandal",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Shimazaki Tōson (1872–1943) began as a Romantic poet and became a leading naturalist novelist. His novel Hakai, The Broken Commandment (1906), is often named alongside Futon as one of the first I-novels, although it is not autobiographical in a simple sense. Its hero, Segawa Ushimatsu, is a schoolteacher born into the burakumin, a group that had suffered caste-like discrimination for centuries. His father has ordered him never to reveal his origins. The novel follows his growing need to confess, and its climax is that confession. The theme of hiding a shameful truth and finally speaking it would run through the whole I-novel tradition."
+        },
+        {
+          "type": "p",
+          "text": "Tōson's own life later produced a far more literal confession. In 1913 his niece Komako, who had been helping run his household after his wife's death, became pregnant by him. He fled to France and returned to Japan in 1916. His novel Shinsei, 'New Life' (1918–1919), told the story of the affair, his time in France and his return. It caused a major scandal, and his brothers disowned him. Once again, the young woman at the centre of the story had little control over how it was told."
+        },
+        {
+          "type": "p",
+          "text": "Tōson's most popular book is not an I-novel at all. Before the Dawn (1929–1935) is a long historical novel about the fall of the Tokugawa shogunate, centred on a character based on his father. Many writers moved between I-novels and other forms; the label describes certain books, not whole careers."
+        }
+      ]
+    },
+    {
+      "id": "shiga",
+      "kicker": "Deep dive",
+      "title": "Shiga Naoya and the 'state of mind' novel",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If Tayama Katai made the I-novel shocking, Shiga Naoya (1883–1971) made it beautiful. Shiga came from a wealthy family descended from samurai and studied at the Peers' School, the Gakushūin. In 1910 he and his school friends, including Mushanokōji Saneatsu and Arishima Takeo, founded the magazine Shirakaba (White Birch). The Shirakaba group believed in individual growth, humanism and Western art, and the magazine ran until 1923."
+        },
+        {
+          "type": "p",
+          "text": "Shiga's long conflict with his father, who disapproved of his career and his relationships, became the material for much of his writing. In Reconciliation (Wakai, 1917) he described making peace with his father. His only full-length novel, A Dark Night's Passing (An'ya kōro), was serialised from 1921 to 1937 and is regarded as his major work. Its hero, a struggling young writer, learns that he was born from an affair between his mother and his grandfather, and the novel follows his struggle toward inner calm."
+        },
+        {
+          "type": "p",
+          "text": "Shiga's short story 'At Kinosaki' (1917), in which a man recovering from an accident watches the deaths of a bee, a rat and a lizard, is often treated as the model of a quieter form called the shinkyō shōsetsu, or 'state-of-mind novel'. Here the drama is not scandal but the writer's mood and perception, recorded with great precision. Shiga's prose was famous for being lucid and stripped down; one critic praised how, in this story, any word that was not absolutely necessary had been left out. For decades Japanese students and writers treated Shiga as the model of good style, and he was sometimes called the 'god of the novel'."
+        }
+      ]
+    },
+    {
+      "id": "kasai",
+      "kicker": "The extreme",
+      "title": "Kasai Zenzō: living badly in order to write",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Some I-novelists pushed the idea of sincerity to a painful extreme. Kasai Zenzō (1887–1928), the son of a rice merchant from Aomori, became known for stories about his poverty, drinking and failures as a husband and father. In 1918 he published 'With Children in Tow' (Ko o tsurete) in the magazine Waseda Bungaku. In it, the narrator is evicted and has to wander the streets without money, taking his children with him. The story gained wide recognition."
+        },
+        {
+          "type": "p",
+          "text": "Writers like Kasai showed a strange logic at the heart of the form. If the value of a book lies in the truth of the author's suffering, then the author's actual life becomes raw material, and a disordered life can look like a qualification for art. Critics have long argued about whether this habit encouraged some writers to live self-destructively. Kasai died in 1928 at the age of 41."
+        }
+      ]
+    },
+    {
+      "id": "women",
+      "kicker": "Women writers",
+      "title": "Hayashi Fumiko and Uno Chiyo write their own lives",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Most famous I-novelists were men, and much of the genre consists of men writing about women who never got to answer. But some women used the form to tell their own stories, and their books sold very well."
+        },
+        {
+          "type": "p",
+          "text": "Hayashi Fumiko (1903–1951) was born in Moji in northern Kyushu and grew up in deep poverty; her mother and stepfather worked as itinerant merchants around Kyushu. After finishing school in 1922 she moved to Tokyo, lived with several men in turn and supported herself with a series of low-paid jobs while writing poetry. Her Diary of a Vagabond (Hōrōki), a diary-like account of hunger, bad lovers, cheap rooms and stubborn ambition, first appeared in instalments in the women's magazine Nyonin Geijutsu (Women's Arts) and was published as a book in 1930. It became a bestseller. Unlike the male I-novelists, who often wrote about guilt and inner paralysis, Hayashi wrote about a young working woman who keeps moving, keeps working and refuses to feel sorry for herself for very long. She has been included repeatedly in the feminist literary canon. Her record is not simple: from 1938 she reported on the war in China as part of the 'Pen Corps' of writers who supported Japan's militarist government, and she was later criticised for it. Her late novel Floating Clouds (1951) became Naruse Mikio's celebrated film of 1955."
+        },
+        {
+          "type": "p",
+          "text": "Uno Chiyo (1897–1996) took a different route. Her bestseller Confessions of Love (Iro zange), serialised from 1933, tells the story of a painter's love affairs and a double suicide attempt with his mistress. It was based on the life of the painter Tōgō Seiji, with whom Uno had a relationship, and readers admired her for writing convincingly in a man's voice. In 1936 she started Style (Sutairu), the first Japanese magazine devoted to foreign fashion. Uno turned the confessional mode around: a woman shaping a man's life into material, rather than the other way round."
+        },
+        {
+          "type": "p",
+          "text": "These books appeared in a world where women's writing was itself becoming a public issue. In 1911 Hiratsuka Raichō had founded Seitō, the Bluestocking magazine, whose first issue declared that 'in the beginning, woman was the sun'. Seitō published women's frank writing about love, marriage, chastity and abortion, and was attacked for it. The confessional habits of the I-novel and the new women's magazines grew up side by side."
+        }
+      ]
+    },
+    {
+      "id": "dazai",
+      "kicker": "Deep dive",
+      "title": "Dazai Osamu and No Longer Human",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dazai Osamu, the pen name of Tsushima Shūji (1909–1948), is the most widely read I-novelist today, in Japan and abroad. He was the son of a wealthy landowning family in Aomori, and his life was marked by drinking, drug dependence, several suicide attempts and political guilt over his privileged background. His influences included Akutagawa Ryūnosuke, Murasaki Shikibu and Dostoevsky."
+        },
+        {
+          "type": "p",
+          "text": "Dazai wanted literary recognition badly. In 1935 his work Gyakkō (Retrogression) was shortlisted for the first Akutagawa Prize, which went instead to Ishikawa Tatsuzō. One of the judges, Satō Haruo, called the work a relative failure, and another, Kawabata Yasunari, commented not on the writing but on Dazai's private life, saying there were 'unpleasant clouds' over the author's present way of living. Dazai answered in print in the magazine Bungei Tsūshin, asking whether keeping little birds and watching dance performances, as Kawabata did, was such a fine life."
+        },
+        {
+          "type": "p",
+          "text": "After the war Dazai became a star. The Setting Sun (Shayō, 1947), about an aristocratic family in decline after Japan's defeat, made the word shayōzoku, 'setting-sun people', a popular term for the fallen upper class. No Longer Human (Ningen shikkaku), published in 1948, is told through the notebooks of a man named Ōba Yōzō, who feels unable to show his true self to anyone and hides behind clowning, then sinks into drink, failed relationships and a mental hospital. The parallels with Dazai's life are obvious, yet the book also uses a frame narrator and an invented name, which shows how carefully constructed a 'confession' can be."
+        },
+        {
+          "type": "p",
+          "text": "In June 1948 Dazai and his lover Yamazaki Tomie drowned themselves in the rain-swollen Tamagawa Aqueduct near his home in Tokyo. Their bodies were found on 19 June, which would have been his thirty-ninth birthday. No Longer Human is his most popular work outside Japan, and it is the second-best-selling novel ever published by Shinchōsha, behind Natsume Sōseki's Kokoro."
+        }
+      ]
+    },
+    {
+      "id": "critics",
+      "kicker": "The argument",
+      "title": "Critics for and against the I-novel",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Japanese critics argued about the I-novel almost from the beginning. In 1925 the writer Kume Masao published an essay on the I-novel and the state-of-mind novel in which he defended the I-novel as the true foundation of serious prose, more honest than invented stories. In 1935 the critic Kobayashi Hideo answered with his own essay on the I-novel. Kobayashi argued that European writers such as Rousseau, Gide and Flaubert had written about the self against a background of a developed society and a firm idea of the individual, while the Japanese I-novel had grown out of a much thinner, more private idea of the self."
+        },
+        {
+          "type": "p",
+          "text": "After the Second World War the criticism became sharper. Some critics, including Nakamura Mitsuo, argued that Futon had sent Japanese fiction down a narrow path, turning naturalism's study of society into the private complaints of writers. They blamed the I-novel for the lack of large social novels in Japanese literature."
+        },
+        {
+          "type": "p",
+          "text": "Later scholars, many writing in English, changed the question. Edward Fowler's The Rhetoric of Confession (1988) studied how I-novels create the impression of sincerity through careful technique. Irmela Hijiya-Kirschnereit's Rituals of Self-Revelation (1996) looked at the I-novel as both a literary form and a social habit. Tomi Suzuki's Narrating the Self (1996) went further and argued that the I-novel is best understood as a way of reading: a book becomes an I-novel when critics and readers decide to read it as the author's direct confession. This is a useful idea for anyone who reads social media today, where people constantly decide how much of a post is 'real'."
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere",
+      "title": "What was happening in China, Taiwan and Europe at the same time",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "China. Many young Chinese intellectuals studied in Tokyo in the 1910s, and they read Japanese I-novels. Yu Dafu (1896–1945) studied at Tokyo Imperial University from 1913 to 1922 and in 1921 co-founded the Creation Society with Guo Moruo, Zhang Ziping and Tian Han. His novella Sinking (沉淪), completed in Tokyo and published in October 1921, describes a lonely, sexually frustrated Chinese student in Japan who feels humiliated as a Chinese. It ends with him walking into the sea and crying out, 'O China, my China, you are the cause of my death! I wish you could become rich and strong soon!' Personal shame and national weakness are fused into one confession. The May Fourth generation, which this site's lesson on the May Fourth Movement describes, used this self-exposing style for a time, and women writers took it up too. Ding Ling's Miss Sophia's Diary, written in 1927, is a frank first-person diary of a young woman with tuberculosis in Beijing who is honest about her desire and her contempt for the men around her."
+        },
+        {
+          "type": "p",
+          "text": "Taiwan. Taiwan was a Japanese colony from 1895 to 1945, and by the 1930s some Taiwanese writers were writing fiction in Japanese and sending it to Tokyo magazines. Long Yingzong (龍瑛宗, 1911–1999), a Hakka writer from Beipu in Hsinchu who worked in a bank, published his first Japanese-language story, 'The Town with Papaya Trees' (植有木瓜樹的小鎮), in 1937, and it won an honourable mention in a fiction contest held by the Tokyo magazine Kaizō, the same magazine that serialised Shiga's A Dark Night's Passing. Taiwanese writers of that generation learned modern fiction partly through the Japanese literary world, including its inward-looking, self-examining habits, while writing about a colonial situation that Japanese I-novelists did not face."
+        },
+        {
+          "type": "p",
+          "text": "Europe. In the same decades European modernists were also turning fiction toward the self. Marcel Proust's In Search of Lost Time (1913–1927) was built from his own memories, and James Joyce's A Portrait of the Artist as a Young Man (1916) was closely based on his youth, as this site's lesson on High Modernism explains. The difference is one of emphasis. Proust and Joyce openly reshaped their lives into elaborate artistic structures, while the I-novel valued the appearance of plain, unshaped truth."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "From Ōe Kenzaburō to autofiction",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The I-novel never really disappeared from Japanese literature. Ōe Kenzaburō drew on the birth of his son Hikari, who was born with a brain abnormality, in A Personal Matter (1964), in which a young father struggles to accept his disabled son. Ōe went on to win the Nobel Prize in Literature in 1994. Nishimura Kenta (1967–2022), whose blunt stories about his own life of poverty and manual labour are often described as I-novels, won the Akutagawa Prize for Kueki Ressha (2010), and his frank, rough public persona made him a minor celebrity."
+        },
+        {
+          "type": "p",
+          "text": "In France, Serge Doubrovsky coined the word 'autofiction' in 1977 for his novel Fils, meaning a novel that openly mixes the author's real life with fiction. In the twenty-first century autofiction became one of the most talked-about forms in Western literature, with Karl Ove Knausgård's six-volume My Struggle and Rachel Cusk's Outline trilogy. Annie Ernaux, who wrote A Man's Place (La Place) about her father, Happening (L'Événement) about her illegal abortion as a student in the early 1960s, and The Years (Les Années, 2008), won the Nobel Prize in Literature in 2022. The Swedish Academy praised 'the courage and clinical acuity with which she uncovers the roots, estrangements, and collective restraints of personal memory'. Ernaux is a useful contrast with the early I-novelists: she writes about herself in order to describe class and gender in a whole society, which is exactly what Kobayashi Hideo complained the I-novel had failed to do."
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "kicker": "The idea",
+      "title": "Why this matters",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "The I-novel made sincerity, rather than plot or invention, the main measure of literary value in modern Japan for half a century.",
+            "It showed that the 'truth' in a confessional book is partly created by technique and partly by readers who decide to believe it.",
+            "It raised a problem every memoirist still faces: telling your own truth often means telling other people's secrets, and in the early I-novels those people were usually women who could not answer.",
+            "Women writers such as Hayashi Fumiko, Uno Chiyo and, in China, Ding Ling took the confessional form and used it to put women's poverty, desire and independence on the page.",
+            "The form travelled through East Asia, shaping Chinese May Fourth fiction and the education of colonial Taiwanese writers, and today it is part of the history of global autofiction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "kicker": "Think about it",
+      "title": "A question to take with you",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "Okada Michiyo and Shimazaki Komako became characters in famous books without being asked. If you wrote honestly about your own life, as Hayashi Fumiko did, whose stories would inevitably appear in it, and what would you owe them? Think also about cool dairy: when a charity shares stories of the women it helps, how should it protect their privacy while still being honest with donors?"
+        }
+      ]
+    }
+  ],
+  "fun_fact": {
+    "title": "A prize, a judge and some little birds",
+    "text": "When Dazai Osamu lost the first Akutagawa Prize in 1935, the judge Kawabata Yasunari criticised not just his story but his private life, writing that there were 'unpleasant clouds' over the author's current way of living. Dazai replied in a literary magazine by asking whether keeping little birds and watching dance, Kawabata's well-known pastimes, was such an admirable life. In a literary culture built on the I-novel, judging a writer's book and judging his life had become almost the same thing. Kawabata later won the Nobel Prize in 1968; Dazai never won the Akutagawa Prize."
+  },
+  "watch": [
+    {
+      "title": "Floating Clouds — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Floating_Clouds",
+      "note": "Naruse Mikio's film of Hayashi Fumiko's last novel."
+    }
+  ],
+  "read": [
+    {
+      "title": "Wikipedia — I-novel",
+      "url": "https://en.wikipedia.org/wiki/I-novel",
+      "note": "An overview of the genre, its social background and its influence in China."
+    },
+    {
+      "title": "Wikipedia — Katai Tayama",
+      "url": "https://en.wikipedia.org/wiki/Katai_Tayama",
+      "note": "Tayama's life, Okada Michiyo and the writing of Futon."
+    },
+    {
+      "title": "Wikisource — Tayama Katai and His Novel Entitled Futon",
+      "url": "https://en.wikisource.org/wiki/Tayama_Katai_and_His_Novel_Entitled_Futon",
+      "note": "A public-domain English study with a full translation of Futon."
+    },
+    {
+      "title": "Wikipedia — Tōson Shimazaki",
+      "url": "https://en.wikipedia.org/wiki/T%C5%8Dson_Shimazaki",
+      "note": "The Broken Commandment, Shinsei and Before the Dawn."
+    },
+    {
+      "title": "Wikipedia — Naoya Shiga",
+      "url": "https://en.wikipedia.org/wiki/Naoya_Shiga",
+      "note": "Shiga's life, Shirakaba and A Dark Night's Passing."
+    },
+    {
+      "title": "Wikipedia — Fumiko Hayashi (author)",
+      "url": "https://en.wikipedia.org/wiki/Fumiko_Hayashi_(author)",
+      "note": "Diary of a Vagabond and Floating Clouds."
+    },
+    {
+      "title": "Wikipedia — Chiyo Uno",
+      "url": "https://en.wikipedia.org/wiki/Chiyo_Uno",
+      "note": "Confessions of Love and the magazine Style."
+    },
+    {
+      "title": "Wikipedia — Osamu Dazai",
+      "url": "https://en.wikipedia.org/wiki/Osamu_Dazai",
+      "note": "Dazai's life, works and death."
+    },
+    {
+      "title": "Wikipedia — No Longer Human",
+      "url": "https://en.wikipedia.org/wiki/No_Longer_Human",
+      "note": "Plot, background and reception of Dazai's last novel."
+    },
+    {
+      "title": "Wikipedia — Sinking (novella)",
+      "url": "https://en.wikipedia.org/wiki/Sinking_(novella)",
+      "note": "Yu Dafu's Tokyo novella and its famous ending."
+    },
+    {
+      "title": "Wikipedia — Miss Sophia's Diary",
+      "url": "https://en.wikipedia.org/wiki/Miss_Sophia%27s_Diary",
+      "note": "Ding Ling's confessional diary novel."
+    },
+    {
+      "title": "維基百科 — 龍瑛宗",
+      "url": "https://zh.wikipedia.org/zh-tw/%E9%BE%8D%E7%91%9B%E5%AE%97",
+      "note": "The Taiwanese writer and his 1937 Kaizō story."
+    },
+    {
+      "title": "Wikipedia — Autofiction",
+      "url": "https://en.wikipedia.org/wiki/Autofiction",
+      "note": "Doubrovsky's term and its history."
+    },
+    {
+      "title": "Wikipedia — Annie Ernaux",
+      "url": "https://en.wikipedia.org/wiki/Annie_Ernaux",
+      "note": "Ernaux's books and her 2022 Nobel Prize."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "I-novel",
+      "aliases": [
+        "shishōsetsu",
+        "watakushi shōsetsu",
+        "I-novels",
+        "I-novelist",
+        "I-novelists"
+      ],
+      "explain": "A Japanese literary form, also called shishōsetsu or watakushi shōsetsu, in which the story closely follows the author's own life and the reader takes narrator and author to be the same person."
+    },
+    {
+      "term": "Meiji Restoration",
+      "aliases": [],
+      "explain": "The 1868 return of power to the emperor that began Japan's rapid modernisation."
+    },
+    {
+      "term": "Tsubouchi Shōyō",
+      "aliases": [
+        "Tsubouchi"
+      ],
+      "explain": "Japanese critic, novelist and translator (1859–1935) whose The Essence of the Novel (1885–86) argued that fiction should portray human psychology."
+    },
+    {
+      "term": "The Essence of the Novel",
+      "aliases": [],
+      "explain": "Tsubouchi Shōyō's 1885–86 critical work (Shōsetsu shinzui) that set out a modern idea of fiction for Japan."
+    },
+    {
+      "term": "Meiji Constitution",
+      "aliases": [],
+      "explain": "Japan's constitution of 1889, which placed sovereignty in the emperor."
+    },
+    {
+      "term": "Irmela Hijiya-Kirschnereit",
+      "aliases": [
+        "Hijiya-Kirschnereit"
+      ],
+      "explain": "German scholar of Japanese literature, author of Rituals of Self-Revelation (1996) on the I-novel."
+    },
+    {
+      "term": "Rituals of Self-Revelation",
+      "aliases": [],
+      "explain": "Irmela Hijiya-Kirschnereit's 1996 study of the I-novel as a literary genre and social phenomenon."
+    },
+    {
+      "term": "Japanese naturalism",
+      "aliases": [
+        "naturalism",
+        "naturalist"
+      ],
+      "explain": "A literary movement of the 1900s that took the name of French naturalism but came to mean frank, unidealised writing about the writer's own life."
+    },
+    {
+      "term": "Émile Zola",
+      "aliases": [
+        "Zola"
+      ],
+      "explain": "French novelist (1840–1902), leader of French naturalism."
+    },
+    {
+      "term": "Tayama Katai",
+      "aliases": [
+        "Tayama",
+        "Katai Tayama"
+      ],
+      "explain": "Japanese novelist (1872–1930), author of Futon and Inaka Kyōshi, credited with establishing the I-novel."
+    },
+    {
+      "term": "Futon",
+      "aliases": [
+        "The Quilt"
+      ],
+      "explain": "Tayama Katai's 1907 novella (The Quilt) about a writer's hidden desire for his female pupil, often called the first I-novel."
+    },
+    {
+      "term": "Kunikida Doppo",
+      "aliases": [],
+      "explain": "Japanese writer (1871–1908) who introduced Tayama Katai to Maupassant and other Western writers."
+    },
+    {
+      "term": "Guy de Maupassant",
+      "aliases": [
+        "Maupassant"
+      ],
+      "explain": "French short-story writer (1850–1893) much read by Japanese naturalists."
+    },
+    {
+      "term": "Russo-Japanese War",
+      "aliases": [],
+      "explain": "The 1904–05 war between Japan and Russia over Manchuria and Korea."
+    },
+    {
+      "term": "Satsuma Rebellion",
+      "aliases": [],
+      "explain": "The 1877 revolt of former samurai in Kagoshima against the Meiji government."
+    },
+    {
+      "term": "Okada Michiyo",
+      "aliases": [],
+      "explain": "Tayama Katai's literary pupil (1885–1968), the model for Yoshiko in Futon; Tayama later adopted her as his daughter."
+    },
+    {
+      "term": "Takenaka Tokio",
+      "aliases": [
+        "Tokio"
+      ],
+      "explain": "The writer-teacher who narrates his feelings in Futon."
+    },
+    {
+      "term": "Yoshiko",
+      "aliases": [],
+      "explain": "The young female student in Futon, based on Okada Michiyo."
+    },
+    {
+      "term": "Shimazaki Tōson",
+      "aliases": [
+        "Tōson",
+        "Shimazaki"
+      ],
+      "explain": "Japanese poet and novelist (1872–1943), author of The Broken Commandment, Shinsei and Before the Dawn."
+    },
+    {
+      "term": "The Broken Commandment",
+      "aliases": [
+        "Hakai"
+      ],
+      "explain": "Shimazaki Tōson's 1906 novel (Hakai) about a schoolteacher who hides his burakumin origins."
+    },
+    {
+      "term": "burakumin",
+      "aliases": [],
+      "explain": "A Japanese social group descended from outcaste communities, subject to long-standing discrimination."
+    },
+    {
+      "term": "Segawa Ushimatsu",
+      "aliases": [
+        "Ushimatsu"
+      ],
+      "explain": "The hero of The Broken Commandment."
+    },
+    {
+      "term": "Shimazaki Komako",
+      "aliases": [
+        "Komako"
+      ],
+      "explain": "Shimazaki Tōson's niece, whose affair with him became the subject of Shinsei."
+    },
+    {
+      "term": "Shinsei",
+      "aliases": [],
+      "explain": "Shimazaki Tōson's 1918–19 novel 'New Life' about his affair with his niece, which caused a scandal."
+    },
+    {
+      "term": "Before the Dawn",
+      "aliases": [],
+      "explain": "Shimazaki Tōson's historical novel (Yoake mae, 1929–35) about the fall of the Tokugawa shogunate."
+    },
+    {
+      "term": "Shiga Naoya",
+      "aliases": [
+        "Shiga",
+        "Naoya Shiga"
+      ],
+      "explain": "Japanese writer (1883–1971), co-founder of Shirakaba, admired for his lucid style; author of A Dark Night's Passing."
+    },
+    {
+      "term": "Gakushūin",
+      "aliases": [
+        "Peers' School"
+      ],
+      "explain": "The Peers' School in Tokyo, attended by children of the aristocracy."
+    },
+    {
+      "term": "Shirakaba",
+      "aliases": [
+        "White Birch"
+      ],
+      "explain": "Japanese literary and art magazine (White Birch, 1910–1923) founded by Shiga Naoya, Mushanokōji Saneatsu, Arishima Takeo and others."
+    },
+    {
+      "term": "Mushanokōji Saneatsu",
+      "aliases": [],
+      "explain": "Japanese writer (1885–1976), co-founder of Shirakaba."
+    },
+    {
+      "term": "Arishima Takeo",
+      "aliases": [],
+      "explain": "Japanese novelist (1878–1923) associated with the Shirakaba group."
+    },
+    {
+      "term": "Reconciliation",
+      "aliases": [
+        "Wakai"
+      ],
+      "explain": "Shiga Naoya's 1917 novella (Wakai) about making peace with his father."
+    },
+    {
+      "term": "A Dark Night's Passing",
+      "aliases": [
+        "An'ya kōro"
+      ],
+      "explain": "Shiga Naoya's only full-length novel (An'ya kōro), serialised 1921–1937."
+    },
+    {
+      "term": "At Kinosaki",
+      "aliases": [],
+      "explain": "Shiga Naoya's 1917 short story about a recovering man observing small deaths, a model of the state-of-mind novel."
+    },
+    {
+      "term": "shinkyō shōsetsu",
+      "aliases": [
+        "state-of-mind novel",
+        "state of mind"
+      ],
+      "explain": "The 'state-of-mind novel', a quiet form of I-novel centred on the writer's mood and perception."
+    },
+    {
+      "term": "Kasai Zenzō",
+      "aliases": [
+        "Kasai"
+      ],
+      "explain": "Japanese novelist (1887–1928) known for I-novels about poverty and family failure."
+    },
+    {
+      "term": "With Children in Tow",
+      "aliases": [
+        "Ko o tsurete"
+      ],
+      "explain": "Kasai Zenzō's 1918 story (Ko o tsurete) about a writer evicted with his children."
+    },
+    {
+      "term": "Waseda Bungaku",
+      "aliases": [],
+      "explain": "A Tokyo literary magazine connected with Waseda University."
+    },
+    {
+      "term": "Hayashi Fumiko",
+      "aliases": [
+        "Hayashi",
+        "Fumiko Hayashi"
+      ],
+      "explain": "Japanese novelist and poet (1903–1951), author of Diary of a Vagabond and Floating Clouds."
+    },
+    {
+      "term": "Diary of a Vagabond",
+      "aliases": [
+        "Hōrōki"
+      ],
+      "explain": "Hayashi Fumiko's diary-like autobiographical bestseller (Hōrōki), published as a book in 1930."
+    },
+    {
+      "term": "Nyonin Geijutsu",
+      "aliases": [],
+      "explain": "Women's Arts, a Japanese women's literary magazine of the late 1920s."
+    },
+    {
+      "term": "Floating Clouds",
+      "aliases": [],
+      "explain": "Hayashi Fumiko's 1951 novel (Ukigumo), filmed by Naruse Mikio in 1955."
+    },
+    {
+      "term": "Naruse Mikio",
+      "aliases": [],
+      "explain": "Japanese film director (1905–1969), known for films about women's lives, including Floating Clouds."
+    },
+    {
+      "term": "Uno Chiyo",
+      "aliases": [
+        "Uno"
+      ],
+      "explain": "Japanese writer and editor (1897–1996), author of Confessions of Love and founder of the fashion magazine Style."
+    },
+    {
+      "term": "Confessions of Love",
+      "aliases": [
+        "Iro zange"
+      ],
+      "explain": "Uno Chiyo's bestseller (Iro zange), serialised from 1933, based on the painter Tōgō Seiji's life."
+    },
+    {
+      "term": "Tōgō Seiji",
+      "aliases": [],
+      "explain": "Japanese painter (1897–1978) whose life was the basis of Uno Chiyo's Confessions of Love."
+    },
+    {
+      "term": "Style",
+      "aliases": [
+        "Sutairu"
+      ],
+      "explain": "Sutairu, the magazine Uno Chiyo founded in 1936, the first in Japan devoted to foreign fashion."
+    },
+    {
+      "term": "Hiratsuka Raichō",
+      "aliases": [],
+      "explain": "Japanese feminist writer (1886–1971), founder of Seitō."
+    },
+    {
+      "term": "Seitō",
+      "aliases": [
+        "Bluestocking"
+      ],
+      "explain": "Bluestocking, the Japanese women's literary magazine founded in 1911."
+    },
+    {
+      "term": "Dazai Osamu",
+      "aliases": [
+        "Dazai",
+        "Osamu Dazai"
+      ],
+      "explain": "Pen name of Tsushima Shūji (1909–1948), Japanese novelist, author of The Setting Sun and No Longer Human."
+    },
+    {
+      "term": "Akutagawa Ryūnosuke",
+      "aliases": [],
+      "explain": "Japanese short-story writer (1892–1927), for whom the Akutagawa Prize is named."
+    },
+    {
+      "term": "Murasaki Shikibu",
+      "aliases": [],
+      "explain": "Heian-period author of The Tale of Genji, an influence on Dazai."
+    },
+    {
+      "term": "Fyodor Dostoevsky",
+      "aliases": [
+        "Dostoevsky"
+      ],
+      "explain": "Russian novelist (1821–1881), an influence on Dazai."
+    },
+    {
+      "term": "Akutagawa Prize",
+      "aliases": [],
+      "explain": "Japan's leading prize for new literary fiction, first awarded in 1935."
+    },
+    {
+      "term": "Gyakkō",
+      "aliases": [
+        "Retrogression"
+      ],
+      "explain": "Dazai Osamu's work Retrogression, shortlisted for the first Akutagawa Prize in 1935."
+    },
+    {
+      "term": "Ishikawa Tatsuzō",
+      "aliases": [],
+      "explain": "Japanese novelist (1905–1985) who won the first Akutagawa Prize for Sōbō."
+    },
+    {
+      "term": "Satō Haruo",
+      "aliases": [],
+      "explain": "Japanese poet and novelist (1892–1964), Akutagawa Prize judge and Dazai's mentor."
+    },
+    {
+      "term": "Kawabata Yasunari",
+      "aliases": [
+        "Kawabata"
+      ],
+      "explain": "Japanese novelist (1899–1972), Akutagawa Prize judge, Nobel laureate in 1968."
+    },
+    {
+      "term": "The Setting Sun",
+      "aliases": [
+        "Shayō"
+      ],
+      "explain": "Dazai Osamu's 1947 novel (Shayō) about an aristocratic family in decline after the war."
+    },
+    {
+      "term": "No Longer Human",
+      "aliases": [
+        "Ningen shikkaku"
+      ],
+      "explain": "Dazai Osamu's 1948 novel (Ningen shikkaku) told through the notebooks of Ōba Yōzō."
+    },
+    {
+      "term": "Ōba Yōzō",
+      "aliases": [],
+      "explain": "The narrator of the notebooks in No Longer Human."
+    },
+    {
+      "term": "Yamazaki Tomie",
+      "aliases": [],
+      "explain": "Dazai Osamu's lover, who died with him in 1948."
+    },
+    {
+      "term": "Tamagawa Aqueduct",
+      "aliases": [],
+      "explain": "The canal in western Tokyo where Dazai Osamu drowned in 1948."
+    },
+    {
+      "term": "Shinchōsha",
+      "aliases": [],
+      "explain": "A major Japanese publishing house."
+    },
+    {
+      "term": "Natsume Sōseki",
+      "aliases": [],
+      "explain": "Japanese novelist (1867–1916), author of Kokoro."
+    },
+    {
+      "term": "Kokoro",
+      "aliases": [],
+      "explain": "Natsume Sōseki's 1914 novel, Shinchōsha's best-selling novel."
+    },
+    {
+      "term": "Kume Masao",
+      "aliases": [],
+      "explain": "Japanese playwright and novelist (1891–1952) who defended the I-novel in a 1925 essay."
+    },
+    {
+      "term": "Kobayashi Hideo",
+      "aliases": [],
+      "explain": "Japanese literary critic (1902–1983) whose 1935 essay criticised the I-novel's idea of the self."
+    },
+    {
+      "term": "Nakamura Mitsuo",
+      "aliases": [],
+      "explain": "Japanese critic (1911–1988) who argued after the war that Futon had narrowed Japanese fiction."
+    },
+    {
+      "term": "Edward Fowler",
+      "aliases": [],
+      "explain": "American scholar, author of The Rhetoric of Confession (1988), a study of the I-novel."
+    },
+    {
+      "term": "The Rhetoric of Confession",
+      "aliases": [],
+      "explain": "Edward Fowler's 1988 study of the I-novel in early twentieth-century Japan."
+    },
+    {
+      "term": "Tomi Suzuki",
+      "aliases": [],
+      "explain": "Scholar of Japanese literature, author of Narrating the Self (1996)."
+    },
+    {
+      "term": "Narrating the Self",
+      "aliases": [],
+      "explain": "Tomi Suzuki's 1996 study arguing that the I-novel is above all a way of reading."
+    },
+    {
+      "term": "Rousseau",
+      "aliases": [],
+      "explain": "Jean-Jacques Rousseau (1712–1778), author of the Confessions."
+    },
+    {
+      "term": "Gide",
+      "aliases": [],
+      "explain": "André Gide (1869–1951), French novelist and diarist."
+    },
+    {
+      "term": "Flaubert",
+      "aliases": [],
+      "explain": "Gustave Flaubert (1821–1880), French novelist, author of Madame Bovary."
+    },
+    {
+      "term": "Yu Dafu",
+      "aliases": [],
+      "explain": "Chinese writer (1896–1945), co-founder of the Creation Society and author of Sinking."
+    },
+    {
+      "term": "Creation Society",
+      "aliases": [],
+      "explain": "Chinese literary group founded in Tokyo in 1921 by Yu Dafu, Guo Moruo, Zhang Ziping and Tian Han."
+    },
+    {
+      "term": "Guo Moruo",
+      "aliases": [],
+      "explain": "Chinese poet and writer (1892–1978), co-founder of the Creation Society."
+    },
+    {
+      "term": "Zhang Ziping",
+      "aliases": [],
+      "explain": "Chinese writer (1893–1959), co-founder of the Creation Society."
+    },
+    {
+      "term": "Tian Han",
+      "aliases": [],
+      "explain": "Chinese playwright (1898–1968), co-founder of the Creation Society."
+    },
+    {
+      "term": "Sinking",
+      "aliases": [
+        "沉淪"
+      ],
+      "explain": "Yu Dafu's 1921 novella (沉淪) about a Chinese student's loneliness and shame in Japan."
+    },
+    {
+      "term": "May Fourth Movement",
+      "aliases": [
+        "May Fourth"
+      ],
+      "explain": "The Chinese cultural and political movement that grew out of the student protests of 4 May 1919."
+    },
+    {
+      "term": "Ding Ling",
+      "aliases": [],
+      "explain": "Chinese writer (1904–1986), author of Miss Sophia's Diary."
+    },
+    {
+      "term": "Miss Sophia's Diary",
+      "aliases": [],
+      "explain": "Ding Ling's confessional diary novel, written in 1927, about a young woman in Beijing."
+    },
+    {
+      "term": "Long Yingzong",
+      "aliases": [
+        "龍瑛宗"
+      ],
+      "explain": "Taiwanese Hakka writer (龍瑛宗, 1911–1999) who wrote in Japanese under colonial rule."
+    },
+    {
+      "term": "The Town with Papaya Trees",
+      "aliases": [
+        "植有木瓜樹的小鎮"
+      ],
+      "explain": "Long Yingzong's 1937 Japanese-language story (植有木瓜樹的小鎮), honoured by the magazine Kaizō."
+    },
+    {
+      "term": "Kaizō",
+      "aliases": [],
+      "explain": "Kaizō (Reconstruction), an influential Tokyo general magazine of the interwar years."
+    },
+    {
+      "term": "Marcel Proust",
+      "aliases": [
+        "Proust"
+      ],
+      "explain": "French novelist (1871–1922), author of In Search of Lost Time."
+    },
+    {
+      "term": "In Search of Lost Time",
+      "aliases": [],
+      "explain": "Proust's seven-volume novel (1913–1927) built from memory."
+    },
+    {
+      "term": "James Joyce",
+      "aliases": [
+        "Joyce"
+      ],
+      "explain": "Irish novelist (1882–1941)."
+    },
+    {
+      "term": "A Portrait of the Artist as a Young Man",
+      "aliases": [],
+      "explain": "James Joyce's 1916 autobiographical novel."
+    },
+    {
+      "term": "Ōe Kenzaburō",
+      "aliases": [
+        "Ōe"
+      ],
+      "explain": "Japanese novelist (1935–2023), Nobel laureate in 1994."
+    },
+    {
+      "term": "Hikari",
+      "aliases": [],
+      "explain": "Ōe Hikari, Ōe Kenzaburō's son, a composer."
+    },
+    {
+      "term": "A Personal Matter",
+      "aliases": [],
+      "explain": "Ōe Kenzaburō's 1964 novel about a father and his disabled newborn son."
+    },
+    {
+      "term": "Nishimura Kenta",
+      "aliases": [],
+      "explain": "Japanese novelist (1967–2022), known for blunt autobiographical fiction; Akutagawa Prize for Kueki Ressha."
+    },
+    {
+      "term": "Kueki Ressha",
+      "aliases": [],
+      "explain": "Nishimura Kenta's 2010 novel, winner of the Akutagawa Prize."
+    },
+    {
+      "term": "Serge Doubrovsky",
+      "aliases": [
+        "Doubrovsky"
+      ],
+      "explain": "French writer and critic (1928–2017) who coined 'autofiction'."
+    },
+    {
+      "term": "Fils",
+      "aliases": [],
+      "explain": "Serge Doubrovsky's 1977 novel, for which he coined 'autofiction'."
+    },
+    {
+      "term": "autofiction",
+      "aliases": [],
+      "explain": "A novel that openly mixes the author's real life with invented material."
+    },
+    {
+      "term": "Karl Ove Knausgård",
+      "aliases": [
+        "Knausgård"
+      ],
+      "explain": "Norwegian writer (b. 1968), author of the six-volume My Struggle."
+    },
+    {
+      "term": "My Struggle",
+      "aliases": [],
+      "explain": "Karl Ove Knausgård's six-volume autobiographical novel."
+    },
+    {
+      "term": "Rachel Cusk",
+      "aliases": [],
+      "explain": "Canadian-born British writer (b. 1967), author of the Outline trilogy."
+    },
+    {
+      "term": "Outline",
+      "aliases": [],
+      "explain": "Rachel Cusk's 2014 novel, first of a trilogy."
+    },
+    {
+      "term": "Annie Ernaux",
+      "aliases": [
+        "Ernaux"
+      ],
+      "explain": "French writer (b. 1940), Nobel laureate in 2022, known for autobiographical books about class and gender."
+    },
+    {
+      "term": "A Man's Place",
+      "aliases": [
+        "La Place"
+      ],
+      "explain": "Annie Ernaux's book about her father (La Place), winner of the 1984 Renaudot Prize."
+    },
+    {
+      "term": "Happening",
+      "aliases": [
+        "L'Événement"
+      ],
+      "explain": "Annie Ernaux's 2000 book (L'Événement) about her illegal abortion."
+    },
+    {
+      "term": "The Years",
+      "aliases": [
+        "Les Années"
+      ],
+      "explain": "Annie Ernaux's 2008 collective memoir (Les Années)."
+    },
+    {
+      "term": "Swedish Academy",
+      "aliases": [],
+      "explain": "The body that awards the Nobel Prize in Literature."
+    },
+    {
+      "term": "Turgenev",
+      "aliases": [],
+      "explain": "Ivan Turgenev (1818–1883), Russian novelist."
+    },
+    {
+      "term": "Ibsen",
+      "aliases": [],
+      "explain": "Henrik Ibsen (1828–1906), Norwegian playwright."
+    },
+    {
+      "term": "Pen Corps",
+      "aliases": [],
+      "explain": "Pen butai, Japanese writers sent as war correspondents in support of the militarist government from 1938."
+    }
+  ]
+}
