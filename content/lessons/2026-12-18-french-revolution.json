@@ -1,0 +1,1466 @@
+{
+  "slug": "french-revolution",
+  "date": "2026-12-18",
+  "subject": "history",
+  "related": [
+    "haitian-revolution",
+    "paris-commune",
+    "russian-revolution-1917",
+    "opium-wars",
+    "meiji-restoration",
+    "xinhai-revolution",
+    "black-death"
+  ],
+  "title": "The French Revolution, 1789–1799: rights, bread, terror and the women who asked for more",
+  "dek": "In ten years France went from an absolute monarchy to a republic that executed its king, fought most of Europe and then handed power to a general. This lesson follows the main events, the people who drove them, the women who demanded that 'the rights of man' include them, and what was happening in Taiwan, China and the rest of the world at the same time.",
+  "era": "1789–1799 (context: c. 1770–1815)",
+  "reading_minutes": 30,
+  "honesty": "Numbers for the Terror and for the war in the Vendée come from court records and from later estimates, and historians disagree about them, so this lesson gives ranges and uses words like 'about'. Famous last words and slogans from the period were often reported second-hand, and the lesson says so where that matters. On the causes and meaning of the Revolution, historians still argue, and the analysis section sets out the main schools rather than one verdict.",
+  "timeline": [
+    {
+      "year": "1787",
+      "label": "Assembly of Notables",
+      "detail": "With the crown deep in debt after helping the Americans fight Britain, the finance minister Calonne asks a hand-picked assembly of nobles and clergy to accept new taxes. They refuse."
+    },
+    {
+      "year": "5 May 1789",
+      "label": "The Estates-General meets",
+      "detail": "Louis XVI summons the old assembly of the three estates (clergy, nobility and everyone else) for the first time since 1614."
+    },
+    {
+      "year": "17–20 June 1789",
+      "label": "National Assembly and Tennis Court Oath",
+      "detail": "The Third Estate declares itself the National Assembly and, locked out of its hall, swears in a tennis court not to separate until France has a constitution."
+    },
+    {
+      "year": "14 July 1789",
+      "label": "The fall of the Bastille",
+      "detail": "Parisian crowds take the royal fortress-prison, looking for gunpowder. It held only seven prisoners, but its fall becomes the symbol of the Revolution."
+    },
+    {
+      "year": "4 and 26 August 1789",
+      "label": "Privileges abolished, rights declared",
+      "detail": "In one night session the Assembly votes to end feudal dues and noble privileges. Three weeks later it adopts the Declaration of the Rights of Man and of the Citizen."
+    },
+    {
+      "year": "5–6 October 1789",
+      "label": "The women's march on Versailles",
+      "detail": "Thousands of Parisian women march to Versailles over the price of bread and bring the royal family back to Paris."
+    },
+    {
+      "year": "1790",
+      "label": "The Church reorganised",
+      "detail": "Church lands are nationalised and the Civil Constitution of the Clergy makes priests elected state employees, splitting Catholic France."
+    },
+    {
+      "year": "20–21 June 1791",
+      "label": "Flight to Varennes",
+      "detail": "The king and queen try to escape in disguise and are caught at Varennes. Trust in the monarchy collapses."
+    },
+    {
+      "year": "September 1791",
+      "label": "Constitution and a women's declaration",
+      "detail": "France becomes a constitutional monarchy. Olympe de Gouges publishes her Declaration of the Rights of Woman and of the Female Citizen."
+    },
+    {
+      "year": "20 April 1792",
+      "label": "War with Austria",
+      "detail": "The Legislative Assembly declares war, beginning more than twenty years of almost continuous European war."
+    },
+    {
+      "year": "10 August 1792",
+      "label": "The monarchy falls",
+      "detail": "Crowds and National Guards storm the Tuileries Palace. The king is suspended, and in September the new National Convention declares a republic."
+    },
+    {
+      "year": "20 September 1792",
+      "label": "Divorce law",
+      "detail": "France passes one of the most liberal divorce laws in the world, open to wives and husbands on equal terms."
+    },
+    {
+      "year": "21 January 1793",
+      "label": "Louis XVI executed",
+      "detail": "The former king, now called Louis Capet, is guillotined in Paris."
+    },
+    {
+      "year": "September 1793 – July 1794",
+      "label": "The Terror",
+      "detail": "The Committee of Public Safety rules by emergency. About 16,600 people are sentenced to death by courts, and many more die in prison or without trial."
+    },
+    {
+      "year": "30 October 1793",
+      "label": "Women's clubs banned",
+      "detail": "The Convention bans all women's political clubs. Within days Olympe de Gouges and Madame Roland are guillotined."
+    },
+    {
+      "year": "4 February 1794",
+      "label": "Slavery abolished",
+      "detail": "Under pressure from the slave revolution in Saint-Domingue (Haiti), the Convention abolishes slavery in all French colonies."
+    },
+    {
+      "year": "27–28 July 1794",
+      "label": "Thermidor",
+      "detail": "Robespierre is overthrown on 9 Thermidor and executed the next day. The Terror ends."
+    },
+    {
+      "year": "1795–1799",
+      "label": "The Directory",
+      "detail": "A five-man executive governs a weary, divided country and relies more and more on the army."
+    },
+    {
+      "year": "9–10 November 1799",
+      "label": "Brumaire",
+      "detail": "General Napoleon Bonaparte takes power in a coup. In 1804 he crowns himself emperor."
+    }
+  ],
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "An indebted kingdom and a society of orders",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the 1780s France was the most populous country in western Europe, with about 28 million people, and one of the richest. It was also an absolute monarchy in which the king, Louis XVI, ruled by divine right, without an elected parliament. Society was divided by law into three 'estates'. The First Estate was the clergy, the Second Estate was the nobility, and the Third Estate was everyone else, from rich bankers and lawyers to peasants and city workers. The first two estates had many privileges, including exemptions from some of the heaviest taxes."
+        },
+        {
+          "type": "p",
+          "text": "The immediate cause of the crisis was money. France had spent heavily on its wars with Britain, most recently by backing the American Revolution between 1778 and 1783. By the late 1780s a large part of royal income went just to paying interest on debt. Successive finance ministers, including Jacques Necker and Charles-Alexandre de Calonne, tried to raise taxes or make the privileged pay a fair share. In 1787 Calonne called an Assembly of Notables to approve reforms, and it refused. The regional law courts, the parlements, also blocked new taxes and argued that only the Estates-General, an assembly of the three estates that had not met since 1614, could approve them."
+        },
+        {
+          "type": "p",
+          "text": "At the same time ordinary people were under pressure. A bad harvest in 1788 and a hard winter pushed the price of bread, the main food of the poor, to its highest level in decades. In some months a Paris worker could spend more than half of a day's wage on bread alone. Hunger made people ready to listen to new political ideas, and those ideas were already in wide circulation. Enlightenment writers such as Montesquieu, Voltaire and Jean-Jacques Rousseau had argued for limits on arbitrary power, religious tolerance and the idea that government rests on the will of the people. The American Declaration of Independence of 1776 showed that such ideas could be turned into a state."
+        },
+        {
+          "type": "p",
+          "text": "In August 1788 Louis XVI agreed to call the Estates-General for May 1789. Across the country people met to choose deputies and to write lists of grievances, the cahiers de doléances. In January 1789 a priest, the Abbé Sieyès, published a pamphlet called What Is the Third Estate? Its opening lines became famous: 'What is the Third Estate? Everything. What has it been until now in the political order? Nothing. What does it ask? To become something.'"
+        }
+      ]
+    },
+    {
+      "id": "1789",
+      "kicker": "1789",
+      "title": "The year everything changed",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Estates-General opened at Versailles on 5 May 1789. The first argument was about voting. If each estate voted as a block, the clergy and nobility could always outvote the Third Estate two to one. The Third Estate, which had been given as many deputies as the other two combined, wanted every deputy to vote as an individual. After six weeks of deadlock, on 17 June the Third Estate declared that it alone was the National Assembly, speaking for the nation. When its members found their hall locked on 20 June, they moved to a nearby indoor tennis court and swore not to separate until they had given France a constitution. This was the Tennis Court Oath. Many clergy and some nobles joined them, and the king gave way."
+        },
+        {
+          "type": "p",
+          "text": "Louis XVI then moved troops towards Paris and, on 11 July, dismissed Necker, who was popular because people believed he was on their side. Parisians feared the king was about to crush the Assembly. Crowds searched for weapons, and on 14 July they attacked the Bastille, a medieval fortress used as a royal prison, because it held gunpowder. The governor, the Marquis de Launay, was killed after he surrendered, and his head was carried on a pike. The Bastille held only seven prisoners that day, but its fall showed that the people of Paris could defeat royal power by force. The king recognised the new city government and its citizen militia, the National Guard, commanded by the Marquis de Lafayette."
+        },
+        {
+          "type": "p",
+          "text": "In the countryside, rumours spread that nobles were hiring bandits to destroy the harvest. In late July and early August peasants in many regions armed themselves and attacked manor houses, often burning the records of their feudal dues. Historians call this panic the Great Fear. In response, during a long night session on 4 August, deputies from the nobility and clergy stood up one after another to renounce their privileges: feudal dues, special hunting rights, church tithes and tax exemptions. In practice, peasants were later told to buy out many dues, and they largely stopped paying anyway."
+        },
+        {
+          "type": "p",
+          "text": "On 26 August the Assembly adopted the Declaration of the Rights of Man and of the Citizen. Its first article says that 'men are born and remain free and equal in rights'. It declared that sovereignty belongs to the nation, that law is the expression of the general will, and that citizens have the right to liberty, property, security and resistance to oppression, as well as freedom of speech and religion. It was a short document with a huge influence, and almost at once people asked who exactly counted as a 'man' and a 'citizen': Protestants, Jews, actors, the poor, free people of colour, enslaved people in the colonies, and women."
+        }
+      ]
+    },
+    {
+      "id": "monarchy",
+      "kicker": "1789–1792",
+      "title": "A constitutional monarchy that did not hold",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In early October 1789 bread was still scarce in Paris. On the morning of 5 October women from the markets gathered at the city hall, and the crowd grew to thousands. They walked about 20 kilometres to Versailles in the rain, joined later by the National Guard. The next morning some of the crowd broke into the palace and killed two royal guards. The king agreed to move to Paris, and the women escorted the royal family back to the Tuileries Palace, calling them 'the baker, the baker's wife and the baker's boy'. From then on the king, and soon the Assembly, sat in Paris, where the crowds could watch and pressure them."
+        },
+        {
+          "type": "p",
+          "text": "Between 1789 and 1791 the Assembly rebuilt France. It replaced the old provinces with 83 departments, abolished hereditary nobility, and created elected local governments and new courts. To pay the debt, it took over the lands of the Catholic Church and sold them, issuing paper money called assignats backed by those lands. In July 1790 it passed the Civil Constitution of the Clergy, which made priests elected officials paid by the state. When priests were required to swear an oath to the constitution, about half refused. The Pope condemned the reform, and from then on many devout Catholics, especially in the west, saw the Revolution as an enemy of their faith."
+        },
+        {
+          "type": "p",
+          "text": "Political clubs became the engines of debate. The most important was the Jacobin Club, named after the Paris convent where it met, which had affiliated clubs across France. The more radical Cordeliers Club included Georges Danton and the journalist Jean-Paul Marat, whose paper The Friend of the People called for the punishment of traitors. Newspapers multiplied, and Paris was divided into 48 sections, local assemblies where artisans and shopkeepers, later called the sans-culottes because they wore working men's trousers rather than the knee breeches of the wealthy, debated and organised."
+        },
+        {
+          "type": "p",
+          "text": "The king never truly accepted the new order. On the night of 20 June 1791 he, Queen Marie-Antoinette and their children escaped from Paris in disguise, heading for the eastern frontier. They were recognised and stopped at Varennes and brought back under guard. The flight destroyed what trust remained. On 17 July 1791, when a crowd gathered on the Champ de Mars to sign a petition against the king, the National Guard fired on it and killed dozens of people. In September 1791 the king accepted the new constitution, which made France a constitutional monarchy, and a new Legislative Assembly was elected."
+        },
+        {
+          "type": "p",
+          "text": "In April 1792 that Assembly declared war on Austria. Its leaders, the group later known as the Girondins after the department of the Gironde, believed war would spread revolution and expose traitors. The war went badly at first. In July the Prussian commander, the Duke of Brunswick, threatened to destroy Paris if the royal family was harmed. On 10 August 1792 armed sans-culottes and volunteer soldiers, including a battalion from Marseille who had marched north singing a new war song that became the Marseillaise, stormed the Tuileries. The king was suspended and imprisoned. In early September, with Prussian troops advancing, crowds broke into the Paris prisons and killed about 1,100 to 1,400 prisoners, most of them ordinary criminals. These were the September Massacres. On 20 September a French army stopped the Prussians at Valmy, and on 21 September the new National Convention, elected by almost all adult men, abolished the monarchy. France was a republic."
+        }
+      ]
+    },
+    {
+      "id": "terror",
+      "kicker": "1792–1794",
+      "title": "The Republic, the king's trial and the Terror",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Convention put Louis XVI on trial for treason in December 1792. He was found guilty almost unanimously, and a narrow majority voted for death without delay. He was guillotined in the Place de la Révolution, now the Place de la Concorde, on 21 January 1793. The guillotine itself had been adopted in 1792 as a more humane and equal method of execution, since before the Revolution nobles were beheaded and commoners hanged."
+        },
+        {
+          "type": "p",
+          "text": "In 1793 the Republic faced war with Britain, the Dutch Republic, Spain, Austria and Prussia, a rising against conscription in the Vendée region of western France, and revolts against Paris in Lyon, Marseille, Bordeaux and Toulon. Inside the Convention, the Girondins fought with the Montagnards, the radical deputies who sat high on the left benches and were close to the Jacobins and the Paris sections. On 2 June 1793 armed sans-culottes surrounded the Convention and forced the arrest of the leading Girondins. On 13 July Charlotte Corday, a young woman from Normandy who sympathised with the Girondins, stabbed Marat to death in his bath. She was executed four days later, and Jacques-Louis David painted The Death of Marat as a revolutionary martyrdom."
+        },
+        {
+          "type": "p",
+          "text": "Power passed to the Committee of Public Safety, a group of twelve deputies that included Maximilien Robespierre, Louis-Antoine de Saint-Just and Lazare Carnot. It ran the war and the economy by emergency measures. The levée en masse of August 1793 declared all French people in permanent requisition for the war, creating the largest armies Europe had ever seen. The Law of Suspects in September allowed the arrest of anyone thought hostile to the Revolution, and the Maximum fixed the prices of bread and other essentials. 'Terror' was put, in the words of a demand raised in the Convention that month, on the order of the day."
+        },
+        {
+          "type": "p",
+          "text": "During the Terror, roughly from September 1793 to July 1794, revolutionary courts handed down about 16,600 death sentences across France, about 2,600 of them in Paris. Historians estimate that another ten to twenty thousand people died in prison or were killed without trial. Most victims were not nobles but peasants, artisans and townspeople, many of them in the rebel regions. The war in the Vendée was the bloodiest part of the decade inside France. Republican columns burned villages, and at Nantes the representative Jean-Baptiste Carrier had prisoners drowned in the Loire. Estimates of the total dead in the Vendée from 1793 to 1796, on both sides and including civilians, run to around 170,000 to 200,000, and the scale and meaning of that violence is still debated in France."
+        },
+        {
+          "type": "p",
+          "text": "The Terror also consumed revolutionaries. Marie-Antoinette was executed on 16 October 1793, the Girondin leaders on 31 October, and the radical journalist Jacques Hébert and his allies in March 1794. In April Danton, who had begun to call for mercy, was guillotined with his friend Camille Desmoulins. The Republic also tried to remake daily life. It introduced a new calendar that counted years from the founding of the Republic, with ten-day weeks and months named after the weather and the seasons, such as Thermidor for the summer heat. It introduced the metric system and even decimal time, with ten hours in a day, though decimal clocks were never popular and their compulsory use was suspended in April 1795. Robespierre, who distrusted atheism, staged a Festival of the Supreme Being in June 1794."
+        },
+        {
+          "type": "p",
+          "text": "Two days later the Law of 22 Prairial removed most rights of defence before the Revolutionary Tribunal, and in June and July 1794 executions in Paris rose sharply even though the armies were now winning. Fellow deputies who feared they would be next turned on Robespierre. On 27 July 1794, 9 Thermidor in the new calendar, the Convention ordered his arrest, and he was guillotined the next day with Saint-Just and about twenty others. The Terror was over."
+        }
+      ]
+    },
+    {
+      "id": "women",
+      "kicker": "Women",
+      "title": "Citizens without the vote",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Women were present at almost every turning point of the Revolution. They wrote petitions in 1789, led the march on Versailles, joined bread riots, ran salons where politicians met, and filled the public galleries of the Assembly, where they cheered and heckled. Market women and working women were among the most active members of the Paris crowds. Yet the constitution of 1791 divided citizens into 'active' citizens, men who paid a certain amount of tax and could vote, and 'passive' citizens, who had civil rights but no vote. All women were passive citizens, and when nearly all adult men won the vote in 1792, women were still left out."
+        },
+        {
+          "type": "p",
+          "text": "A few voices argued for full equality. In July 1790 the philosopher and mathematician the Marquis de Condorcet published an essay On the Admission of Women to the Rights of Citizenship, arguing that anyone who denied women rights should either prove that they were naturally inferior or give up his own rights. The Dutch-born activist Etta Palm d'Aelders spoke to the Cercle Social about the rights of women and founded a women's society in 1791. The singer Théroigne de Méricourt appeared at revolutionary events in a riding habit and called for armed women's legions."
+        },
+        {
+          "type": "p",
+          "text": "The best known of these writers was Olympe de Gouges, a butcher's daughter from Montauban in the south-west who had become a playwright in Paris and had already written against slavery. In September 1791 she published the Declaration of the Rights of Woman and of the Female Citizen. It copied the seventeen articles of the 1789 Declaration and rewrote them to include women. Its first article said that 'woman is born free and remains equal to man in rights'. Its tenth article made one of the most quoted points of the decade: since a woman has the right to mount the scaffold, she must equally have the right to mount the speaker's platform. She also attached a model marriage contract between equals and called for the right of unmarried mothers to name the father of their child."
+        },
+        {
+          "type": "p",
+          "text": "The Revolution did change women's lives through civil law. The divorce law of 20 September 1792 allowed either spouse to end a marriage, including by mutual consent or for incompatibility, and in the following years women filed most of the divorce petitions in many cities. Inheritance laws passed between 1790 and 1794 required estates to be divided equally among children, daughters included. Marriage became a civil contract recorded by the state, not only a sacrament of the Church."
+        },
+        {
+          "type": "p",
+          "text": "Political rights were another matter. In May 1793 Pauline Léon, a chocolate maker, and Claire Lacombe, an actress, founded the Society of Revolutionary Republican Women, which supported the radicals, demanded price controls and wanted women to be armed. Its members clashed with market women over its demand that all women wear the revolutionary cockade. At the end of October 1793 the Convention used these clashes as a reason to ban all women's clubs and societies. The deputy André Amar told the Convention that women were not fit for political life, and another speaker argued that nature had made them for the home. On 3 November Olympe de Gouges, who had attacked Robespierre in print and called for a referendum on the form of government, was guillotined. Five days later Manon Roland, whose salon had been a centre of Girondin politics, went to the scaffold, and according to one widely repeated account she said, 'O Liberty, what crimes are committed in your name!'"
+        },
+        {
+          "type": "p",
+          "text": "The ideas did not die. In London, Mary Wollstonecraft, who had answered Edmund Burke's attack on the Revolution with A Vindication of the Rights of Men in 1790, published A Vindication of the Rights of Woman in 1792 and dedicated it to the French politician Talleyrand, whose report on education had offered girls only a domestic training. She travelled to Paris in late 1792 and lived through the Terror there. The legal gains for women were mostly reversed under Napoleon. His Civil Code of 1804 required a wife to obey her husband and limited her control of property, and divorce was abolished entirely in 1816 after the return of the monarchy. French women did not vote in national elections until 1945."
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "kicker": "People",
+      "title": "Who's who",
+      "blocks": [
+        {
+          "type": "people",
+          "people": [
+            {
+              "name": "Louis XVI",
+              "dates": "1754–1793",
+              "text": "King of France from 1774. Well-meaning but indecisive, he agreed to call the Estates-General, then resisted the changes that followed, tried to flee in 1791 and was executed in January 1793."
+            },
+            {
+              "name": "Marie-Antoinette",
+              "dates": "1755–1793",
+              "text": "Austrian-born queen of France, hated in pamphlets that accused her of extravagance and sexual scandal, many of them false. The line 'let them eat cake' was attributed to her later and there is no evidence she said it. She was executed in October 1793."
+            },
+            {
+              "name": "Abbé Sieyès",
+              "dates": "1748–1836",
+              "text": "Priest and political theorist whose pamphlet What Is the Third Estate? helped turn the Third Estate into the National Assembly. He survived the whole decade and helped plan Napoleon's coup in 1799."
+            },
+            {
+              "name": "Marquis de Lafayette",
+              "dates": "1757–1834",
+              "text": "Nobleman who had fought in the American Revolution, drafted the Declaration of the Rights of Man with help from Thomas Jefferson, and commanded the National Guard until the fall of the monarchy, when he fled."
+            },
+            {
+              "name": "Maximilien Robespierre",
+              "dates": "1758–1794",
+              "text": "Lawyer from Arras, leading Jacobin and member of the Committee of Public Safety. Called 'the Incorruptible', he defended the Terror as the defence of virtue in a time of war and was executed on 10 Thermidor."
+            },
+            {
+              "name": "Georges Danton",
+              "dates": "1759–1794",
+              "text": "Powerful orator of the Cordeliers Club and minister of justice in 1792, who rallied the country against invasion. He later urged an end to the Terror and was executed in April 1794."
+            },
+            {
+              "name": "Jean-Paul Marat",
+              "dates": "1743–1793",
+              "text": "Doctor and journalist whose paper The Friend of the People demanded the punishment of traitors. He was murdered by Charlotte Corday in July 1793."
+            },
+            {
+              "name": "Olympe de Gouges",
+              "dates": "1748–1793",
+              "text": "Playwright and pamphleteer who wrote against slavery and published the Declaration of the Rights of Woman and of the Female Citizen in 1791. She was guillotined on 3 November 1793."
+            },
+            {
+              "name": "Manon Roland",
+              "dates": "1754–1793",
+              "text": "Writer and political hostess whose salon was a centre of Girondin politics and who helped write her husband's ministerial papers. She wrote her memoirs in prison before her execution."
+            },
+            {
+              "name": "Charlotte Corday",
+              "dates": "1768–1793",
+              "text": "Young woman from Normandy who killed Marat because she believed he was driving France to civil war. She was tried and guillotined four days later."
+            },
+            {
+              "name": "Pauline Léon and Claire Lacombe",
+              "dates": "1768–1838 and 1765–after 1798",
+              "text": "Co-founders of the Society of Revolutionary Republican Women in 1793, who demanded price controls and the right of women to bear arms."
+            },
+            {
+              "name": "Napoleon Bonaparte",
+              "dates": "1769–1821",
+              "text": "Corsican artillery officer who rose through the revolutionary wars, took power in the coup of Brumaire in 1799 and made himself emperor in 1804."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "From Thermidor to Napoleon, and the long afterlife",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After Thermidor the Convention closed the Jacobin Club, freed many suspects and ended price controls. Gangs of well-off young men called the jeunesse dorée beat up former Jacobins, and in the south a 'White Terror' killed Jacobins and their allies. A hard winter in 1794–95 and the end of the Maximum brought hunger and failed popular risings in Paris in the spring of 1795."
+        },
+        {
+          "type": "p",
+          "text": "The Constitution of the Year III created a new regime in late 1795, the Directory, with a two-chamber legislature and an executive of five Directors. Voting was again limited by property. The Directory faced royalist plots on one side and radical ones on the other, including the Conspiracy of the Equals led by Gracchus Babeuf in 1796, which aimed at a society with common property. To survive, it annulled elections and called on the army. Meanwhile French armies conquered Belgium, the Rhineland and northern Italy, and set up 'sister republics'. A young general, Napoleon Bonaparte, became famous through his Italian campaign of 1796–97 and his expedition to Egypt in 1798. On 9–10 November 1799, 18 and 19 Brumaire, he and Sieyès overthrew the Directory. Napoleon became First Consul and, in 1804, emperor."
+        },
+        {
+          "type": "p",
+          "text": "Napoleon kept many of the Revolution's changes: the end of noble privilege, equality before the law, the departments, the sale of church lands and careers open to talent. He also restored slavery in the French colonies in 1802, made peace with the Catholic Church, and ruled as a dictator. France went on to have two more monarchies, two empires and four more republics before its present Fifth Republic, and the Revolution's legacy has been a constant subject of political argument. The tricolour flag, the Marseillaise, Bastille Day on 14 July and the motto 'Liberty, Equality, Fraternity', which was used during the Revolution and became the official motto of the Republic later, all come from these years."
+        },
+        {
+          "type": "p",
+          "text": "Around the world, the Revolution gave later movements a vocabulary and a script. The words 'left' and 'right' come from where deputies sat in the Assembly. Nationalism, the idea of a nation of equal citizens rather than subjects of a dynasty, spread through Europe and Latin America with French armies and French ideas. Later revolutionaries consciously compared themselves with 1789 and 1793, as the communards did in Paris in 1871 and the Bolsheviks did in Russia in 1917, and Chinese reformers and revolutionaries around 1900 studied it closely."
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "kicker": "Taiwan at the same time",
+      "title": "The Lin Shuangwen uprising, 1787–1788",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "While France was sliding into its financial crisis, Taiwan saw the largest uprising of its Qing period. Taiwan was then a frontier prefecture of Fujian province, settled mostly by migrants from Zhangzhou and Quanzhou in Fujian and Hakka migrants from Guangdong. It was known for weak government, corrupt garrison troops, secret societies and frequent armed fights between groups of settlers from different places of origin."
+        },
+        {
+          "type": "p",
+          "text": "In January 1787 (the eleventh month of the 51st year of the Qianlong reign), local officials moved against the Heaven and Earth Society, the Tiandihui, a sworn brotherhood that had spread in central Taiwan. Its leader Lin Shuangwen, a settler of Zhangzhou origin from Dali in present-day Taichung, rose in revolt. His forces took Changhua within days and killed the prefect, and in the south Zhuang Datian rose as well. The rebels besieged the county seat of Zhuluo for months."
+        },
+        {
+          "type": "p",
+          "text": "The Qing state at first sent too few troops. In late 1787 the Qianlong Emperor sent the Manchu general Fuk'anggan with thousands of fresh soldiers, who landed at Lukang. The Qing also relied heavily on local militias, especially Hakka settlers from the Liudui area in the south, Quanzhou settlers, and several Indigenous communities. Those who fought for the government were called yimin, 'righteous people'. Lin Shuangwen was captured in February 1788 and executed by slow slicing, and his family members were punished as well."
+        },
+        {
+          "type": "p",
+          "text": "The uprising left marks that are still visible in Taiwan. Because the people of Zhuluo had held their city for the emperor, Qianlong renamed the county Jiayi, 嘉義, meaning 'praising righteousness', which is today's Chiayi. Temples to the yimin who died fighting, such as the Yimin Temple at Xinpu in Hsinchu, became centres of Hakka identity. Qianlong counted the campaign among his 'Ten Great Campaigns', and stone tablets on the backs of stone turtles that commemorate Fuk'anggan's victory still stand at Chihkan Tower in Tainan."
+        },
+        {
+          "type": "p",
+          "text": "The comparison with France is useful because it shows two very different kinds of uprising in the same years. Lin Shuangwen's revolt drew on local grievances against officials and on rivalries between settler groups, and it was crushed by an empire that was still strong enough to send an army across the strait. It did not produce a new theory of government. In France, a fiscal crisis in a centralised kingdom gave a highly literate public the chance to put a new idea of the state, based on rights and the nation, into law."
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "kicker": "Story",
+      "title": "The 'baker's wife' and the women who walked to Versailles",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The march of 5 October 1789 began with a familiar problem: there was no bread in the Paris bakeries, or it cost too much. According to later accounts, a young woman in the Faubourg Saint-Antoine began beating a drum, and market women, fishwives and working women gathered at the Hôtel de Ville, the city hall. They took weapons from its stores, and a veteran of the Bastille, Stanislas Maillard, agreed to lead them. The crowd, which grew to several thousand, pulled cannon along the road to Versailles in heavy rain."
+        },
+        {
+          "type": "p",
+          "text": "At Versailles a delegation of women was received by the Assembly and then by the king, who promised grain for Paris. Some women were so overcome that they fainted in his presence. But the crowd stayed overnight, and early on 6 October some people found an unguarded entrance, killed two of the queen's guards and reached the door of her apartment. Marie-Antoinette escaped through a passage to the king's rooms. Lafayette persuaded the royal couple to appear on a balcony, and the crowd shouted for them to come to Paris."
+        },
+        {
+          "type": "p",
+          "text": "By the afternoon a long procession was moving back towards the city: National Guards, wagons of flour, women sitting on cannon, and the royal carriage. The women's joke that they were bringing back 'the baker, the baker's wife and the baker's boy' expressed a hope that the king's presence would mean bread. The march showed something that politicians on all sides would learn again: in the Revolution, the people of Paris, and especially its women, could change national politics directly. It also became one of the events that later governments used to argue that women in politics meant disorder."
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere in the world",
+      "title": "1789 around the globe",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "China: In 1793, the year Louis XVI was executed, the British envoy Lord Macartney reached the Qianlong Emperor to ask for wider trade and a permanent embassy. Qianlong refused and wrote to George III that China had no need of British manufactures. The Qing were at the height of their territorial power, but population growth and corruption were building pressures that would explode in the White Lotus Rebellion from 1796 and, later, in the Opium Wars.",
+            "Japan: Under the senior councillor Matsudaira Sadanobu, the Tokugawa shogunate carried out the Kansei Reforms from 1787 to 1793, a conservative programme of frugality, rice reserves, censorship of popular fiction and official support for Neo-Confucian orthodoxy. Where France turned to new ideas, Japan's rulers tried to restore old ones.",
+            "The United States: The Constitution was written in 1787, George Washington became the first president on 30 April 1789, and the Bill of Rights was ratified in 1791. Americans were at first enthusiastic about the French Revolution and then deeply divided over it, a split that helped form the first American political parties.",
+            "Haiti: In August 1791 enslaved people rose in the French colony of Saint-Domingue, the richest sugar colony in the world. Their revolution pushed the Convention to abolish slavery in 1794, defeated Napoleon's attempt to restore it, and created the independent state of Haiti in 1804.",
+            "Britain: The Revolution started a famous debate in print. Edmund Burke's Reflections on the Revolution in France (1790) warned that tearing down old institutions would lead to violence, and Thomas Paine's Rights of Man (1791) and Mary Wollstonecraft's two Vindications answered him. As war with France began, the British government prosecuted radicals and suspended habeas corpus.",
+            "Poland: The Polish-Lithuanian Commonwealth adopted Europe's first modern written constitution on 3 May 1791. Russia and Prussia, alarmed, partitioned the country in 1793 and again in 1795, after which Poland disappeared from the map until 1918."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "kicker": "Analysis",
+      "title": "How historians have argued about it",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In 1856 Alexis de Tocqueville argued in The Old Regime and the Revolution that the Revolution completed a process the monarchy had already begun, the centralisation of power in Paris, rather than breaking completely with the past. His point that revolutions often happen when conditions are improving, not when they are at their worst, is still widely discussed."
+        },
+        {
+          "type": "p",
+          "text": "For much of the twentieth century the dominant reading was the Marxist or 'social' interpretation, associated with Georges Lefebvre, whose book on 1789 appeared in 1939, and with Albert Soboul, who studied the Paris sans-culottes. In this view the Revolution was a bourgeois revolution, in which a rising capitalist middle class overthrew a feudal aristocracy, with peasants and urban workers pushing it further."
+        },
+        {
+          "type": "p",
+          "text": "From the 1950s 'revisionist' historians challenged this. The British historian Alfred Cobban argued in a 1954 lecture called The Myth of the French Revolution that many revolutionaries were lawyers and officials rather than capitalists, and that nobles and wealthy commoners often had similar sources of wealth. In 1978 François Furet, in Interpreting the French Revolution, argued that the Revolution should be understood through its political ideas and language, and that the logic of popular sovereignty and the search for enemies helped produce the Terror."
+        },
+        {
+          "type": "p",
+          "text": "Since the 1980s many historians have studied political culture, symbols and gender. Lynn Hunt, in The Family Romance of the French Revolution (1992), looked at how the revolutionaries imagined the nation as a family of brothers without a father-king. Joan Landes, in Women and the Public Sphere in the Age of the French Revolution (1988), argued that the new republican politics was built in a way that excluded women, so that the idea of a male public and a female private sphere was strengthened rather than weakened. Other historians answer that women's activism, civil gains and arguments in this decade laid foundations for the feminist movements of the nineteenth century. Both points can be true: the Revolution created a language of universal rights and, at the same moment, decided that it did not apply to half the population."
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "kicker": "Think about it",
+      "title": "A question to take with you",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "The revolutionaries wrote that all men are born free and equal in rights, and then denied women the vote and banned their clubs, while Olympe de Gouges used their own document to argue against them. When you look at Taiwan's women's organisations today, which of their campaigns work in the same way, by holding a law or a public promise to its own words, and which ones need entirely new laws?"
+        }
+      ]
+    }
+  ],
+  "read": [
+    {
+      "title": "French Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Revolution",
+      "note": "A long overview of causes, events and legacy, with links to every major episode."
+    },
+    {
+      "title": "Declaration of the Rights of Man and of the Citizen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Declaration_of_the_Rights_of_Man_and_of_the_Citizen",
+      "note": "The text, its drafting and its influence."
+    },
+    {
+      "title": "Declaration of the Rights of Woman and of the Female Citizen (Wikisource translation)",
+      "url": "https://en.wikisource.org/wiki/Translation:Declaration_of_the_Rights_of_Woman_and_of_the_Female_Citizen",
+      "note": "Olympe de Gouges's full text in English."
+    },
+    {
+      "title": "Olympe de Gouges (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Olympe_de_Gouges",
+      "note": "Her plays, her abolitionist writing, the 1791 Declaration and her trial."
+    },
+    {
+      "title": "Women's March on Versailles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Women%27s_March_on_Versailles",
+      "note": "A detailed account of 5 and 6 October 1789."
+    },
+    {
+      "title": "Society of Revolutionary Republican Women (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Society_of_Revolutionary_Republican_Women",
+      "note": "The women's club founded by Pauline Léon and Claire Lacombe."
+    },
+    {
+      "title": "Reign of Terror (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Reign_of_Terror",
+      "note": "The laws, the courts and the numbers."
+    },
+    {
+      "title": "林爽文事件 (Chinese Wikipedia)",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9E%97%E7%88%BD%E6%96%87%E4%BA%8B%E4%BB%B6",
+      "note": "The uprising in Taiwan, the yimin militias and the renaming of Zhuluo as Jiayi."
+    },
+    {
+      "title": "A Vindication of the Rights of Woman (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/3420",
+      "note": "Mary Wollstonecraft's 1792 book, free to read."
+    }
+  ],
+  "listen": [
+    {
+      "title": "La Marseillaise (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/La_Marseillaise",
+      "note": "Written by Rouget de Lisle in Strasbourg in April 1792 and carried to Paris by volunteers from Marseille."
+    },
+    {
+      "title": "Ça ira (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/%C3%87a_ira",
+      "note": "The most popular revolutionary song of 1790, sung at the festivals and in the streets."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Danton (1983, Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Danton_(1983_film)",
+      "note": "Andrzej Wajda's film about the conflict between Danton and Robespierre in 1794, made by a Polish director with the politics of his own country in mind."
+    },
+    {
+      "title": "La Marseillaise (1938, Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/La_Marseillaise_(film)",
+      "note": "Jean Renoir's film about the volunteers from Marseille who marched to Paris in 1792."
+    },
+    {
+      "title": "Marie Antoinette (2006, Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Marie_Antoinette_(2006_film)",
+      "note": "Sofia Coppola's stylised portrait of the queen as a lonely young woman at Versailles, with a post-punk and new wave soundtrack."
+    }
+  ],
+  "fun_fact": {
+    "title": "'Too early to say' was about 1968",
+    "text": "A famous story says that the Chinese premier Zhou Enlai, asked in 1972 about the impact of the French Revolution, replied that it was 'too early to say'. The American diplomat Chas Freeman, who interpreted during Richard Nixon's 1972 visit, said in 2011 that Zhou had misunderstood the question and was talking about the student protests in Paris in May 1968, which had happened only a few years before."
+  },
+  "glossary": [
+    {
+      "term": "Louis XVI",
+      "aliases": [
+        "Louis XVI"
+      ],
+      "explain": "King of France from 1774 until the monarchy fell in 1792; executed in January 1793."
+    },
+    {
+      "term": "Marie-Antoinette",
+      "aliases": [
+        "Marie-Antoinette",
+        "Marie Antoinette"
+      ],
+      "explain": "Austrian-born queen of France, executed in October 1793."
+    },
+    {
+      "term": "Estates-General",
+      "aliases": [
+        "Estates-General"
+      ],
+      "explain": "The old assembly of France's three estates, called in 1789 for the first time since 1614."
+    },
+    {
+      "term": "Third Estate",
+      "aliases": [
+        "Third Estate"
+      ],
+      "explain": "Everyone in France who was neither clergy nor nobility, from bankers to peasants."
+    },
+    {
+      "term": "Abbé Sieyès",
+      "aliases": [
+        "Sieyès"
+      ],
+      "explain": "Priest and theorist whose 1789 pamphlet What Is the Third Estate? shaped the early Revolution."
+    },
+    {
+      "term": "What Is the Third Estate?",
+      "aliases": [
+        "What Is the Third Estate?"
+      ],
+      "explain": "Sieyès's pamphlet of January 1789 arguing that the Third Estate was the nation."
+    },
+    {
+      "term": "Jacques Necker",
+      "aliases": [
+        "Necker"
+      ],
+      "explain": "Swiss banker and popular finance minister whose dismissal in July 1789 helped trigger the fall of the Bastille."
+    },
+    {
+      "term": "Charles-Alexandre de Calonne",
+      "aliases": [
+        "Calonne"
+      ],
+      "explain": "Finance minister who called the Assembly of Notables in 1787."
+    },
+    {
+      "term": "Assembly of Notables",
+      "aliases": [
+        "Assembly of Notables"
+      ],
+      "explain": "A hand-picked body of privileged men summoned in 1787 to approve tax reform; it refused."
+    },
+    {
+      "term": "Parlements",
+      "aliases": [
+        "parlements"
+      ],
+      "explain": "France's regional high courts, which could block royal decrees and resisted new taxes in the 1780s."
+    },
+    {
+      "term": "Cahiers de doléances",
+      "aliases": [
+        "cahiers de doléances"
+      ],
+      "explain": "Lists of grievances written across France in early 1789 for the Estates-General."
+    },
+    {
+      "term": "National Assembly",
+      "aliases": [
+        "National Assembly"
+      ],
+      "explain": "The body the Third Estate declared itself on 17 June 1789, claiming to represent the nation."
+    },
+    {
+      "term": "Tennis Court Oath",
+      "aliases": [
+        "Tennis Court Oath"
+      ],
+      "explain": "The oath of 20 June 1789 not to separate until France had a constitution."
+    },
+    {
+      "term": "Bastille",
+      "aliases": [
+        "Bastille"
+      ],
+      "explain": "Royal fortress-prison in Paris stormed on 14 July 1789."
+    },
+    {
+      "term": "Marquis de Launay",
+      "aliases": [
+        "de Launay"
+      ],
+      "explain": "Governor of the Bastille, killed after its surrender."
+    },
+    {
+      "term": "Marquis de Lafayette",
+      "aliases": [
+        "Lafayette"
+      ],
+      "explain": "Veteran of the American Revolution and commander of the Paris National Guard."
+    },
+    {
+      "term": "National Guard",
+      "aliases": [
+        "National Guard"
+      ],
+      "explain": "The citizen militia created in Paris in July 1789 and then across France."
+    },
+    {
+      "term": "Great Fear",
+      "aliases": [
+        "Great Fear"
+      ],
+      "explain": "The rural panic of summer 1789 in which peasants attacked manor houses and feudal records."
+    },
+    {
+      "term": "Night of 4 August",
+      "aliases": [
+        "4 August"
+      ],
+      "explain": "The night session of 1789 in which deputies renounced feudal dues and privileges."
+    },
+    {
+      "term": "Declaration of the Rights of Man and of the Citizen",
+      "aliases": [
+        "Declaration of the Rights of Man and of the Citizen",
+        "Declaration of the Rights of Man",
+        "1789 Declaration"
+      ],
+      "explain": "The statement of rights adopted on 26 August 1789."
+    },
+    {
+      "term": "Montesquieu",
+      "aliases": [
+        "Montesquieu"
+      ],
+      "explain": "Enlightenment writer known for the idea of the separation of powers."
+    },
+    {
+      "term": "Voltaire",
+      "aliases": [
+        "Voltaire"
+      ],
+      "explain": "Enlightenment writer who campaigned for religious tolerance and free expression."
+    },
+    {
+      "term": "Jean-Jacques Rousseau",
+      "aliases": [
+        "Rousseau"
+      ],
+      "explain": "Philosopher of the 'general will' and popular sovereignty, widely read by revolutionaries."
+    },
+    {
+      "term": "Women's march on Versailles",
+      "aliases": [
+        "march on Versailles"
+      ],
+      "explain": "The march of 5–6 October 1789 that brought the royal family to Paris."
+    },
+    {
+      "term": "Tuileries Palace",
+      "aliases": [
+        "Tuileries"
+      ],
+      "explain": "The royal palace in Paris where the king lived from 1789 until it was stormed in August 1792."
+    },
+    {
+      "term": "Departments",
+      "aliases": [
+        "departments"
+      ],
+      "explain": "The 83 new administrative units that replaced France's old provinces in 1790."
+    },
+    {
+      "term": "Assignats",
+      "aliases": [
+        "assignats"
+      ],
+      "explain": "Revolutionary paper money backed by nationalised church lands, which lost most of its value."
+    },
+    {
+      "term": "Civil Constitution of the Clergy",
+      "aliases": [
+        "Civil Constitution of the Clergy"
+      ],
+      "explain": "The 1790 law that made priests elected, state-paid officials and divided French Catholics."
+    },
+    {
+      "term": "Jacobin Club",
+      "aliases": [
+        "Jacobin Club",
+        "Jacobins",
+        "Jacobin"
+      ],
+      "explain": "The most influential revolutionary political club, with branches across France."
+    },
+    {
+      "term": "Cordeliers Club",
+      "aliases": [
+        "Cordeliers Club"
+      ],
+      "explain": "A radical Paris club associated with Danton and Marat."
+    },
+    {
+      "term": "The Friend of the People",
+      "aliases": [
+        "The Friend of the People"
+      ],
+      "explain": "Marat's newspaper, which demanded the punishment of traitors."
+    },
+    {
+      "term": "Sans-culottes",
+      "aliases": [
+        "sans-culottes"
+      ],
+      "explain": "Radical Paris artisans and shopkeepers, named for their working men's trousers."
+    },
+    {
+      "term": "Paris sections",
+      "aliases": [
+        "48 sections",
+        "Paris sections"
+      ],
+      "explain": "The 48 neighbourhood assemblies of revolutionary Paris."
+    },
+    {
+      "term": "Flight to Varennes",
+      "aliases": [
+        "Varennes"
+      ],
+      "explain": "The royal family's failed escape of June 1791."
+    },
+    {
+      "term": "Champ de Mars massacre",
+      "aliases": [
+        "Champ de Mars"
+      ],
+      "explain": "The shooting of petitioners by the National Guard on 17 July 1791."
+    },
+    {
+      "term": "Legislative Assembly",
+      "aliases": [
+        "Legislative Assembly"
+      ],
+      "explain": "The parliament elected under the 1791 constitution, which declared war in 1792."
+    },
+    {
+      "term": "Girondins",
+      "aliases": [
+        "Girondins",
+        "Girondin"
+      ],
+      "explain": "A group of revolutionary deputies who favoured war in 1792 and were purged in June 1793."
+    },
+    {
+      "term": "Duke of Brunswick",
+      "aliases": [
+        "Duke of Brunswick"
+      ],
+      "explain": "Prussian commander whose 1792 manifesto threatened Paris."
+    },
+    {
+      "term": "La Marseillaise",
+      "aliases": [
+        "Marseillaise"
+      ],
+      "explain": "The war song of 1792 that became France's national anthem."
+    },
+    {
+      "term": "September Massacres",
+      "aliases": [
+        "September Massacres"
+      ],
+      "explain": "The killing of about 1,100 to 1,400 prisoners in Paris in September 1792."
+    },
+    {
+      "term": "Battle of Valmy",
+      "aliases": [
+        "Valmy"
+      ],
+      "explain": "The French victory of 20 September 1792 that stopped the Prussian advance."
+    },
+    {
+      "term": "National Convention",
+      "aliases": [
+        "National Convention",
+        "Convention"
+      ],
+      "explain": "The assembly elected in 1792 that declared the Republic and governed until 1795."
+    },
+    {
+      "term": "Guillotine",
+      "aliases": [
+        "guillotine",
+        "guillotined"
+      ],
+      "explain": "The beheading machine adopted in 1792 as an equal method of execution."
+    },
+    {
+      "term": "Vendée",
+      "aliases": [
+        "Vendée"
+      ],
+      "explain": "Region of western France where a Catholic and royalist rising began in 1793."
+    },
+    {
+      "term": "Montagnards",
+      "aliases": [
+        "Montagnards"
+      ],
+      "explain": "Radical deputies who sat high on the left benches of the Convention."
+    },
+    {
+      "term": "Charlotte Corday",
+      "aliases": [
+        "Charlotte Corday",
+        "Corday"
+      ],
+      "explain": "Young woman who killed Marat in July 1793."
+    },
+    {
+      "term": "Jean-Paul Marat",
+      "aliases": [
+        "Marat"
+      ],
+      "explain": "Radical journalist murdered in 1793."
+    },
+    {
+      "term": "Jacques-Louis David",
+      "aliases": [
+        "Jacques-Louis David"
+      ],
+      "explain": "Painter of the Revolution and designer of its festivals."
+    },
+    {
+      "term": "The Death of Marat",
+      "aliases": [
+        "The Death of Marat"
+      ],
+      "explain": "David's 1793 painting of the murdered Marat as a martyr."
+    },
+    {
+      "term": "Committee of Public Safety",
+      "aliases": [
+        "Committee of Public Safety"
+      ],
+      "explain": "The twelve-member committee that ran France during the Terror."
+    },
+    {
+      "term": "Maximilien Robespierre",
+      "aliases": [
+        "Robespierre"
+      ],
+      "explain": "Leading Jacobin and member of the Committee of Public Safety, executed in July 1794."
+    },
+    {
+      "term": "Louis-Antoine de Saint-Just",
+      "aliases": [
+        "Saint-Just"
+      ],
+      "explain": "Young member of the Committee of Public Safety, executed with Robespierre."
+    },
+    {
+      "term": "Lazare Carnot",
+      "aliases": [
+        "Carnot"
+      ],
+      "explain": "Committee member who organised the revolutionary armies."
+    },
+    {
+      "term": "Levée en masse",
+      "aliases": [
+        "levée en masse"
+      ],
+      "explain": "The mass mobilisation decreed in August 1793."
+    },
+    {
+      "term": "Law of Suspects",
+      "aliases": [
+        "Law of Suspects"
+      ],
+      "explain": "The September 1793 law allowing the arrest of anyone suspected of hostility to the Revolution."
+    },
+    {
+      "term": "The Maximum",
+      "aliases": [
+        "Maximum"
+      ],
+      "explain": "Price controls on bread and other essentials introduced in 1793."
+    },
+    {
+      "term": "The Terror",
+      "aliases": [
+        "Terror"
+      ],
+      "explain": "The period of emergency rule and mass executions from about September 1793 to July 1794."
+    },
+    {
+      "term": "Jean-Baptiste Carrier",
+      "aliases": [
+        "Carrier"
+      ],
+      "explain": "Representative on mission at Nantes responsible for mass drownings in the Loire."
+    },
+    {
+      "term": "Jacques Hébert",
+      "aliases": [
+        "Hébert"
+      ],
+      "explain": "Radical journalist executed in March 1794."
+    },
+    {
+      "term": "Georges Danton",
+      "aliases": [
+        "Danton"
+      ],
+      "explain": "Revolutionary orator executed in April 1794 after calling for mercy."
+    },
+    {
+      "term": "Camille Desmoulins",
+      "aliases": [
+        "Desmoulins"
+      ],
+      "explain": "Journalist and friend of Danton, executed with him."
+    },
+    {
+      "term": "Republican calendar",
+      "aliases": [
+        "new calendar",
+        "Thermidor"
+      ],
+      "explain": "The calendar counting years from the Republic, with ten-day weeks and seasonal month names."
+    },
+    {
+      "term": "Decimal time",
+      "aliases": [
+        "decimal time"
+      ],
+      "explain": "The revolutionary system of ten hours a day, suspended in 1795."
+    },
+    {
+      "term": "Festival of the Supreme Being",
+      "aliases": [
+        "Festival of the Supreme Being"
+      ],
+      "explain": "Robespierre's civic religious festival of June 1794."
+    },
+    {
+      "term": "Law of 22 Prairial",
+      "aliases": [
+        "Law of 22 Prairial"
+      ],
+      "explain": "The June 1794 law that removed most rights of defence before the Revolutionary Tribunal."
+    },
+    {
+      "term": "Active and passive citizens",
+      "aliases": [
+        "passive citizens",
+        "passive citizen"
+      ],
+      "explain": "The 1791 division between male taxpayers who could vote and everyone else, including all women."
+    },
+    {
+      "term": "Marquis de Condorcet",
+      "aliases": [
+        "Condorcet"
+      ],
+      "explain": "Philosopher and mathematician who argued in 1790 for women's citizenship."
+    },
+    {
+      "term": "On the Admission of Women to the Rights of Citizenship",
+      "aliases": [
+        "On the Admission of Women to the Rights of Citizenship"
+      ],
+      "explain": "Condorcet's 1790 essay for women's political rights."
+    },
+    {
+      "term": "Etta Palm d'Aelders",
+      "aliases": [
+        "Etta Palm d'Aelders"
+      ],
+      "explain": "Dutch-born activist who campaigned for women's rights in Paris."
+    },
+    {
+      "term": "Cercle Social",
+      "aliases": [
+        "Cercle Social"
+      ],
+      "explain": "A Paris political society and press that debated women's rights."
+    },
+    {
+      "term": "Théroigne de Méricourt",
+      "aliases": [
+        "Théroigne de Méricourt"
+      ],
+      "explain": "Singer and activist who called for armed women's legions."
+    },
+    {
+      "term": "Olympe de Gouges",
+      "aliases": [
+        "Olympe de Gouges",
+        "de Gouges"
+      ],
+      "explain": "Playwright and author of the 1791 Declaration of the Rights of Woman, guillotined in 1793."
+    },
+    {
+      "term": "Declaration of the Rights of Woman and of the Female Citizen",
+      "aliases": [
+        "Declaration of the Rights of Woman and of the Female Citizen"
+      ],
+      "explain": "De Gouges's 1791 rewriting of the Declaration to include women."
+    },
+    {
+      "term": "Divorce law of 1792",
+      "aliases": [
+        "divorce law"
+      ],
+      "explain": "The law of 20 September 1792 that allowed either spouse to divorce, including by mutual consent."
+    },
+    {
+      "term": "Pauline Léon",
+      "aliases": [
+        "Pauline Léon"
+      ],
+      "explain": "Chocolate maker and co-founder of the Society of Revolutionary Republican Women."
+    },
+    {
+      "term": "Claire Lacombe",
+      "aliases": [
+        "Claire Lacombe"
+      ],
+      "explain": "Actress and co-founder of the Society of Revolutionary Republican Women."
+    },
+    {
+      "term": "Society of Revolutionary Republican Women",
+      "aliases": [
+        "Society of Revolutionary Republican Women"
+      ],
+      "explain": "The radical women's club of 1793, closed when all women's clubs were banned."
+    },
+    {
+      "term": "Revolutionary cockade",
+      "aliases": [
+        "cockade"
+      ],
+      "explain": "The tricolour rosette worn to show loyalty to the Revolution."
+    },
+    {
+      "term": "André Amar",
+      "aliases": [
+        "André Amar"
+      ],
+      "explain": "Deputy who presented the ban on women's clubs in 1793."
+    },
+    {
+      "term": "Manon Roland",
+      "aliases": [
+        "Manon Roland",
+        "Madame Roland"
+      ],
+      "explain": "Girondin salon hostess and writer, guillotined in November 1793."
+    },
+    {
+      "term": "Mary Wollstonecraft",
+      "aliases": [
+        "Mary Wollstonecraft",
+        "Wollstonecraft"
+      ],
+      "explain": "English writer, author of A Vindication of the Rights of Woman."
+    },
+    {
+      "term": "A Vindication of the Rights of Men",
+      "aliases": [
+        "A Vindication of the Rights of Men"
+      ],
+      "explain": "Wollstonecraft's 1790 reply to Burke."
+    },
+    {
+      "term": "A Vindication of the Rights of Woman",
+      "aliases": [
+        "A Vindication of the Rights of Woman"
+      ],
+      "explain": "Wollstonecraft's 1792 argument for women's education and equality."
+    },
+    {
+      "term": "Talleyrand",
+      "aliases": [
+        "Talleyrand"
+      ],
+      "explain": "French politician and diplomat whose education report Wollstonecraft answered."
+    },
+    {
+      "term": "Edmund Burke",
+      "aliases": [
+        "Edmund Burke",
+        "Burke"
+      ],
+      "explain": "Irish-born British politician who attacked the Revolution in 1790."
+    },
+    {
+      "term": "Reflections on the Revolution in France",
+      "aliases": [
+        "Reflections on the Revolution in France"
+      ],
+      "explain": "Burke's 1790 warning against the Revolution."
+    },
+    {
+      "term": "Thomas Paine",
+      "aliases": [
+        "Thomas Paine"
+      ],
+      "explain": "English-born radical who defended the Revolution."
+    },
+    {
+      "term": "Rights of Man",
+      "aliases": [
+        "Rights of Man"
+      ],
+      "explain": "Paine's 1791 reply to Burke."
+    },
+    {
+      "term": "Civil Code of 1804",
+      "aliases": [
+        "Civil Code"
+      ],
+      "explain": "Napoleon's legal code, which kept legal equality for men but subordinated wives to husbands."
+    },
+    {
+      "term": "Thermidorian Reaction",
+      "aliases": [
+        "jeunesse dorée",
+        "White Terror"
+      ],
+      "explain": "The turn against the Jacobins after July 1794, including street violence and a 'White Terror' in the south."
+    },
+    {
+      "term": "The Directory",
+      "aliases": [
+        "Directory"
+      ],
+      "explain": "The regime of 1795–1799 with an executive of five Directors."
+    },
+    {
+      "term": "Constitution of the Year III",
+      "aliases": [
+        "Constitution of the Year III"
+      ],
+      "explain": "The 1795 constitution that created the Directory."
+    },
+    {
+      "term": "Gracchus Babeuf",
+      "aliases": [
+        "Babeuf"
+      ],
+      "explain": "Leader of the 1796 Conspiracy of the Equals, an early plan for common property."
+    },
+    {
+      "term": "Conspiracy of the Equals",
+      "aliases": [
+        "Conspiracy of the Equals"
+      ],
+      "explain": "Babeuf's failed 1796 plot."
+    },
+    {
+      "term": "Napoleon Bonaparte",
+      "aliases": [
+        "Napoleon Bonaparte",
+        "Napoleon"
+      ],
+      "explain": "General who took power in 1799 and became emperor in 1804."
+    },
+    {
+      "term": "Brumaire",
+      "aliases": [
+        "Brumaire"
+      ],
+      "explain": "The coup of 9–10 November 1799 that brought Napoleon to power."
+    },
+    {
+      "term": "Liberty, Equality, Fraternity",
+      "aliases": [
+        "Liberty, Equality, Fraternity"
+      ],
+      "explain": "Revolutionary motto that later became the official motto of the French Republic."
+    },
+    {
+      "term": "Lin Shuangwen 林爽文",
+      "aliases": [
+        "Lin Shuangwen"
+      ],
+      "explain": "Leader of the Heaven and Earth Society uprising in Taiwan in 1787–1788."
+    },
+    {
+      "term": "Tiandihui 天地會",
+      "aliases": [
+        "Tiandihui",
+        "Heaven and Earth Society"
+      ],
+      "explain": "A secret sworn brotherhood in southern China and Taiwan."
+    },
+    {
+      "term": "Zhuang Datian 莊大田",
+      "aliases": [
+        "Zhuang Datian"
+      ],
+      "explain": "Leader of the southern wing of the 1787 uprising."
+    },
+    {
+      "term": "Fuk'anggan 福康安",
+      "aliases": [
+        "Fuk'anggan"
+      ],
+      "explain": "Manchu general sent by Qianlong to crush the uprising."
+    },
+    {
+      "term": "The Qianlong Emperor 乾隆帝",
+      "aliases": [
+        "Qianlong Emperor",
+        "Qianlong"
+      ],
+      "explain": "Qing emperor from 1735 to 1796."
+    },
+    {
+      "term": "Yimin 義民",
+      "aliases": [
+        "yimin"
+      ],
+      "explain": "'Righteous people', the local militias who fought for the Qing."
+    },
+    {
+      "term": "Chiayi 嘉義",
+      "aliases": [
+        "Jiayi",
+        "Chiayi"
+      ],
+      "explain": "The new name given to Zhuluo in 1787 to honour its defenders."
+    },
+    {
+      "term": "Liudui 六堆",
+      "aliases": [
+        "Liudui"
+      ],
+      "explain": "The Hakka militia communities of southern Taiwan."
+    },
+    {
+      "term": "Ten Great Campaigns 十全武功",
+      "aliases": [
+        "Ten Great Campaigns"
+      ],
+      "explain": "The military campaigns Qianlong celebrated as his great achievements."
+    },
+    {
+      "term": "Chihkan Tower 赤崁樓",
+      "aliases": [
+        "Chihkan Tower"
+      ],
+      "explain": "Historic site in Tainan where steles commemorating the campaign stand."
+    },
+    {
+      "term": "Lord Macartney",
+      "aliases": [
+        "Macartney"
+      ],
+      "explain": "British envoy to the Qianlong Emperor in 1793."
+    },
+    {
+      "term": "White Lotus Rebellion",
+      "aliases": [
+        "White Lotus Rebellion"
+      ],
+      "explain": "A large rebellion in central China from 1796 to 1804."
+    },
+    {
+      "term": "Matsudaira Sadanobu",
+      "aliases": [
+        "Matsudaira Sadanobu"
+      ],
+      "explain": "Senior councillor who led Japan's Kansei Reforms."
+    },
+    {
+      "term": "Kansei Reforms",
+      "aliases": [
+        "Kansei Reforms"
+      ],
+      "explain": "Conservative Tokugawa reforms of 1787–1793."
+    },
+    {
+      "term": "Saint-Domingue",
+      "aliases": [
+        "Saint-Domingue"
+      ],
+      "explain": "The French sugar colony whose revolution created Haiti."
+    },
+    {
+      "term": "Constitution of 3 May 1791",
+      "aliases": [
+        "3 May 1791"
+      ],
+      "explain": "Poland-Lithuania's written constitution, followed by partition."
+    },
+    {
+      "term": "Alexis de Tocqueville",
+      "aliases": [
+        "Tocqueville"
+      ],
+      "explain": "French political thinker who wrote The Old Regime and the Revolution."
+    },
+    {
+      "term": "The Old Regime and the Revolution",
+      "aliases": [
+        "The Old Regime and the Revolution"
+      ],
+      "explain": "Tocqueville's 1856 study of continuity between the monarchy and the Revolution."
+    },
+    {
+      "term": "Georges Lefebvre",
+      "aliases": [
+        "Lefebvre"
+      ],
+      "explain": "Historian of the peasants and of 1789 in the social interpretation."
+    },
+    {
+      "term": "Albert Soboul",
+      "aliases": [
+        "Soboul"
+      ],
+      "explain": "Historian of the Paris sans-culottes."
+    },
+    {
+      "term": "Bourgeois revolution",
+      "aliases": [
+        "bourgeois revolution"
+      ],
+      "explain": "The Marxist idea that 1789 was the rise of a capitalist middle class."
+    },
+    {
+      "term": "Alfred Cobban",
+      "aliases": [
+        "Cobban"
+      ],
+      "explain": "British historian who began the revisionist challenge."
+    },
+    {
+      "term": "The Myth of the French Revolution",
+      "aliases": [
+        "The Myth of the French Revolution"
+      ],
+      "explain": "Cobban's 1954 lecture questioning the social interpretation."
+    },
+    {
+      "term": "François Furet",
+      "aliases": [
+        "Furet"
+      ],
+      "explain": "French historian who read the Revolution through political ideas."
+    },
+    {
+      "term": "Interpreting the French Revolution",
+      "aliases": [
+        "Interpreting the French Revolution"
+      ],
+      "explain": "Furet's 1978 book."
+    },
+    {
+      "term": "Lynn Hunt",
+      "aliases": [
+        "Lynn Hunt"
+      ],
+      "explain": "American historian of revolutionary political culture."
+    },
+    {
+      "term": "The Family Romance of the French Revolution",
+      "aliases": [
+        "The Family Romance of the French Revolution"
+      ],
+      "explain": "Hunt's 1992 book on the nation imagined as a family."
+    },
+    {
+      "term": "Joan Landes",
+      "aliases": [
+        "Joan Landes"
+      ],
+      "explain": "Historian of women and the public sphere."
+    },
+    {
+      "term": "Women and the Public Sphere in the Age of the French Revolution",
+      "aliases": [
+        "Women and the Public Sphere in the Age of the French Revolution"
+      ],
+      "explain": "Landes's 1988 book."
+    },
+    {
+      "term": "Zhou Enlai 周恩來",
+      "aliases": [
+        "Zhou Enlai"
+      ],
+      "explain": "Premier of the People's Republic of China from 1949 to 1976."
+    },
+    {
+      "term": "Chas Freeman",
+      "aliases": [
+        "Chas Freeman"
+      ],
+      "explain": "American diplomat and interpreter on Nixon's 1972 China trip."
+    },
+    {
+      "term": "Danton (1983)",
+      "aliases": [
+        "Andrzej Wajda"
+      ],
+      "explain": "Wajda's film about Danton and Robespierre."
+    },
+    {
+      "term": "Jean Renoir",
+      "aliases": [
+        "Jean Renoir"
+      ],
+      "explain": "French director of La Marseillaise (1938)."
+    },
+    {
+      "term": "Sofia Coppola",
+      "aliases": [
+        "Sofia Coppola"
+      ],
+      "explain": "American director of Marie Antoinette (2006)."
+    }
+  ]
+}
