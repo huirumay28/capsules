@@ -1,0 +1,667 @@
+{
+  "slug": "dramaturgy",
+  "date": "2026-12-20",
+  "subject": "psych",
+  "related": [
+    "emotional-labor",
+    "pluralistic-ignorance",
+    "asch-conformity",
+    "social-identity-theory",
+    "fundamental-attribution-error",
+    "self-fulfilling-prophecy"
+  ],
+  "title": "Dramaturgy: Erving Goffman, front stage and back stage, and the performance of everyday life",
+  "dek": "In The Presentation of Self in Everyday Life (1956), the sociologist Erving Goffman proposed studying ordinary face-to-face interaction as if it were a theatrical performance. This lesson explains the concept first: impression management, expressions given and given off, front stage and back stage, and team performances. It then follows the case studies that shaped the book—Goffman's fieldwork at a hotel on the Scottish island of Unst and George Orwell's account of Paris hotel waiters—before tracing how the idea drew on Chinese concepts of face (面子 and 臉) and later collided with social media and context collapse.",
+  "era": "Fieldwork 1949–1951, first edition 1956, U.S. edition 1959, digital revisions to the present",
+  "reading_minutes": 14,
+  "honesty": "Biographical dates, Goffman's Unst fieldwork (December 1949 to May 1951, Springfield Hotel in Baltasound, dissertation 1953) and publication history (1956 Edinburgh, 1959 Doubleday Anchor, 1961 MacIver Award) follow standard sociological biographies and Yves Winkin's interviews on Unst. Concepts and distinctions follow The Presentation of Self in Everyday Life (1956/1959) and 'On Face-Work' (Psychiatry, 1955). The Chinese face distinction follows Hu Hsien-chin's 1944 American Anthropologist paper. Later extensions follow Arlie Russell Hochschild (1983), Joshua Meyrowitz (1985), Bernie Hogan (2010), and Alice Marwick and danah boyd (2011). The Las Vegas casino details follow Dmitri Shalin's archival study (2016). The lesson is text only.",
+  "timeline": [
+    {
+      "year": "1902",
+      "label": "Looking-glass self",
+      "detail": "Charles Horton Cooley publishes Human Nature and the Social Order, arguing that people form their sense of self by imagining how they appear to others."
+    },
+    {
+      "year": "1933",
+      "label": "Orwell in Paris",
+      "detail": "George Orwell publishes Down and Out in Paris and London, including his vivid description of hotel waiters changing demeanor as they pass through the swinging kitchen door."
+    },
+    {
+      "year": "1944",
+      "label": "Chinese concepts of face",
+      "detail": "The anthropologist Hu Hsien-chin publishes 'The Chinese Concepts of \"Face\"' in American Anthropologist, distinguishing mianzi (social prestige) from lian (moral character)."
+    },
+    {
+      "year": "1949–1951",
+      "label": "Fieldwork on Unst",
+      "detail": "Erving Goffman spends eighteen months on the Shetland island of Unst, living at the Springfield Hotel in Baltasound and observing how islanders and hotel staff shift between public and private conduct."
+    },
+    {
+      "year": "1955",
+      "label": "On Face-Work",
+      "detail": "Goffman publishes 'On Face-Work' in Psychiatry, adapting the idea of face into a general account of the polite rituals that keep everyday conversations from collapsing."
+    },
+    {
+      "year": "1956",
+      "label": "Edinburgh edition",
+      "detail": "Goffman publishes The Presentation of Self in Everyday Life in Scotland, introducing dramaturgical analysis, impression management, front stage and back stage."
+    },
+    {
+      "year": "1959",
+      "label": "U.S. edition",
+      "detail": "Doubleday Anchor publishes the expanded American edition, which wins the American Sociological Association's MacIver Award in 1961 and becomes one of the most widely read books in sociology."
+    },
+    {
+      "year": "1983",
+      "label": "Hochschild's response",
+      "detail": "Arlie Russell Hochschild publishes The Managed Heart, arguing that Goffman captured surface acting well but underestimated how deeply workers must manage their own inner feelings."
+    },
+    {
+      "year": "1985",
+      "label": "No Sense of Place",
+      "detail": "Joshua Meyrowitz applies Goffman to television and electronic media, showing how new media blur physical front stages and back stages into a visible middle region."
+    },
+    {
+      "year": "2010–2011",
+      "label": "Social media and context collapse",
+      "detail": "Bernie Hogan distinguishes live performances from curated online exhibitions, and Alice Marwick and danah boyd analyze how Twitter collapses separate audiences onto one stage."
+    }
+  ],
+  "sections": [
+    {
+      "id": "concept",
+      "kicker": "The concept",
+      "title": "What dramaturgy and impression management mean",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dramaturgy, in sociology, is a way of studying face-to-face social interaction by comparing it to a theatrical performance. The Canadian-born American sociologist Erving Goffman developed the framework in his 1956 book The Presentation of Self in Everyday Life, later revised for an American edition in 1959. Goffman was not claiming that people are frauds or that all social life is fake. His point was simpler and more practical: whenever two people enter each other's physical presence, each one needs information about the other in order to know how to act, and each one actively shapes the impression they leave behind. He called this ongoing effort impression management."
+        },
+        {
+          "type": "p",
+          "text": "To explain how impressions work, Goffman drew a sharp line between two kinds of signals. First, there are expressions given: the deliberate words, smiles, titles and gestures a person uses to communicate a message. Second, there are expressions given off: the harder-to-control clues that leak out around the edges, such as posture, nervous timing, the neatness of a room, or a slight hesitation before answering a question. Because audiences know that deliberate words can be rehearsed, they often trust the expressions given off more than the expressions given. Performers know this too, which turns ordinary conversation into a quiet game of reading and managing small details."
+        },
+        {
+          "type": "p",
+          "text": "Goffman divided the physical spaces of everyday life into two main regions. The front stage, or front region, is any place where a performance is put on for an audience: a restaurant dining room, a job interview, a client pitch meeting, or a classroom while students are seated. On the front stage, people maintain what Goffman called their personal front—their clothing, posture, tone of voice and manners—alongside the physical setting, such as furniture and lighting, to uphold the standards expected of their role. The back stage, or back region, is the private space closed off from that audience, where performers can drop the role, complain about the customers, fix their clothes, rehearse lines, or store the messy tools that make the front stage look effortless."
+        },
+        {
+          "type": "p",
+          "text": "Crucially, most performances are not solo acts. Goffman wrote extensively about team performances, in which several people cooperate to sustain a single definition of the situation. A husband and wife hosting dinner guests, an agency strategy team presenting to a client, or doctors and nurses on a hospital ward all function as performance teams. Teams rely on audience segregation—keeping different audiences apart so that the version of yourself shown to your parents does not collide with the version shown to your colleagues—and on tact from the audience itself. When a performer stumbles, audiences usually look away, laugh politely or pretend not to notice, because a ruined performance embarrasses everyone in the room."
+        },
+        {
+          "type": "people",
+          "people": [
+            {
+              "name": "Erving Goffman",
+              "text": "Canadian-born American sociologist (1922–1982), trained at the University of Toronto and the University of Chicago, who taught at UC Berkeley and the University of Pennsylvania and served as the 73rd president of the American Sociological Association. He pioneered microsociology and dramaturgical analysis."
+            },
+            {
+              "name": "Charles Horton Cooley",
+              "text": "American sociologist (1864–1929) who introduced the 'looking-glass self' in Human Nature and the Social Order (1902), arguing that our sense of who we are is shaped by how we imagine others see and judge us."
+            },
+            {
+              "name": "George Herbert Mead",
+              "text": "American philosopher and sociologist (1863–1931) whose posthumous lectures, Mind, Self, and Society (1934), founded symbolic interactionism by showing that the self develops through taking the role of other people."
+            },
+            {
+              "name": "Kenneth Burke",
+              "text": "American literary theorist (1897–1993) who introduced 'dramatism' in A Grammar of Motives (1945). Goffman acknowledged Burke's influence, though Burke treated human action as literally dramatic while Goffman used theater strictly as an analytical scaffold."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self",
+      "kicker": "The concept, continued",
+      "title": "Is there a 'real self' behind the mask?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The most provocative claim in The Presentation of Self in Everyday Life comes near the end of the book. Common sense says that each person has a solid, true self hidden inside, and that social roles are costumes put on over it. Goffman turned that assumption inside out. In his account, the self is not an independent object that precedes the scene; rather, the self is a dramatic effect that arises from a scene that is presented. A doctor feels like a doctor, and is treated as one, because the white coat, the exam room, the diplomas on the wall and the patient's deference all work together to produce that character."
+        },
+        {
+          "type": "p",
+          "text": "Goffman still distinguished between two ways a performer can relate to a role. A sincere performer genuinely believes in the impression they are fostering, while a cynical performer does not believe in their own routine and may use it to steer the audience for other ends. Even here, Goffman noted that people move back and forth along the spectrum. A young medical student or a newly hired manager may start out feeling like an impostor—privately cynical about their own authority—and gradually grow into sincere belief as audiences consistently treat them as the real thing. Conversely, a cynical routine can sometimes be performed for the audience's own comfort, as when a doctor gives a reassuring placebo or a host hides exhaustion so guests can relax."
+        },
+        {
+          "type": "p",
+          "text": "Near the final pages, Goffman also warned readers not to push the theater metaphor too far. A stage play has scripted actors, a paying audience and nothing at stake once the curtain falls. Real life presents real consequences, and in real life the audience is itself performing back at the actor. Goffman wrote that the language of the stage was only a scaffold, useful for building a clear view of how social order holds together in small encounters, and meant to be taken down once the structure stands on its own."
+        }
+      ]
+    },
+    {
+      "id": "case-unst",
+      "kicker": "Case study",
+      "title": "A hotel on Unst and a swinging kitchen door in Paris",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The empirical backbone of The Presentation of Self in Everyday Life came from Goffman's doctoral fieldwork between December 1949 and May 1951 on Unst, the northernmost inhabited island of the Shetland Islands in Scotland. Goffman was twenty-seven, registered as a doctoral student at the University of Chicago, and he told the islanders he was studying agricultural economics. He lived at the Springfield Hotel in Baltasound, a small hotel owned and managed by Charlotte Mouat, and spent eighteen months watching everyday life in the hotel, the local shops, the community hall and the islanders' cottages. His 1953 dissertation, Communication Conduct in an Island Community, was built directly from those notes."
+        },
+        {
+          "type": "p",
+          "text": "The Springfield Hotel gave Goffman his sharpest examples of front stage and back stage. In the dining room, the hotel presented a polite, middle-class British front for summer visitors from the mainland: starched manners, quiet service and carefully plated meals. Just behind the kitchen door, however, the atmosphere flipped completely. Staff spoke in broad Shetland dialect, complained about finicky guests, tasted food from the pots, sat informally and wore rough work clothes. The swinging door between kitchen and dining room was not just an architectural boundary; it was the exact hinge where one social world ended and another began."
+        },
+        {
+          "type": "p",
+          "text": "Goffman noticed the same boundary inside islanders' own homes. Many cottages kept a spotless 'best room' furnished with good china and rarely used except when mainland visitors or the minister called, while the family's real daily life happened in the warm, cluttered kitchen. If an outsider knocked unexpectedly and caught the household in the kitchen, everyone scrambled to repair the impression. When the anthropologist Yves Winkin returned to Unst decades later to interview people who remembered Goffman, Charlotte Mouat recalled how quietly observant he had been—so discreet about what he was really studying that some islanders had half-joked that he might be a spy."
+        },
+        {
+          "type": "p",
+          "text": "To show that the Shetland hotel was not an isolated quirk, Goffman paired his own observations with a famous passage from George Orwell's 1933 memoir Down and Out in Paris and London. Orwell had worked as a dishwasher and kitchen hand in a luxury Paris hotel, and he described watching a waiter cross the threshold from the sweltering, swearing chaos of the kitchen into the calm, carpeted dining room. The instant the swinging door opened, the waiter's shoulders straightened, his face smoothed into quiet dignity, and he glided among the diners as if he belonged to a higher social class. Goffman quoted Orwell because the passage captured, in a single physical movement, the transition from back region to front region."
+        },
+        {
+          "type": "people",
+          "people": [
+            {
+              "name": "George Orwell",
+              "text": "English novelist and essayist (1903–1950) whose 1933 memoir Down and Out in Paris and London provided Goffman with his most famous literary illustration of front-stage and back-stage behavior in a hotel."
+            },
+            {
+              "name": "Yves Winkin",
+              "text": "Belgian sociologist and Goffman biographer who traveled to Unst in 1988 to interview Charlotte Mouat and other residents who remembered Goffman's 1949–1951 fieldwork."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After the book",
+      "title": "From mental hospitals to emotional labor and social media",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Goffman spent the rest of his career extending his microsociological eye to harder settings. After working from 1954 to 1957 at St. Elizabeths Hospital in Washington, D.C., while affiliated with the National Institute of Mental Health, he published Asylums (1961), which introduced the concept of the total institution—places like mental hospitals, prisons and military barracks where inmates have almost no back stage left to retreat to. In Stigma (1963), he analyzed how people with discredited or concealable traits manage information about themselves in public encounters. By the time the International Sociological Association polled scholars in 1998, The Presentation of Self in Everyday Life was ranked the tenth most important sociology book of the twentieth century."
+        },
+        {
+          "type": "p",
+          "text": "The sharpest and most productive critique of Goffman came from Arlie Russell Hochschild in The Managed Heart (1983), her landmark study of flight attendants and emotional labor. Hochschild admired Goffman's precision, but she argued that his actors looked strangely hollow: they moved skillfully from mask to mask, yet Goffman rarely asked what the performance cost them inside. Hochschild distinguished between surface acting—adjusting one's outward smile and tone, which Goffman described brilliantly—and deep acting, in which workers actively try to summon genuine warmth or suppress real anger so that the performance stops feeling forced. Where Goffman saw social skill, Hochschild also saw emotional exhaustion and commercial exploitation."
+        },
+        {
+          "type": "p",
+          "text": "Media scholars later realized that Goffman's spatial model had been built for a world of walls and closed doors, and asked what happens when technology removes the doors. In No Sense of Place (1985), Joshua Meyrowitz argued that television created a 'middle region' by letting viewers see politicians and public figures in casual, semi-backstage moments that print had kept hidden. Two decades later, social media pushed that shift even further. In 2010, the sociologist Bernie Hogan argued that online profiles are less like live theatrical performances and more like curated exhibitions—galleries of photos, posts and playlists maintained over time by an algorithm acting as curator. In 2011, Alice Marwick and danah boyd studied Twitter users and popularized the term context collapse: when one feed puts your boss, your parents, your college friends and strangers in the same room, Goffman's audience segregation breaks down, forcing users either to censor themselves down to the lowest common denominator or to maintain separate 'finsta' and private accounts just to rebuild a back stage."
+        },
+        {
+          "type": "people",
+          "people": [
+            {
+              "name": "Arlie Russell Hochschild",
+              "text": "American sociologist who coined 'emotional labor' in The Managed Heart (1983) and 'the second shift' (1989). She argued that Goffman captured surface acting but overlooked the inner psychological cost of deep acting."
+            },
+            {
+              "name": "Joshua Meyrowitz",
+              "text": "American media scholar whose book No Sense of Place (1985) combined Goffman's dramaturgy with Marshall McLuhan's media theory to explain how television reshaped front and back regions."
+            },
+            {
+              "name": "Bernie Hogan",
+              "text": "Canadian-born sociologist whose 2010 paper 'The Presentation of Self in the Age of Social Media' distinguished synchronous stage performances from asynchronous curated online exhibitions."
+            },
+            {
+              "name": "Alice E. Marwick",
+              "text": "American media scholar who, with danah boyd, studied how Twitter users navigate imagined audiences and context collapse."
+            },
+            {
+              "name": "danah boyd",
+              "text": "American technology and social media researcher who, with Alice Marwick, analyzed how networked publics flatten separate social audiences into a single front stage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere",
+      "title": "Chinese face (面子 and 臉) and everyday tact in Taiwan",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "One year before The Presentation of Self in Everyday Life appeared, Goffman published a companion essay in the journal Psychiatry titled 'On Face-Work: An Analysis of Ritual Elements in Social Interaction' (1955). In it, he defined 'face' as the positive social value a person claims for themselves during an encounter, and described 'face-work' as the everyday rituals people use to protect their own face and spare everyone else's. The English phrase 'saving face' had originally entered English from Chinese, and Goffman explicitly drew on Chinese sociological scholarship—most notably the anthropologist Hu Hsien-chin's landmark 1944 American Anthropologist paper, 'The Chinese Concepts of \"Face\"', alongside Martin Yang's 1945 ethnography A Chinese Village."
+        },
+        {
+          "type": "p",
+          "text": "Hu Hsien-chin showed that what English speakers lumped together as 'face' actually divides into two distinct ideas in Chinese societies. Mianzi (面子) is social prestige and reputation: the standing a person accumulates through success, connections, generosity and status, which can be gained, borrowed, or given by others. Lian (臉) is deeper and more fragile: it is the community's trust in a person's basic moral decency and integrity. Losing mianzi is embarrassing and costly, whereas losing lian (丟臉) signals a moral failure that makes it hard to function smoothly in one's social circle."
+        },
+        {
+          "type": "p",
+          "text": "In everyday life in Taiwan, this vocabulary maps almost word for word onto Goffman's microsociology. Saying 給面子 (giving someone face) is what Goffman called a protective practice—helping another person's performance succeed even when you do not have to. Leaving someone a 台階下 (a step to climb down) is a tactful exit when a colleague or family member has backed themselves into a corner during a spoiled performance. Goffman's lasting achievement was to take a social mechanism that Western writers had long treated as a uniquely East Asian preoccupation and show that people in Scottish hotels, American offices and Taipei banquet halls are all running the same delicate machinery of face, staging and mutual tact."
+        },
+        {
+          "type": "people",
+          "people": [
+            {
+              "name": "Hu Hsien-chin",
+              "text": "Chinese anthropologist (胡先晉, 1910–1991) whose 1944 American Anthropologist article 'The Chinese Concepts of \"Face\"' distinguished mianzi (prestige) from lian (moral character) and influenced Goffman's theory of face-work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reflect",
+      "kicker": "Think about it",
+      "title": "One question",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "Think about two settings in your own week: a client presentation at your agency and running cool dairy. In each one, where is the exact swinging door between your front stage and your back stage, what expressions are you trying to give off rather than say outright, and where does social media threaten to collapse two audiences you would rather keep apart?"
+        }
+      ]
+    }
+  ],
+  "read": [
+    {
+      "title": "Erving Goffman, The Presentation of Self in Everyday Life (1959 U.S. edition, Internet Archive)",
+      "url": "https://archive.org/details/presentationofse00goff",
+      "note": "The classic Doubleday Anchor edition of Goffman's dramaturgical framework."
+    },
+    {
+      "title": "Yves Winkin, 'The Cradle: Maybe He Was a Spy: Goffman in Unst (1949–1951)' (Przegląd Socjologiczny, 2022)",
+      "url": "https://www.czasopisma.ltn.lodz.pl/Przeglad-Socjologiczny/article/view/1788",
+      "note": "Field interviews on Unst with Charlotte Mouat of the Springfield Hotel and islanders who remembered Goffman."
+    },
+    {
+      "title": "Alice E. Marwick and danah boyd, 'I Tweet Honestly, I Tweet Passionately: Twitter Users, Context Collapse, and the Imagined Audience' (2011)",
+      "url": "https://www.microsoft.com/en-us/research/publication/i-tweet-honestly-i-tweet-passionately-twitter-users-context-collapse-and-the-imagined-audience/",
+      "note": "How social media breaks down Goffman's audience segregation."
+    },
+    {
+      "title": "Dmitri N. Shalin, 'Erving Goffman, Fateful Action, and the Las Vegas Gambling Scene' (UNLV Gaming Research & Review Journal, 2016)",
+      "url": "https://cdclv.unlv.edu/ega/articles/shalin_grr_16.pdf",
+      "note": "Archival account of Goffman's Las Vegas blackjack research and casino work."
+    },
+    {
+      "title": "Wikipedia: Dramaturgy (sociology)",
+      "url": "https://en.wikipedia.org/wiki/Dramaturgy_(sociology)",
+      "note": "A clear reference overview of Goffman's terminology and later applications."
+    },
+    {
+      "title": "Wikipedia: Face (sociological concept)",
+      "url": "https://en.wikipedia.org/wiki/Face_(sociological_concept)",
+      "note": "Covers mianzi, lian, Hu Hsien-chin's distinction and Goffman's face-work."
+    }
+  ],
+  "listen": [],
+  "watch": [],
+  "fun_fact": {
+    "title": "The sociologist who worked as a Las Vegas pit boss",
+    "text": "Goffman did not only watch front stages from the audience; he liked to slip behind the staff door himself. Fascinated by risk, probability and blackjack, he spent time in Nevada during the 1960s studying casinos for his 1967 essay 'Where the Action Is'. As part of his immersion in the gambling world, he trained in casino work and even took a job as a pit boss at a Las Vegas casino—applying the same participant-observation habit that had taken him into a Shetland hotel and a Washington mental hospital."
+  },
+  "glossary": [
+    {
+      "term": "Dramaturgy",
+      "aliases": [
+        "dramaturgy",
+        "Dramaturgy",
+        "dramaturgical analysis"
+      ],
+      "explain": "Erving Goffman's sociological approach to studying face-to-face interaction through the metaphor of theater, analyzing actors, audiences, settings, front stages and back stages."
+    },
+    {
+      "term": "Impression management",
+      "aliases": [
+        "impression management",
+        "Impression management"
+      ],
+      "explain": "The ongoing effort people make in social encounters to guide and control how others perceive them through speech, appearance, manners and setting."
+    },
+    {
+      "term": "Expressions given",
+      "aliases": [
+        "expressions given",
+        "Expressions given"
+      ],
+      "explain": "The deliberate words, gestures and symbols a person intentionally uses to communicate a message to an audience."
+    },
+    {
+      "term": "Expressions given off",
+      "aliases": [
+        "expressions given off",
+        "Expressions given off"
+      ],
+      "explain": "The less controllable clues—such as tone, posture, hesitation or surroundings—that leak information about a performer and are often treated by audiences as more revealing than deliberate words."
+    },
+    {
+      "term": "Front stage",
+      "aliases": [
+        "front stage",
+        "Front stage",
+        "front region",
+        "front stages"
+      ],
+      "explain": "A social space where a performance is put on before an audience and performers uphold the manners, appearance and standards expected of their role."
+    },
+    {
+      "term": "Back stage",
+      "aliases": [
+        "back stage",
+        "Back stage",
+        "back region",
+        "back stages"
+      ],
+      "explain": "A private space closed off from the audience where performers can drop their public role, relax, rehearse, complain or prepare the props needed for the front stage."
+    },
+    {
+      "term": "Personal front",
+      "aliases": [
+        "personal front",
+        "Personal front"
+      ],
+      "explain": "The expressive equipment closely identified with the performer themselves, including clothing, posture, speech patterns, facial expressions and manner."
+    },
+    {
+      "term": "Team performance",
+      "aliases": [
+        "team performance",
+        "team performances",
+        "Team performance",
+        "performance teams"
+      ],
+      "explain": "A cooperative effort in which several people work together to maintain a single shared impression or definition of a situation for an audience."
+    },
+    {
+      "term": "Audience segregation",
+      "aliases": [
+        "audience segregation",
+        "Audience segregation"
+      ],
+      "explain": "Keeping different audiences apart so that a person can play different roles in different settings without the performances colliding."
+    },
+    {
+      "term": "Face-work",
+      "aliases": [
+        "face-work",
+        "Face-work",
+        "On Face-Work"
+      ],
+      "explain": "Goffman's term for the polite verbal and nonverbal rituals people use to maintain their own social standing and protect others from embarrassment during interaction."
+    },
+    {
+      "term": "Protective practice",
+      "aliases": [
+        "protective practice",
+        "protective practices"
+      ],
+      "explain": "Tactful behavior by an audience—such as looking away from a slip or offering an easy exit—that helps a performer save face and keeps an encounter from breaking down."
+    },
+    {
+      "term": "Looking-glass self",
+      "aliases": [
+        "looking-glass self",
+        "Looking-glass self"
+      ],
+      "explain": "Charles Horton Cooley's 1902 concept that individuals develop their sense of self by imagining how they appear to others and how others judge that appearance."
+    },
+    {
+      "term": "Symbolic interactionism",
+      "aliases": [
+        "symbolic interactionism",
+        "Symbolic interactionism"
+      ],
+      "explain": "A sociological tradition rooted in George Herbert Mead's work that studies how people create meaning and build a sense of self through everyday face-to-face symbols and interaction."
+    },
+    {
+      "term": "Dramatism",
+      "aliases": [
+        "dramatism",
+        "Dramatism"
+      ],
+      "explain": "Kenneth Burke's 1945 method of analyzing human motivation and language through dramatic terms (act, scene, agent, agency, purpose), which influenced Goffman."
+    },
+    {
+      "term": "Total institution",
+      "aliases": [
+        "total institution",
+        "Total institution"
+      ],
+      "explain": "Goffman's term from Asylums (1961) for an enclosed place—such as a mental hospital, prison or barracks—where residents live under one authority with almost no private back stage."
+    },
+    {
+      "term": "Surface acting",
+      "aliases": [
+        "surface acting",
+        "Surface acting"
+      ],
+      "explain": "Arlie Russell Hochschild's term for adjusting outward expressions such as smiles or tone of voice without changing one's actual inner feelings."
+    },
+    {
+      "term": "Deep acting",
+      "aliases": [
+        "deep acting",
+        "Deep acting"
+      ],
+      "explain": "Arlie Russell Hochschild's term for actively working on one's own emotions—trying to genuinely feel warmth or calm—so that an expected social performance becomes authentic."
+    },
+    {
+      "term": "Middle region",
+      "aliases": [
+        "middle region",
+        "Middle region"
+      ],
+      "explain": "Joshua Meyrowitz's term for the blurred social zone created by electronic media like television, where audiences see semi-private behavior that used to stay backstage."
+    },
+    {
+      "term": "Context collapse",
+      "aliases": [
+        "context collapse",
+        "Context collapse"
+      ],
+      "explain": "The flattening of multiple distinct social audiences—such as family, coworkers, friends and strangers—into a single online space, making audience segregation difficult."
+    },
+    {
+      "term": "Mianzi",
+      "aliases": [
+        "Mianzi",
+        "mianzi",
+        "面子"
+      ],
+      "explain": "In Hu Hsien-chin's analysis of Chinese social life, prestige and reputation earned through achievement, status and social standing."
+    },
+    {
+      "term": "Lian",
+      "aliases": [
+        "Lian",
+        "lian",
+        "臉"
+      ],
+      "explain": "In Hu Hsien-chin's analysis of Chinese social life, the community's confidence in a person's basic moral integrity and decency."
+    },
+    {
+      "term": "Erving Goffman",
+      "aliases": [
+        "Erving Goffman",
+        "Goffman"
+      ],
+      "explain": "Canadian-born American sociologist (1922–1982) who created dramaturgical analysis and wrote The Presentation of Self in Everyday Life, Asylums and Stigma."
+    },
+    {
+      "term": "The Presentation of Self in Everyday Life",
+      "aliases": [
+        "The Presentation of Self in Everyday Life"
+      ],
+      "explain": "Erving Goffman's landmark book (first published in Edinburgh in 1956, U.S. edition 1959) introducing dramaturgy, impression management, front stage and back stage."
+    },
+    {
+      "term": "Communication Conduct in an Island Community",
+      "aliases": [
+        "Communication Conduct in an Island Community"
+      ],
+      "explain": "Goffman's 1953 University of Chicago doctoral dissertation based on his 1949–1951 fieldwork on the Shetland island of Unst."
+    },
+    {
+      "term": "Asylums",
+      "aliases": [
+        "Asylums"
+      ],
+      "explain": "Erving Goffman's 1961 book on mental hospitals and total institutions, based on his fieldwork at St. Elizabeths Hospital in Washington, D.C."
+    },
+    {
+      "term": "Stigma",
+      "aliases": [
+        "Stigma"
+      ],
+      "explain": "Erving Goffman's 1963 book examining how people with socially discredited or concealable attributes manage identity and information in everyday life."
+    },
+    {
+      "term": "Where the Action Is",
+      "aliases": [
+        "Where the Action Is"
+      ],
+      "explain": "Erving Goffman's 1967 essay (collected in Interaction Ritual) analyzing gambling, risk-taking and character under pressure, informed by his time in Las Vegas casinos."
+    },
+    {
+      "term": "Charles Horton Cooley",
+      "aliases": [
+        "Charles Horton Cooley",
+        "Cooley"
+      ],
+      "explain": "American sociologist (1864–1929), author of Human Nature and the Social Order (1902), who introduced the concept of the looking-glass self."
+    },
+    {
+      "term": "Human Nature and the Social Order",
+      "aliases": [
+        "Human Nature and the Social Order"
+      ],
+      "explain": "Charles Horton Cooley's 1902 book arguing that society and the individual self shape each other through imagined perception."
+    },
+    {
+      "term": "George Herbert Mead",
+      "aliases": [
+        "George Herbert Mead",
+        "Mead"
+      ],
+      "explain": "American philosopher and sociologist (1863–1931) whose ideas on role-taking and social interaction laid the foundation for symbolic interactionism."
+    },
+    {
+      "term": "Mind, Self, and Society",
+      "aliases": [
+        "Mind, Self, and Society"
+      ],
+      "explain": "The 1934 book compiled from George Herbert Mead's University of Chicago lectures, a foundational text of symbolic interactionism."
+    },
+    {
+      "term": "Kenneth Burke",
+      "aliases": [
+        "Kenneth Burke",
+        "Burke"
+      ],
+      "explain": "American literary theorist (1897–1993) who developed dramatism in A Grammar of Motives (1945) and influenced Goffman's use of theatrical concepts."
+    },
+    {
+      "term": "A Grammar of Motives",
+      "aliases": [
+        "A Grammar of Motives"
+      ],
+      "explain": "Kenneth Burke's 1945 book introducing dramatism as a framework for analyzing human action and persuasion."
+    },
+    {
+      "term": "George Orwell",
+      "aliases": [
+        "George Orwell",
+        "Orwell"
+      ],
+      "explain": "English writer (1903–1950) whose account of Paris hotel waiters in Down and Out in Paris and London was quoted by Goffman to illustrate front-stage and back-stage shifts."
+    },
+    {
+      "term": "Down and Out in Paris and London",
+      "aliases": [
+        "Down and Out in Paris and London"
+      ],
+      "explain": "George Orwell's 1933 memoir of poverty and kitchen work in Paris and London, containing the famous swinging-door waiter scene cited by Goffman."
+    },
+    {
+      "term": "Yves Winkin",
+      "aliases": [
+        "Yves Winkin",
+        "Winkin"
+      ],
+      "explain": "Belgian sociologist and Goffman biographer who interviewed Unst residents in 1988 about Goffman's 1949–1951 fieldwork."
+    },
+    {
+      "term": "Charlotte Mouat",
+      "aliases": [
+        "Charlotte Mouat"
+      ],
+      "explain": "Owner and manager of the Springfield Hotel in Baltasound on Unst, where Erving Goffman lived and conducted fieldwork from 1949 to 1951."
+    },
+    {
+      "term": "Arlie Russell Hochschild",
+      "aliases": [
+        "Arlie Russell Hochschild",
+        "Hochschild"
+      ],
+      "explain": "American sociologist who introduced emotional labor in The Managed Heart (1983) and critiqued Goffman for focusing on surface acting rather than deep emotional management."
+    },
+    {
+      "term": "The Managed Heart",
+      "aliases": [
+        "The Managed Heart"
+      ],
+      "explain": "Arlie Russell Hochschild's 1983 book on flight attendants, bill collectors and emotional labor, contrasting surface acting with deep acting."
+    },
+    {
+      "term": "Joshua Meyrowitz",
+      "aliases": [
+        "Joshua Meyrowitz",
+        "Meyrowitz"
+      ],
+      "explain": "American media scholar who extended Goffman's front- and back-stage analysis to television in No Sense of Place (1985)."
+    },
+    {
+      "term": "No Sense of Place",
+      "aliases": [
+        "No Sense of Place"
+      ],
+      "explain": "Joshua Meyrowitz's 1985 book showing how electronic media reshape social roles by blurring physical front stages and back stages."
+    },
+    {
+      "term": "Bernie Hogan",
+      "aliases": [
+        "Bernie Hogan",
+        "Hogan"
+      ],
+      "explain": "Sociologist whose 2010 article updated Goffman for social media by distinguishing live performances from curated online exhibitions."
+    },
+    {
+      "term": "Alice E. Marwick",
+      "aliases": [
+        "Alice E. Marwick",
+        "Alice Marwick",
+        "Marwick"
+      ],
+      "explain": "Media scholar who, with danah boyd, analyzed Twitter users, imagined audiences and context collapse in a landmark 2011 study."
+    },
+    {
+      "term": "danah boyd",
+      "aliases": [
+        "danah boyd",
+        "boyd"
+      ],
+      "explain": "Technology and social media researcher who, with Alice Marwick, studied how social platforms flatten separate audiences into one front stage."
+    },
+    {
+      "term": "Hu Hsien-chin",
+      "aliases": [
+        "Hu Hsien-chin",
+        "胡先晉"
+      ],
+      "explain": "Chinese anthropologist (1910–1991) whose 1944 American Anthropologist essay 'The Chinese Concepts of \"Face\"' distinguished mianzi from lian and shaped Goffman's face-work theory."
+    },
+    {
+      "term": "Martin Yang",
+      "aliases": [
+        "Martin Yang"
+      ],
+      "explain": "Chinese-American rural sociologist (楊懋春, 1904–1988) whose 1945 ethnography A Chinese Village was also cited in Western discussions of Chinese face and social rituals."
+    },
+    {
+      "term": "A Chinese Village",
+      "aliases": [
+        "A Chinese Village"
+      ],
+      "explain": "Martin Yang's 1945 ethnography of Taitou in Shandong province, an early English-language study of Chinese village social life and face."
+    }
+  ]
+}
