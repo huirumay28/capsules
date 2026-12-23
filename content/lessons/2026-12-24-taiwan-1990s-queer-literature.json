@@ -1,0 +1,958 @@
+{
+  "slug": "taiwan-1990s-queer-literature",
+  "date": "2026-12-24",
+  "subject": "literature",
+  "related": [
+    "new-queer-cinema",
+    "feminist-science-fiction",
+    "taiwan-womens-fiction",
+    "taiwan-nativist-literature",
+    "shanghai-modernism-eileen-chang",
+    "japanese-i-novel",
+    "confessional-poetry",
+    "tongzhi-hotline",
+    "taiwan-gender-equity-education-association",
+    "awakening-foundation",
+    "taiwan-new-cinema",
+    "taiwan-womens-movement"
+  ],
+  "title": "Taiwan's 1990s Queer Literature: Crystal Boys, Qiu Miaojin, Chu T'ien-wen and the Invention of 酷兒",
+  "dek": "In the decade after martial law ended in 1987, a group of young Taiwanese writers, most of them in their twenties, wrote openly about gay and lesbian lives and won the island's biggest literary prizes for it. They gave Taiwan new words for itself, such as 拉子 and 酷兒, and their books became the foundation of what scholars now call tongzhi literature.",
+  "era": "c. 1983–2000, from the book edition of Pai Hsien-yung's Crystal Boys (1983) through Ling Yan's The Silent Thrush (1990), Chu T'ien-wen's Notes of a Desolate Man and Qiu Miaojin's Notes of a Crocodile (both 1994), to Chen Xue, Chi Ta-wei and the gay and lesbian movement of the late 1990s.",
+  "reading_minutes": 22,
+  "thumb": null,
+  "hero": null,
+  "honesty": "This lesson keeps to facts documented in the Chinese Wikipedia articles on 孽子, 鱷魚手記, 邱妙津, 蒙馬特遺書, 荒人手記, 紀大偉, 陳雪 and 童女之舞; the English Wikipedia articles on Qiu Miaojin, Notes of a Crocodile, Chu T'ien-wen, The Wedding Banquet, Vive L'Amour, Gender Trouble and LGBTQ rights in Taiwan; Wenhsun magazine's essay on 失聲畫眉; the udn 報時光 article on the 常德街事件; and a BIOS monthly essay on 1990s lesbian image history. The account of the 1994 酷兒 translation comes from a secondary summary of 島嶼邊緣 issue 10 and is given in general terms. Chi Ta-wei, whose history of tongzhi literature is cited here, was publicly accused of sexual harassment in 2023, as the Chinese Wikipedia article on him records. It is text only today, with no images.",
+  "timeline": [
+    {
+      "year": "1960",
+      "label": "Modern Literature",
+      "detail": "Pai Hsien-yung and his classmates at National Taiwan University found the magazine 現代文學 (Modern Literature)."
+    },
+    {
+      "year": "1977",
+      "label": "Crystal Boys begins",
+      "detail": "Pai Hsien-yung starts serialising 孽子 in 現代文學 in July; the second half runs in Singapore's 南洋商報 until 1981."
+    },
+    {
+      "year": "1983",
+      "label": "Crystal Boys as a book",
+      "detail": "遠景出版社 publishes 孽子 in Taipei as a single volume."
+    },
+    {
+      "year": "1986",
+      "label": "Crystal Boys on film",
+      "detail": "Director 虞戡平 releases a film adaptation of 孽子."
+    },
+    {
+      "year": "1987",
+      "label": "Martial law ends",
+      "detail": "Martial law in Taiwan is lifted on 15 July after 38 years."
+    },
+    {
+      "year": "1989",
+      "label": "Crystal Boys in English",
+      "detail": "Howard Goldblatt's English translation is published in San Francisco by Gay Sunshine Press."
+    },
+    {
+      "year": "1990",
+      "label": "The Silent Thrush",
+      "detail": "Ling Yan's novel about women in a 歌仔戲 troupe wins Taiwan's first million-dollar novel prize."
+    },
+    {
+      "year": "1990",
+      "label": "Between Us",
+      "detail": "我們之間, described as Taiwan's first lesbian group, is founded."
+    },
+    {
+      "year": "1990",
+      "label": "Gender Trouble",
+      "detail": "Judith Butler publishes Gender Trouble in the United States."
+    },
+    {
+      "year": "1991",
+      "label": "Maiden Dance",
+      "detail": "Tsao Li-chuan's story 童女之舞 wins first prize in the United Daily News short-story award."
+    },
+    {
+      "year": "1992",
+      "label": "The Haven bar",
+      "detail": "Journalists secretly film customers at a Taipei lesbian bar, and 我們之間 issues a statement condemning it."
+    },
+    {
+      "year": "1993",
+      "label": "The Wedding Banquet",
+      "detail": "Ang Lee's film about a gay Taiwanese man in New York wins the Golden Bear in Berlin."
+    },
+    {
+      "year": "1994",
+      "label": "酷兒",
+      "detail": "Issue 10 of 島嶼邊緣 (Isle Margin) publishes a special section titled 「酷兒QUEER」."
+    },
+    {
+      "year": "1994",
+      "label": "Notes of a Desolate Man",
+      "detail": "Chu T'ien-wen's 荒人手記 wins the first China Times Million-Dollar Novel Prize."
+    },
+    {
+      "year": "1994",
+      "label": "Notes of a Crocodile",
+      "detail": "Qiu Miaojin's 鱷魚手記 is published by 時報文化."
+    },
+    {
+      "year": "1995",
+      "label": "Two debuts and a death",
+      "detail": "Chen Xue publishes 惡女書; Chi Ta-wei's 膜 wins the United Daily News novella prize; Qiu Miaojin dies in Paris on 25 June."
+    },
+    {
+      "year": "1996",
+      "label": "Last Words from Montmartre",
+      "detail": "Qiu Miaojin's final novel, 蒙馬特遺書, is published posthumously in May."
+    },
+    {
+      "year": "1997",
+      "label": "Changde Street",
+      "detail": "On the night of 30 July police surround and register 40 to 50 gay men on 常德街 in Taipei."
+    },
+    {
+      "year": "1998",
+      "label": "Maiden Dance collected",
+      "detail": "Tsao Li-chuan publishes her first collection, 童女之舞."
+    },
+    {
+      "year": "2003",
+      "label": "Pride and television",
+      "detail": "The first Taiwan Pride is held in Taipei, and Public Television broadcasts a series based on 孽子."
+    },
+    {
+      "year": "2017",
+      "label": "Interpretation No. 748",
+      "detail": "On 24 May the Judicial Yuan rules that the marriage law is unconstitutional because it excludes same-sex couples."
+    },
+    {
+      "year": "2019",
+      "label": "Marriage equality",
+      "detail": "Same-sex marriage becomes legal in Taiwan on 24 May, the first such law in Asia."
+    }
+  ],
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "Silence, a park and one great novel",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Before the late 1980s, Taiwan had very little public writing about gay and lesbian life. The island was under martial law from 1949 to 1987, newspapers and publishers worked under censorship, and homosexuality was talked about, when it was talked about at all, as a sickness, a crime story or a moral scandal. There was no law that made sex between men a crime in Taiwan, but the police could and did harass people under vaguer rules about public order, and most gay men and lesbians lived carefully hidden lives."
+        },
+        {
+          "type": "p",
+          "text": "The one great exception was Pai Hsien-yung. In 1960, as a student at National Taiwan University, he and his classmates founded the magazine 現代文學 (Modern Literature), which introduced Taiwanese readers to Kafka, Joyce and other Western modernists. Pai later moved to the United States, and in July 1977 he began serialising a novel called 孽子 in that magazine. The second half appeared in Singapore's 南洋商報, and the complete book was published in Taipei in 1983. In English it is called Crystal Boys."
+        },
+        {
+          "type": "p",
+          "text": "Crystal Boys follows a teenager named 李青 who is thrown out by his father and joins the community of young gay men who gather at night around the lotus pond in Taipei's New Park (台北新公園), the park now called 二二八和平公園. The boys have their own hierarchy, their own legends and their own protectors, and they spend much of the book hiding from the police. The title word 孽子 means something like 'sinful son' or 'unfilial son', and the novel is as much about fathers and families as it is about desire."
+        },
+        {
+          "type": "p",
+          "text": "The book was a success, but it remained alone for years. It was filmed in 1986 by 虞戡平, translated into English by Howard Goldblatt in 1989 and into French in 1995, and its New Park became the founding landscape of Taiwanese gay writing. Later writers kept returning to it, either to honour it or to argue with its sad and secretive picture of gay life."
+        }
+      ]
+    },
+    {
+      "id": "opening",
+      "kicker": "The opening",
+      "title": "After martial law: new freedoms, new prizes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Martial law was lifted on 15 July 1987. Over the next few years Taiwan gained a free press, opposition parties, a booming publishing industry and a lively student movement. Newspapers competed by running large literary prizes, and two of them, the China Times (中國時報) and the United Daily News (聯合報), became the most important gatekeepers of literary reputation on the island. Many of the books in this lesson first came to public attention because they won one of these prizes."
+        },
+        {
+          "type": "p",
+          "text": "Activists also began to organise. In 1990 a group of women founded 我們之間 (Between Us), usually described as the first lesbian organisation in Taiwan. In 1992 journalists secretly filmed customers at a Taipei lesbian bar called Haven and made the footage public, and 我們之間 issued a public statement condemning the exposure. The episode showed how fragile the new openness was: women could now gather, but being seen could still cost them their jobs and families. In 1993 students at National Taiwan University formed a gay student society, known as Gay Chat, one of the first campus groups of its kind."
+        },
+        {
+          "type": "p",
+          "text": "The same years brought gay stories onto Taiwanese cinema screens. Ang Lee's The Wedding Banquet (喜宴), about a gay Taiwanese man in New York who stages a fake wedding to please his parents, won the Golden Bear at the Berlin Film Festival in 1993. Tsai Ming-liang's Vive L'Amour (愛情萬歲), which includes a lonely young man's quiet desire for another man, won the Golden Lion at Venice in 1994. Writers and filmmakers were working in the same city, reading the same theory and often drinking in the same cafés."
+        }
+      ]
+    },
+    {
+      "id": "silent-thrush",
+      "kicker": "Deep dive",
+      "title": "Ling Yan's The Silent Thrush and the women of the opera troupe",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The first major prize of the new decade went to a lesbian story that many readers have since forgotten. Ling Yan (凌煙) set her novel in a 歌仔戲 troupe, the Taiwanese-language opera that performed at temple festivals across the countryside. The novel 失聲畫眉 (The Silent Thrush) describes the hard lives of the actresses in such a troupe, including women who play male roles on stage and form romantic relationships with other women off stage. In 1990 it won what Wenhsun magazine calls Taiwan's first million-dollar novel prize."
+        },
+        {
+          "type": "p",
+          "text": "The book is a 鄉土 or nativist novel as much as a lesbian one. It shows a declining rural art form, poor working women, and a society that is not ready to hear about either. In 1992 the director 江浪 made it into a film, which Wenhsun describes as Taiwan's first nativist lesbian film; it was withdrawn from cinemas after about a week, after poor ticket sales and much controversy. The critic who wrote the Wenhsun essay argues that the story of The Silent Thrush shows that the political 'lifting of martial law' in 1987 did not automatically lift the taboos around sex and around women's bodies."
+        },
+        {
+          "type": "p",
+          "text": "Around the same time Tsao Li-chuan (曹麗娟) published 童女之舞 (Maiden Dance), a story about two schoolgirls whose intense friendship turns into love that neither of them can live out. It won first prize in the 13th United Daily News short-story award in 1991. Tsao did not publish her first book, also called 童女之舞, until 1998."
+        }
+      ]
+    },
+    {
+      "id": "desolate-man",
+      "kicker": "Deep dive",
+      "title": "Chu T'ien-wen's Notes of a Desolate Man",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chu T'ien-wen (朱天文) was already one of Taiwan's best-known writers when she turned to a gay subject. She came from a famous literary family, had written fiction since her teens and had co-written screenplays for Hou Hsiao-hsien, including A City of Sadness. According to her own account of the book, she had abandoned a long novel about women and eroticism when a gay male friend fell into a deep depression and confided in her. In October 1992 she began a new novel narrated by a gay man, and she finished it on 23 February 1994."
+        },
+        {
+          "type": "p",
+          "text": "The result was 荒人手記 (Notes of a Desolate Man). Its narrator is a middle-aged gay man in Taipei who looks back on his lovers, mourns a friend dying of AIDS and fills page after page with reflections on time, colour, perfume, film, philosophy and death. There is little plot. The book reads at times like a long essay, and one judge of the prize complained that it contained too much unnecessary narration. In June 1994 it nevertheless won the first China Times Million-Dollar Novel Prize."
+        },
+        {
+          "type": "p",
+          "text": "Notes of a Desolate Man was praised for its style and argued over for its politics. Some gay readers felt that a straight woman writing in a gay man's voice had produced a figure who was lonely, self-hating and cut off from any community, and that the book praised the mainstream family values it seemed to stand apart from. Chu T'ien-wen answered in her prize speech that the gay narrator was a way of writing about anyone who could not bear the present. The novel was translated into English in 1999 by Howard Goldblatt and Sylvia Li-chun Lin, and later into Japanese, German and Korean."
+        }
+      ]
+    },
+    {
+      "id": "qiu",
+      "kicker": "Deep dive",
+      "title": "Qiu Miaojin: Notes of a Crocodile and Last Words from Montmartre",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Qiu Miaojin (邱妙津) was born in 彰化 on 29 May 1969. She went to 北一女, Taipei's top girls' high school, and graduated in psychology from National Taiwan University in 1991. She worked as a counsellor and as a journalist for the news magazine 新新聞, published a collection of stories called 鬼的狂歡 in 1991, and in 1992 went to Paris to study clinical psychology, later moving into feminist studies at the University of Paris VIII."
+        },
+        {
+          "type": "p",
+          "text": "Her first novel, 鱷魚手記 (Notes of a Crocodile), was published in 1994. It is made up of eight notebooks, one for each semester of a university degree, and is narrated by a young woman at National Taiwan University who calls herself 拉子. Lazi is in love with a girl named 水伶, and the book follows her shame, desire and confusion as she pushes away the people she loves. Running alongside this story is a strange comic fable about a crocodile who lives in Taipei disguised in a human suit, whom the newspapers and television treat as a curiosity. Readers have usually taken the crocodile as an image of the hidden lesbian, although Chi Ta-wei pointed out that the novel never says so directly."
+        },
+        {
+          "type": "p",
+          "text": "Notes of a Crocodile won a China Times literary prize and became one of the most important lesbian novels in Chinese. It gave lesbian readers a vocabulary: the word 拉子, and the word 鱷魚 itself, were taken up as names that Taiwanese lesbians used for themselves, replacing the clinical 女同性戀者."
+        },
+        {
+          "type": "p",
+          "text": "Between March and June 1995, in Paris, Qiu wrote 蒙馬特遺書 (Last Words from Montmartre), a novel in the form of twenty letters to a former lover, which can be read in any order. On 25 June 1995 she took her own life in her Paris apartment. She was 26. The book was published in May 1996 by 聯合文學 and made her a legend for a generation of young readers. Her two novels were later translated into English for New York Review Books Classics, Last Words from Montmartre by Ari Larissa Heinrich in 2014 and Notes of a Crocodile by Bonnie Huie in 2017. The Chinese Wikipedia article on Qiu notes that she and Eileen Chang are the only two modern Chinese-language writers on that series' list."
+        }
+      ]
+    },
+    {
+      "id": "queer",
+      "kicker": "The new generation",
+      "title": "酷兒: Chi Ta-wei, Hung Ling, Chen Xue and the queer turn",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In 1994 the radical cultural magazine 島嶼邊緣 (Isle Margin) devoted part of its tenth issue to a special section called 「酷兒QUEER」. The young writers Chi Ta-wei (紀大偉), Hung Ling (洪凌) and 但唐謨 introduced American queer theory to Taiwanese readers and translated the English word queer as 酷兒, literally 'cool kid'. In English, queer had been an insult that activists took back; Taiwan had no such history, and the translators considered and rejected harsher options such as 怪胎 ('freak'). The new word sounded playful, youthful and rebellious, and it quickly spread."
+        },
+        {
+          "type": "p",
+          "text": "The 酷兒 writers were different from Pai Hsien-yung and Chu T'ien-wen in tone. They were mostly born around 1970, they read Judith Butler and Eve Sedgwick, and they were less interested in sad, hidden lives than in mixing sex, gender, science fiction, horror and parody. Chi Ta-wei's novella 膜 (The Membranes), a science-fiction story about a woman living under the sea in a future world, won the United Daily News novella prize in 1995 and appeared as a book in 1996; it is discussed more fully in the lesson on feminist science fiction. Hung Ling wrote fantastic and vampire fiction alongside her criticism."
+        },
+        {
+          "type": "p",
+          "text": "Chen Xue (陳雪), born in 1970, published her first book, the story collection 惡女書 (Book of Evil Women), in 1995. Its stories about desire between women, family violence and memory were frank in a way that shocked many readers. Chen went on to become one of Taiwan's most productive novelists, with books such as 橋上的孩子 (2004) and the essay collection 像我這樣的一個拉子, whose title borrows Qiu Miaojin's word."
+        },
+        {
+          "type": "p",
+          "text": "In 2017 Chi Ta-wei published 同志文學史：台灣的發明 (A Queer Invention in Taiwan: A History of Tongzhi Literature), which argues that Taiwanese tongzhi literature was not simply imported from the West but invented in Taiwan, out of local newspapers, prizes, translations and arguments. The word 同志 itself, meaning 'comrade', had been borrowed from political language and used for gay people by Hong Kong cultural figures in the late 1980s before it spread to Taiwan."
+        }
+      ]
+    },
+    {
+      "id": "street",
+      "kicker": "Literature and the street",
+      "title": "From the page to protest",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The books did not stay on the page. In the 1990s Taiwan's lesbian and gay groups worked closely, and sometimes uneasily, with the women's movement, and the same young intellectuals wrote novels, edited magazines and organised campaigns. The BIOS monthly essay on this period describes both the alliance with the women's movement and the later splits over sexual liberation and sex work."
+        },
+        {
+          "type": "p",
+          "text": "On the night of 30 July 1997, armed police surrounded 40 to 50 gay men on 常德街, the street beside New Park, forced them to hand over their identity cards, took them to the police station, and registered and photographed them. One officer was reported as saying that the police meant to use these checks so that nobody would go to Changde Street any more. The 常德街事件 became a turning point. In August 1997 gay activists and the Awakening Foundation (婦女新知基金會) held a public hearing titled 'Whose public order? Whose human rights?'. The park that Crystal Boys had made famous became the site of organised protest."
+        },
+        {
+          "type": "p",
+          "text": "In 1998 the Taiwan Tongzhi Hotline (台灣同志諮詢熱線) was founded, and in 2003 the first Taiwan Pride was held in Taipei. That same year Public Television broadcast a series based on 孽子 directed by 曹瑞原, which won several Golden Bell Awards and was watched closely by gay audiences in Taiwan, mainland China and Hong Kong. The long road from those years to the Judicial Yuan's Interpretation No. 748 in 2017 and legal same-sex marriage on 24 May 2019 is covered in the lessons on the Tongzhi Hotline and the Taiwan Gender Equity Education Association."
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere",
+      "title": "What was happening in the United States, Hong Kong, China and Japan",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Taiwan's queer decade ran almost exactly in parallel with a similar burst in the United States. In 1990 Judith Butler published Gender Trouble, which argued that gender is performative, and Eve Kosofsky Sedgwick published Epistemology of the Closet; the term 'queer theory' was introduced by Teresa de Lauretis at around the same time. In 1992 the critic B. Ruby Rich named the 'New Queer Cinema' of Todd Haynes, Gregg Araki and others. The Taiwanese 酷兒 writers read these books almost as soon as they appeared, which is why Taiwan's queer literature and American queer theory feel like conversations held in the same room."
+        },
+        {
+          "type": "p",
+          "text": "The rest of the Chinese-speaking world moved at different speeds. Hong Kong decriminalised sex between men in 1991. In mainland China, the crime of 'hooliganism', which had been used against gay men, was removed from the criminal law in 1997, and homosexuality was removed from the Chinese classification of mental disorders in 2001; the writer Wang Xiaobo co-wrote the screenplay of Zhang Yuan's film East Palace, West Palace (東宮西宮, 1996), set among gay men in a Beijing park, which was not shown in mainland cinemas. Crystal Boys, meanwhile, was published in full in mainland editions from the late 1980s onward."
+        },
+        {
+          "type": "p",
+          "text": "In Japan, Yoshimoto Banana's bestseller Kitchen (1988) included Eriko, a transgender woman who raises her son, and the early 1990s brought what the Japanese press called a 'gay boom' in magazines and television. Compared with these places, Taiwan's distinctive feature was the role of the newspaper prize system: gay and lesbian novels were not only published but crowned by the mainstream literary establishment, which gave them a public authority they rarely had elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "From tongzhi literature to marriage equality",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "By 2000 tongzhi literature was a recognised field in Taiwanese universities, with courses, anthologies and dissertations on Pai Hsien-yung, Chu T'ien-wen, Qiu Miaojin and Chen Xue. The death of the teenager 葉永鋕 in April 2000, after years of bullying at school for being seen as feminine, pushed the debate from literature into education policy and led to the Gender Equity Education Act of 2004, which the TGEEA lesson covers in detail."
+        },
+        {
+          "type": "p",
+          "text": "The 1990s writers continue to shape how Taiwan talks about itself. 拉子 and its later form 拉拉 spread to Hong Kong and mainland China, Qiu Miaojin's books are read by young women in Chinese and in English, and Chen Xue and Chi Ta-wei remain active, Chen as a novelist and Chi as a scholar. When Taiwan became the first place in Asia to legalise same-sex marriage in 2019, many commentators pointed back to this decade, when a few young writers first made gay and lesbian lives visible in print."
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "kicker": "The idea",
+      "title": "Why this matters",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Taiwan's queer literature grew directly out of democratisation: once martial law ended, newspapers, prizes and small magazines gave writers a public space that had not existed before.",
+            "The mainstream prize system mattered. The Silent Thrush, Notes of a Desolate Man, Notes of a Crocodile and The Membranes all won major awards, which gave tongzhi writing a legitimacy that took much longer to win in many other countries.",
+            "Language was part of the politics. 同志, 拉子 and 酷兒 were all new words in the 1990s, and each one carried a different attitude: comradeship, private self-naming, and playful rebellion.",
+            "Many of the key works were written in diary, notebook or letter form, which links them to the Japanese I-novel and to confessional poetry, and which made readers feel they were hearing a real person speak.",
+            "Lesbian writing was at the centre of the movement rather than at its edge, partly because of the close and sometimes tense relationship with Taiwan's women's movement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "kicker": "Think about it",
+      "title": "A question to take with you",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "Qiu Miaojin's narrator calls herself 拉子, and the 1994 translators chose 酷兒 over 怪胎. If you had to choose a single Chinese word for a group you belong to, would you want it to sound serious, private, defiant or playful, and why?"
+        }
+      ]
+    }
+  ],
+  "fun_fact": {
+    "title": "How 拉子 became 拉拉",
+    "text": "The word 拉子, which Qiu Miaojin gave to the narrator of Notes of a Crocodile in 1994, was taken up by Taiwanese lesbians as a name for themselves. Its offshoot 拉拉 then spread across Hong Kong and mainland China, so a word invented for a fictional NTU student in a crocodile novel is now everyday slang for lesbians across much of the Chinese-speaking world."
+  },
+  "watch": [
+    {
+      "title": "The Wedding Banquet — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Wedding_Banquet",
+      "note": "Ang Lee's 1993 Golden Bear winner about a gay Taiwanese man in New York."
+    },
+    {
+      "title": "Vive L'Amour — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vive_L%27Amour",
+      "note": "Tsai Ming-liang's 1994 Golden Lion winner, made in the same Taipei as these novels."
+    }
+  ],
+  "read": [
+    {
+      "title": "維基百科 — 孽子",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AD%BD%E5%AD%90",
+      "note": "Publication history, translations and adaptations of Crystal Boys."
+    },
+    {
+      "title": "Wikipedia — Crystal Boys",
+      "url": "https://en.wikipedia.org/wiki/Crystal_Boys",
+      "note": "An English overview of Pai Hsien-yung's novel."
+    },
+    {
+      "title": "維基百科 — 荒人手記",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8D%92%E4%BA%BA%E6%89%8B%E8%A8%98",
+      "note": "How Chu T'ien-wen wrote the book, the prize and the debate."
+    },
+    {
+      "title": "Wikipedia — Chu T'ien-wen",
+      "url": "https://en.wikipedia.org/wiki/Chu_T%27ien-wen",
+      "note": "Her career, screenplays and translations."
+    },
+    {
+      "title": "維基百科 — 邱妙津",
+      "url": "https://zh.wikipedia.org/wiki/%E9%82%B1%E5%A6%99%E6%B4%A5",
+      "note": "Qiu Miaojin's life and works."
+    },
+    {
+      "title": "Wikipedia — Qiu Miaojin",
+      "url": "https://en.wikipedia.org/wiki/Qiu_Miaojin",
+      "note": "English overview with translation details."
+    },
+    {
+      "title": "維基百科 — 鱷魚手記",
+      "url": "https://zh.wikipedia.org/wiki/%E9%B1%B7%E9%AD%9A%E6%89%8B%E8%A8%98",
+      "note": "The structure of the novel and the origin of 拉子."
+    },
+    {
+      "title": "Wikipedia — Notes of a Crocodile",
+      "url": "https://en.wikipedia.org/wiki/Notes_of_a_Crocodile",
+      "note": "English article with critical references."
+    },
+    {
+      "title": "維基百科 — 蒙馬特遺書",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%99%E9%A6%AC%E7%89%B9%E9%81%BA%E6%9B%B8",
+      "note": "Qiu Miaojin's final novel."
+    },
+    {
+      "title": "維基百科 — 紀大偉",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B4%80%E5%A4%A7%E5%81%89",
+      "note": "Chi Ta-wei, 膜 and his history of tongzhi literature."
+    },
+    {
+      "title": "維基百科 — 陳雪",
+      "url": "https://zh.wikipedia.org/wiki/%E9%99%B3%E9%9B%AA",
+      "note": "Chen Xue's books from 惡女書 onward."
+    },
+    {
+      "title": "維基百科 — 童女之舞",
+      "url": "https://zh.wikipedia.org/wiki/%E7%AB%A5%E5%A5%B3%E4%B9%8B%E8%88%9E",
+      "note": "Tsao Li-chuan's prize-winning story and collection."
+    },
+    {
+      "title": "文訊 — 台灣首部鄉土女同志小說與改編電影：《失聲畫眉》",
+      "url": "https://www.wenhsun.com.tw/focusite/detail/463",
+      "note": "An essay on Ling Yan's novel, its film and the controversy."
+    },
+    {
+      "title": "報時光 — 1997年的「常德街事件」",
+      "url": "https://time.udn.com/udntime/story/122833/8193216",
+      "note": "The police raid on Changde Street and the hearing that followed."
+    },
+    {
+      "title": "BIOS monthly — 九〇年代的拉子末世憂鬱",
+      "url": "https://www.biosmonthly.com/article/11350",
+      "note": "Qiu Miaojin and 1990s lesbian images and groups in Taiwan."
+    },
+    {
+      "title": "Wikipedia — LGBTQ rights in Taiwan",
+      "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Taiwan",
+      "note": "From Pride in 2003 to Interpretation No. 748 and marriage equality."
+    },
+    {
+      "title": "Wikipedia — Gender Trouble",
+      "url": "https://en.wikipedia.org/wiki/Gender_Trouble",
+      "note": "Judith Butler's 1990 book, read closely by the 酷兒 writers."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "tongzhi literature",
+      "aliases": [
+        "同志文學"
+      ],
+      "explain": "同志文學, the term used in Taiwan for literature about gay, lesbian and other queer lives."
+    },
+    {
+      "term": "同志",
+      "aliases": [
+        "tongzhi"
+      ],
+      "explain": "Literally 'comrade'; borrowed from political language and used for gay people, first in Hong Kong in the late 1980s and then in Taiwan."
+    },
+    {
+      "term": "酷兒",
+      "aliases": [
+        "queer"
+      ],
+      "explain": "The Taiwanese translation of the English word queer, introduced in 1994 in 島嶼邊緣; literally 'cool kid'."
+    },
+    {
+      "term": "拉子",
+      "aliases": [
+        "Lazi"
+      ],
+      "explain": "Qiu Miaojin's narrator's name in Notes of a Crocodile, which Taiwanese lesbians took up as a name for themselves."
+    },
+    {
+      "term": "拉拉",
+      "aliases": [],
+      "explain": "A later form of 拉子 used for lesbians in Hong Kong and mainland China."
+    },
+    {
+      "term": "martial law",
+      "aliases": [
+        "martial law was lifted"
+      ],
+      "explain": "Military rule in Taiwan from 1949 until 15 July 1987, under which speech, publishing and assembly were tightly controlled."
+    },
+    {
+      "term": "Pai Hsien-yung",
+      "aliases": [
+        "白先勇",
+        "Pai"
+      ],
+      "explain": "白先勇, Taiwanese writer who co-founded 現代文學 in 1960 and wrote Crystal Boys."
+    },
+    {
+      "term": "現代文學",
+      "aliases": [
+        "Modern Literature"
+      ],
+      "explain": "Modern Literature, a magazine founded in 1960 by National Taiwan University students including Pai Hsien-yung."
+    },
+    {
+      "term": "Crystal Boys",
+      "aliases": [
+        "孽子"
+      ],
+      "explain": "孽子, Pai Hsien-yung's novel about young gay men in Taipei's New Park, serialised from 1977 and published as a book in 1983."
+    },
+    {
+      "term": "New Park",
+      "aliases": [
+        "台北新公園",
+        "二二八和平公園"
+      ],
+      "explain": "台北新公園, the Taipei park where gay men gathered and where Crystal Boys is set; now 二二八和平公園."
+    },
+    {
+      "term": "南洋商報",
+      "aliases": [],
+      "explain": "A Singapore newspaper that serialised the second half of Crystal Boys."
+    },
+    {
+      "term": "虞戡平",
+      "aliases": [],
+      "explain": "The director of the 1986 film adaptation of Crystal Boys."
+    },
+    {
+      "term": "曹瑞原",
+      "aliases": [],
+      "explain": "The director of the 2003 Public Television series based on Crystal Boys."
+    },
+    {
+      "term": "Howard Goldblatt",
+      "aliases": [],
+      "explain": "葛浩文, American translator of Crystal Boys (1989) and co-translator of Notes of a Desolate Man (1999)."
+    },
+    {
+      "term": "Sylvia Li-chun Lin",
+      "aliases": [],
+      "explain": "Co-translator, with Howard Goldblatt, of Notes of a Desolate Man."
+    },
+    {
+      "term": "Ling Yan",
+      "aliases": [
+        "凌煙"
+      ],
+      "explain": "凌煙, Taiwanese novelist who wrote The Silent Thrush."
+    },
+    {
+      "term": "The Silent Thrush",
+      "aliases": [
+        "失聲畫眉"
+      ],
+      "explain": "失聲畫眉, Ling Yan's 1990 prize-winning novel about women in a 歌仔戲 troupe, filmed in 1992."
+    },
+    {
+      "term": "歌仔戲",
+      "aliases": [],
+      "explain": "Taiwanese-language opera, often performed by travelling troupes at temple festivals."
+    },
+    {
+      "term": "江浪",
+      "aliases": [],
+      "explain": "The director of the 1992 film of The Silent Thrush."
+    },
+    {
+      "term": "鄉土",
+      "aliases": [
+        "nativist"
+      ],
+      "explain": "Nativist; used for literature about rural, local Taiwanese life, as in the nativist literature lesson."
+    },
+    {
+      "term": "Wenhsun",
+      "aliases": [
+        "文訊"
+      ],
+      "explain": "文訊, a Taiwanese literary magazine."
+    },
+    {
+      "term": "Tsao Li-chuan",
+      "aliases": [
+        "曹麗娟"
+      ],
+      "explain": "曹麗娟, Taiwanese writer of the prize-winning story Maiden Dance."
+    },
+    {
+      "term": "Maiden Dance",
+      "aliases": [
+        "童女之舞"
+      ],
+      "explain": "童女之舞, Tsao Li-chuan's story of love between two schoolgirls, which won the 1991 United Daily News short-story prize."
+    },
+    {
+      "term": "我們之間",
+      "aliases": [
+        "Between Us"
+      ],
+      "explain": "Between Us, founded in 1990 and usually described as Taiwan's first lesbian organisation."
+    },
+    {
+      "term": "Haven",
+      "aliases": [],
+      "explain": "A Taipei lesbian bar whose customers were secretly filmed by journalists in 1992."
+    },
+    {
+      "term": "Gay Chat",
+      "aliases": [],
+      "explain": "A gay student society founded at National Taiwan University in 1993."
+    },
+    {
+      "term": "China Times",
+      "aliases": [
+        "中國時報",
+        "時報文化"
+      ],
+      "explain": "中國時報, a major Taiwanese newspaper whose literary prizes include the Million-Dollar Novel Prize."
+    },
+    {
+      "term": "United Daily News",
+      "aliases": [
+        "聯合報"
+      ],
+      "explain": "聯合報, a major Taiwanese newspaper that runs one of the island's leading literary prizes."
+    },
+    {
+      "term": "China Times Million-Dollar Novel Prize",
+      "aliases": [],
+      "explain": "時報文學百萬小說獎, a large novel prize first awarded in 1994, to Notes of a Desolate Man."
+    },
+    {
+      "term": "Chu T'ien-wen",
+      "aliases": [
+        "朱天文"
+      ],
+      "explain": "朱天文, Taiwanese novelist and screenwriter for Hou Hsiao-hsien, author of Notes of a Desolate Man."
+    },
+    {
+      "term": "Notes of a Desolate Man",
+      "aliases": [
+        "荒人手記"
+      ],
+      "explain": "荒人手記, Chu T'ien-wen's 1994 novel narrated by a middle-aged gay man in Taipei."
+    },
+    {
+      "term": "Hou Hsiao-hsien",
+      "aliases": [],
+      "explain": "侯孝賢, Taiwanese film director and leading figure of Taiwan New Cinema."
+    },
+    {
+      "term": "A City of Sadness",
+      "aliases": [],
+      "explain": "悲情城市, Hou Hsiao-hsien's 1989 film, co-written by Chu T'ien-wen."
+    },
+    {
+      "term": "Qiu Miaojin",
+      "aliases": [
+        "邱妙津",
+        "Qiu"
+      ],
+      "explain": "邱妙津 (1969–1995), Taiwanese novelist who wrote Notes of a Crocodile and Last Words from Montmartre."
+    },
+    {
+      "term": "Notes of a Crocodile",
+      "aliases": [
+        "鱷魚手記"
+      ],
+      "explain": "鱷魚手記, Qiu Miaojin's 1994 novel in eight notebooks about a lesbian student at National Taiwan University."
+    },
+    {
+      "term": "Last Words from Montmartre",
+      "aliases": [
+        "蒙馬特遺書"
+      ],
+      "explain": "蒙馬特遺書, Qiu Miaojin's novel in twenty letters, written in Paris in 1995 and published in 1996."
+    },
+    {
+      "term": "鬼的狂歡",
+      "aliases": [],
+      "explain": "Qiu Miaojin's 1991 story collection."
+    },
+    {
+      "term": "新新聞",
+      "aliases": [],
+      "explain": "A Taiwanese news magazine where Qiu Miaojin worked as a journalist."
+    },
+    {
+      "term": "北一女",
+      "aliases": [],
+      "explain": "Taipei First Girls' High School."
+    },
+    {
+      "term": "水伶",
+      "aliases": [],
+      "explain": "The girl Lazi loves in Notes of a Crocodile."
+    },
+    {
+      "term": "University of Paris VIII",
+      "aliases": [],
+      "explain": "The Paris university where Qiu Miaojin studied clinical psychology and feminist studies."
+    },
+    {
+      "term": "Ari Larissa Heinrich",
+      "aliases": [],
+      "explain": "Translator of Last Words from Montmartre into English (2014)."
+    },
+    {
+      "term": "Bonnie Huie",
+      "aliases": [],
+      "explain": "Translator of Notes of a Crocodile into English (2017)."
+    },
+    {
+      "term": "New York Review Books Classics",
+      "aliases": [],
+      "explain": "A series of reissued and translated literary classics that published both of Qiu Miaojin's novels in English."
+    },
+    {
+      "term": "Eileen Chang",
+      "aliases": [
+        "張愛玲"
+      ],
+      "explain": "張愛玲, Chinese novelist; see the lesson on Shanghai modernism."
+    },
+    {
+      "term": "島嶼邊緣",
+      "aliases": [
+        "Isle Margin"
+      ],
+      "explain": "Isle Margin, a radical Taiwanese cultural magazine whose 1994 issue 10 introduced the word 酷兒."
+    },
+    {
+      "term": "Chi Ta-wei",
+      "aliases": [
+        "紀大偉"
+      ],
+      "explain": "紀大偉 (born 1972), Taiwanese writer and scholar, author of 膜 and a history of tongzhi literature."
+    },
+    {
+      "term": "Hung Ling",
+      "aliases": [
+        "洪凌"
+      ],
+      "explain": "洪凌 (born 1971), Taiwanese writer and critic, one of the translators of the 1994 酷兒 issue."
+    },
+    {
+      "term": "但唐謨",
+      "aliases": [],
+      "explain": "A writer who co-translated the 1994 酷兒 issue of 島嶼邊緣."
+    },
+    {
+      "term": "怪胎",
+      "aliases": [],
+      "explain": "'Freak', a harsher translation of queer that the 1994 translators considered and rejected."
+    },
+    {
+      "term": "The Membranes",
+      "aliases": [
+        "膜"
+      ],
+      "explain": "膜, Chi Ta-wei's science-fiction novella, prize-winner in 1995 and published as a book in 1996."
+    },
+    {
+      "term": "Chen Xue",
+      "aliases": [
+        "陳雪"
+      ],
+      "explain": "陳雪 (born 1970), Taiwanese novelist, among the most productive writers of tongzhi fiction."
+    },
+    {
+      "term": "Book of Evil Women",
+      "aliases": [
+        "惡女書"
+      ],
+      "explain": "惡女書, Chen Xue's first story collection, published in 1995."
+    },
+    {
+      "term": "橋上的孩子",
+      "aliases": [],
+      "explain": "Chen Xue's 2004 novel."
+    },
+    {
+      "term": "像我這樣的一個拉子",
+      "aliases": [],
+      "explain": "Chen Xue's essay collection whose title borrows Qiu Miaojin's word 拉子."
+    },
+    {
+      "term": "A Queer Invention in Taiwan",
+      "aliases": [
+        "同志文學史：台灣的發明"
+      ],
+      "explain": "同志文學史：台灣的發明, Chi Ta-wei's 2017 history of tongzhi literature."
+    },
+    {
+      "term": "常德街事件",
+      "aliases": [
+        "Changde Street",
+        "常德街"
+      ],
+      "explain": "The Changde Street incident, a police raid on gay men next to New Park on the night of 30 July 1997."
+    },
+    {
+      "term": "Awakening Foundation",
+      "aliases": [
+        "婦女新知基金會"
+      ],
+      "explain": "婦女新知基金會, a Taiwanese women's rights organisation; see its lesson."
+    },
+    {
+      "term": "Taiwan Tongzhi Hotline",
+      "aliases": [
+        "台灣同志諮詢熱線",
+        "Tongzhi Hotline"
+      ],
+      "explain": "台灣同志諮詢熱線, a gay and lesbian support organisation founded in 1998; see its lesson."
+    },
+    {
+      "term": "Taiwan Pride",
+      "aliases": [],
+      "explain": "The annual Pride march in Taipei, first held in 2003."
+    },
+    {
+      "term": "Interpretation No. 748",
+      "aliases": [],
+      "explain": "The Judicial Yuan's 24 May 2017 ruling that excluding same-sex couples from marriage was unconstitutional."
+    },
+    {
+      "term": "葉永鋕",
+      "aliases": [],
+      "explain": "A Taiwanese teenager who died at school in April 2000 after years of bullying for being seen as feminine; his case shaped the 2004 Gender Equity Education Act."
+    },
+    {
+      "term": "Gender Equity Education Act",
+      "aliases": [],
+      "explain": "性別平等教育法, Taiwan's 2004 law on gender equality in schools."
+    },
+    {
+      "term": "Ang Lee",
+      "aliases": [
+        "李安"
+      ],
+      "explain": "李安, Taiwanese film director of The Wedding Banquet."
+    },
+    {
+      "term": "The Wedding Banquet",
+      "aliases": [
+        "喜宴"
+      ],
+      "explain": "喜宴, Ang Lee's 1993 film about a gay Taiwanese man in New York, winner of the Golden Bear."
+    },
+    {
+      "term": "Tsai Ming-liang",
+      "aliases": [
+        "蔡明亮"
+      ],
+      "explain": "蔡明亮, Malaysian-born Taiwanese film director."
+    },
+    {
+      "term": "Vive L'Amour",
+      "aliases": [
+        "愛情萬歲"
+      ],
+      "explain": "愛情萬歲, Tsai Ming-liang's 1994 film, winner of the Golden Lion at Venice."
+    },
+    {
+      "term": "Judith Butler",
+      "aliases": [],
+      "explain": "American philosopher whose 1990 book Gender Trouble argued that gender is performative."
+    },
+    {
+      "term": "Gender Trouble",
+      "aliases": [],
+      "explain": "Judith Butler's 1990 book on gender as performance."
+    },
+    {
+      "term": "Eve Kosofsky Sedgwick",
+      "aliases": [
+        "Eve Sedgwick"
+      ],
+      "explain": "American critic, author of Epistemology of the Closet (1990)."
+    },
+    {
+      "term": "Epistemology of the Closet",
+      "aliases": [],
+      "explain": "Eve Kosofsky Sedgwick's 1990 book on how the secret of homosexuality shaped modern Western culture."
+    },
+    {
+      "term": "queer theory",
+      "aliases": [],
+      "explain": "An academic approach that questions fixed categories of sex, gender and sexuality; the term was introduced around 1990."
+    },
+    {
+      "term": "Teresa de Lauretis",
+      "aliases": [],
+      "explain": "Italian-born feminist scholar who introduced the term 'queer theory'."
+    },
+    {
+      "term": "B. Ruby Rich",
+      "aliases": [],
+      "explain": "American film critic who named the New Queer Cinema in 1992."
+    },
+    {
+      "term": "New Queer Cinema",
+      "aliases": [],
+      "explain": "A wave of independent queer films in the early 1990s; see its lesson."
+    },
+    {
+      "term": "Wang Xiaobo",
+      "aliases": [],
+      "explain": "王小波, Chinese novelist who co-wrote the screenplay of East Palace, West Palace."
+    },
+    {
+      "term": "East Palace, West Palace",
+      "aliases": [
+        "東宮西宮"
+      ],
+      "explain": "東宮西宮, Zhang Yuan's 1996 film about gay men in a Beijing park."
+    },
+    {
+      "term": "Zhang Yuan",
+      "aliases": [],
+      "explain": "張元, Chinese film director."
+    },
+    {
+      "term": "Yoshimoto Banana",
+      "aliases": [],
+      "explain": "Japanese novelist whose bestseller Kitchen appeared in 1988."
+    },
+    {
+      "term": "Kitchen",
+      "aliases": [],
+      "explain": "Yoshimoto Banana's 1988 novel, which includes the transgender character Eriko."
+    },
+    {
+      "term": "gay boom",
+      "aliases": [],
+      "explain": "The early-1990s wave of attention to gay men in Japanese magazines and television."
+    },
+    {
+      "term": "Golden Bear",
+      "aliases": [],
+      "explain": "The top prize of the Berlin International Film Festival."
+    },
+    {
+      "term": "Golden Lion",
+      "aliases": [],
+      "explain": "The top prize of the Venice Film Festival."
+    },
+    {
+      "term": "Golden Bell Awards",
+      "aliases": [],
+      "explain": "金鐘獎, Taiwan's main television awards."
+    }
+  ]
+}
