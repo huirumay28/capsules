@@ -1,0 +1,715 @@
+{
+  "slug": "taiwan-under-japanese-rule",
+  "date": "2026-12-25",
+  "subject": "history",
+  "related": [
+    "dutch-formosa-koxinga",
+    "228-incident",
+    "meiji-restoration",
+    "opium-wars",
+    "xinhai-revolution",
+    "may-fourth",
+    "war-of-resistance"
+  ],
+  "title": "Taiwan under Japanese rule, 1895–1945: conquest, modernisation and the people who pushed back",
+  "dek": "For fifty years Taiwan was Japan's first colony. This lesson follows how the island was taken, how the colonial state rebuilt it, how Taiwanese people resisted first with guns and then with newspapers, petitions and lectures, what happened to women and Indigenous peoples, and how Korea, China, India and Japan itself were changing at the same time.",
+  "era": "1895–1945 (context: 1874–1947)",
+  "reading_minutes": 30,
+  "honesty": "Casualty numbers for the 1895 war, the Tapani Incident and the Musha Incident come mainly from Japanese colonial records and later estimates, so this lesson gives them as approximate. How to judge the colonial period is still a live political argument in Taiwan, and the analysis section sets out the main positions rather than settling them.",
+  "timeline": [
+    {
+      "year": "1874",
+      "label": "Japan's Taiwan expedition",
+      "detail": "After shipwrecked Ryukyuan sailors were killed in southern Taiwan in 1871, Japan sends troops against the Paiwan of the Mudan area. It is Japan's first overseas military expedition of the modern era."
+    },
+    {
+      "year": "April 1895",
+      "label": "Treaty of Shimonoseki",
+      "detail": "Defeated in the First Sino-Japanese War, which began over control of Korea, Qing China cedes Taiwan and Penghu to Japan."
+    },
+    {
+      "year": "23 May 1895",
+      "label": "Republic of Formosa",
+      "detail": "Local officials and gentry in Taipei declare a Republic of Formosa, with the Qing governor Tang Jingsong as president, to resist the handover."
+    },
+    {
+      "year": "21 October 1895",
+      "label": "Tainan falls",
+      "detail": "Japanese troops take Tainan, where Liu Yongfu had led the last organised resistance. The republic ends after about five months."
+    },
+    {
+      "year": "1898",
+      "label": "Kodama and Gotō arrive",
+      "detail": "Kodama Gentarō becomes the fourth governor-general, with Gotō Shinpei as head of civilian affairs. They combine harsh policing with surveys, public health and infrastructure."
+    },
+    {
+      "year": "1905",
+      "label": "First census",
+      "detail": "The colonial government carries out Taiwan's first modern census of households and people."
+    },
+    {
+      "year": "1915",
+      "label": "Tapani Incident",
+      "detail": "Yu Qingfang leads an armed, religiously inspired uprising in the Tainan area, the last large Han Taiwanese armed revolt. It is crushed with mass arrests and killings. Foot-binding is also made fully illegal around this time."
+    },
+    {
+      "year": "1919",
+      "label": "Civilian governors-general",
+      "detail": "Den Kenjirō becomes the first civilian governor-general, and policy shifts towards assimilation (dōka)."
+    },
+    {
+      "year": "1921",
+      "label": "Petitions and the Cultural Association",
+      "detail": "The first petition for a Taiwanese parliament is sent to the Imperial Diet, and Chiang Wei-shui founds the Taiwanese Cultural Association on 17 October in Daitōtei."
+    },
+    {
+      "year": "1927",
+      "label": "The movement splits",
+      "detail": "The Cultural Association splits between left and moderate wings. Chiang Wei-shui and Lin Hsien-tang leave and form the Taiwanese People's Party."
+    },
+    {
+      "year": "15 April 1928",
+      "label": "Taiwanese Communist Party",
+      "detail": "Xie Xuehong, Lin Mu-shun and others found the Taiwanese Communist Party in the Shanghai French Concession."
+    },
+    {
+      "year": "1930",
+      "label": "Wushantou Dam and Musha",
+      "detail": "The Wushantou Dam, designed by Hatta Yoichi, opens to irrigate the Chianan Plain. On 27 October, Mona Rudao leads Seediq warriors in the Musha uprising."
+    },
+    {
+      "year": "1931",
+      "label": "KANO and a crackdown",
+      "detail": "The Chiayi Agriculture and Forestry team reaches the Kōshien final. The same year the colonial government dissolves the Taiwanese People's Party and bans the communist party, and Chiang Wei-shui dies."
+    },
+    {
+      "year": "1934",
+      "label": "Petitions end",
+      "detail": "After fifteen petitions over fourteen years, the parliament petition movement stops without success."
+    },
+    {
+      "year": "22 November 1935",
+      "label": "First local elections",
+      "detail": "Half of city and township councillors are elected for the first time; the other half are still appointed."
+    },
+    {
+      "year": "1937–1945",
+      "label": "Kōminka",
+      "detail": "With Japan at war in China, the government pushes 'imperial subject' policies: Japanese language, Shinto, Japanese names from 1940, and later military service."
+    },
+    {
+      "year": "October 1945",
+      "label": "Japanese rule ends",
+      "detail": "After Japan's surrender in August, Taiwan is placed under the Republic of China, and the formal handover takes place in Taipei on 25 October."
+    }
+  ],
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "A Qing frontier and a war over Korea",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Before 1895, Taiwan had been part of the Qing empire for about two centuries, since the Qing defeated the Zheng regime founded by Koxinga in 1683. For most of that time the Qing treated it as a frontier: Han settlers from Fujian and Guangdong farmed the western plains, Indigenous peoples lived in the mountains and on the east coast largely outside Qing control, and rebellions and feuds between settler groups were common. Taiwan only became a separate province in 1885, after the Sino-French War, when the governor Liu Mingchuan began building a railway, telegraph lines and modern schools."
+        },
+        {
+          "type": "p",
+          "text": "Japan's interest in the island began earlier. In 1874 it sent troops to southern Taiwan after Ryukyuan sailors had been killed there, its first modern overseas expedition. Twenty years later, Japan and China went to war over influence in Korea. Japan's modernised army and navy won quickly, and in the Treaty of Shimonoseki, signed in April 1895, the Qing gave up Taiwan and the Penghu islands. For Japan, which had been forced to sign unequal treaties with Western powers only decades earlier, the island was proof that it could now be a colonial power itself."
+        }
+      ]
+    },
+    {
+      "id": "conquest",
+      "kicker": "1895–1902",
+      "title": "The Republic of Formosa and the war of conquest",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "People in Taiwan were not asked. On 23 May 1895, officials and gentry in Taipei declared a Republic of Formosa and persuaded the Qing governor Tang Jingsong to become its president. It was less a modern independent state than an attempt to delay the handover and draw in foreign help, and it still recognised the Qing emperor. Japanese troops landed near Keelung on 29 May. Taipei fell into looting by unpaid soldiers, Tang fled to the mainland, and a group of Taipei merchants and gentry, including Koo Hsien-jung, invited the Japanese army into the city to restore order."
+        },
+        {
+          "type": "p",
+          "text": "Resistance continued in the south under Liu Yongfu, a former Black Flag commander famous for fighting the French in Vietnam, and in the countryside under local militia, including many Hakka villagers. The Japanese took Tainan on 21 October 1895, ending organised resistance after about five months. Thousands of Taiwanese fighters and civilians died in 1895; estimates range from about 6,000 to 14,000. More Japanese soldiers died of disease, especially cholera and malaria, than in battle."
+        },
+        {
+          "type": "p",
+          "text": "Guerrilla resistance went on for years. The colonial state called the fighters 'bandits'. Between 1898 and 1902 about 12,000 of them were killed, according to Japanese records, before large-scale armed resistance on the plains was broken."
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "kicker": "1898–1919",
+      "title": "Building a colonial state",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The turning point came in 1898, when Kodama Gentarō became governor-general and brought in Gotō Shinpei, a doctor and public health official, as head of civilian affairs. Gotō argued that colonial rule should be based on 'biological principles', by which he meant studying local customs and adapting policy to them rather than imposing Japanese law all at once. In practice this meant a mix of research, investment and tight control."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Surveys: land surveys clarified who owned and paid tax on farmland, and the 1905 census counted every household. These made Taiwan one of the most closely recorded societies in Asia.",
+            "Policing: the old Qing system of mutual responsibility between households, called hokō (保甲), was revived, so that neighbours were punished for each other's crimes. Police stations reached into every village.",
+            "Monopolies: the state ran monopolies on opium, salt, camphor and tobacco. Opium was licensed to registered users and phased out slowly, which also earned the government money.",
+            "Infrastructure and health: a north–south railway from Keelung to Kaohsiung was completed in 1908, along with harbours, sewers, water supply and campaigns against plague and malaria.",
+            "Economy: Taiwan was turned into a supplier of sugar and later rice for Japan, with large Japanese sugar companies taking over much of the industry."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The goal was a colony that paid for itself and fed the home islands, and by the 1910s it did. The benefits were real, but they were organised around Japanese needs, and Taiwanese people had no vote, faced separate and inferior schools, and could be punished by police without trial."
+        },
+        {
+          "type": "p",
+          "text": "Armed revolts continued at a smaller scale, such as the Beipu uprising of Hakka and Saisiyat people in 1907. The largest was the Tapani Incident of 1915, also called the Xilai'an Incident after the temple where it was planned. Yu Qingfang, a former policeman, used religious messages and amulets that were said to make fighters invulnerable, and in August 1915 his followers attacked police stations around Tapani in today's Tainan. The army crushed the revolt and carried out well-documented massacres of villagers. Hundreds were sentenced to death in the trials that followed. After Tapani, Han Taiwanese resistance turned almost entirely to non-violent methods."
+        }
+      ]
+    },
+    {
+      "id": "petitions",
+      "kicker": "1919–1934",
+      "title": "Newspapers, lectures and fifteen petitions",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After the First World War, the language of self-determination and the Korean March 1st Movement of 1919 pushed Japan to soften its colonial rule. That year Den Kenjirō became the first civilian governor-general, and the official policy became dōka, or assimilation: Taiwanese were to become Japanese over time. A new generation of Taiwanese, many educated in Tokyo, used the space this opened to demand rights."
+        },
+        {
+          "type": "p",
+          "text": "In 1921 Lin Hsien-tang, a wealthy landlord from Wufeng, led the first petition to the Imperial Diet asking for an elected Taiwanese parliament with power over the colony's laws and budget. The movement sent fifteen petitions over fourteen years. The Diet never accepted one. The colonial government pressured supporters, and in 1923 police arrested activists in what became known as the 治警事件, the Public Order Police Law incident."
+        },
+        {
+          "type": "p",
+          "text": "The same year as the first petition, Chiang Wei-shui, a doctor who ran the Taian Hospital in Daitōtei (today's Dadaocheng in Taipei), founded the Taiwanese Cultural Association on 17 October 1921. In his essay 'Clinical Lecture' (臨床講義) he wrote a medical diagnosis of Taiwan as a patient suffering from intellectual malnutrition, and prescribed education as the cure. The association held public lectures, opened reading rooms, organised summer schools and staged new-style plays across the island, and its members wrote for the Taiwan Minpao, the main Taiwanese-run newspaper."
+        },
+        {
+          "type": "p",
+          "text": "By 1927 the movement had split between a left wing influenced by socialism and a moderate wing. Chiang and Lin left to form the Taiwanese People's Party, Taiwan's first modern political party, which supported farmers' and workers' unions. Chiang moved further left over time. In 1931 the colonial authorities dissolved the party, and Chiang died of typhoid in August that year; more than 5,000 people walked in his funeral procession from Dadaocheng."
+        },
+        {
+          "type": "p",
+          "text": "The literary side of this movement is often traced to Lai He (1894–1943), also a doctor, from Changhua, who wrote stories in vernacular Chinese about poor farmers and abusive police and is often called the father of modern Taiwanese literature. The Nativist literature lesson on this site picks up the story of Taiwanese writers after the war."
+        }
+      ]
+    },
+    {
+      "id": "women",
+      "kicker": "Women",
+      "title": "Unbound feet, new women and a communist founder",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Japanese rule changed women's lives in contradictory ways. The colonial government discouraged foot-binding from the start, and between 1911 and 1915 it was gradually made illegal. The practice had been very common: based on the 1905 census, more than two-thirds of Hoklo women had bound feet, while among Hakka and Indigenous women the rate was below one per cent. Ending it was partly a public health and labour policy, since women with unbound feet could work in fields and factories."
+        },
+        {
+          "type": "p",
+          "text": "Girls' schooling expanded slowly, and by the 1920s a small group of educated 'new women' (新女性) took part in the Cultural Association's lectures and debates. Articles in the Taiwan Minpao argued about free choice in marriage, the adoption of girls as future daughters-in-law (媳婦仔), concubinage and women's education. These debates are an early part of the history told in this site's lesson on the Taiwan women's movement."
+        },
+        {
+          "type": "p",
+          "text": "The most radical woman of the period was Xie Xuehong (謝雪紅, 1901–1970). Born into a poor family in Changhua, she worked from childhood, escaped an arranged marriage, studied in Shanghai and Moscow, and in April 1928 helped found the Taiwanese Communist Party in the Shanghai French Concession. She was arrested in 1931 and spent years in prison. She later played a leading role in Taichung during the 228 Incident in 1947 and ended her life in the People's Republic of China, where she was purged during political campaigns."
+        },
+        {
+          "type": "p",
+          "text": "War brought the worst harms. Between about 1,000 and 2,000 Taiwanese women, both Han and Indigenous, were drawn into the Japanese military's 'comfort women' system of sexual slavery. Survivors began speaking publicly in the 1990s with the help of the Taipei Women's Rescue Foundation, which this site covered in a Monday feminism lesson."
+        }
+      ]
+    },
+    {
+      "id": "musha",
+      "kicker": "1930",
+      "title": "Musha: the Seediq uprising",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Indigenous peoples in the mountains experienced Japanese rule very differently from Han farmers on the plains. The colonial state wanted the mountains' camphor and timber, and from the 1900s it pushed a guarded border line deeper into Indigenous land, fought long campaigns such as the Truku war of 1914, confiscated guns, and moved villages. Police officers ran daily life in the mountain districts, controlling schools, trade and forced labour."
+        },
+        {
+          "type": "p",
+          "text": "Musha, in today's Ren'ai Township in Nantou, was presented as a model 'civilised' village. Resentment there grew over forced timber work, low pay, insults to local customs and the conduct of Japanese police, some of whom had married Seediq women and then abandoned them. Mona Rudao, a headman of the Tgdaya Seediq who had been taken on a tour of Japan years earlier, had a long history of conflict with the police. When an officer struck his son during a wedding feast in 1930 and Mona Rudao's apology was refused, the leaders feared punishment and planned a revolt."
+        },
+        {
+          "type": "p",
+          "text": "On 27 October 1930, when hundreds of Japanese gathered at the Musha elementary school for a sports meet, Mona Rudao led more than 300 warriors in attacks on police posts and the school. They killed 134 Japanese, including women and children, and two Han Taiwanese. The Japanese response used thousands of soldiers and police, artillery and aircraft, and recruited rival Seediq groups to fight. According to Japanese records, 644 rebels died, 290 of them by suicide, and 564 surrendered. Mona Rudao killed himself in late November. In 1931 rival groups attacked the survivors in their camps, and the remaining people were moved away from their homeland to Kawanakajima, today's Qingliu."
+        },
+        {
+          "type": "p",
+          "text": "The uprising shocked the Japanese government, which had presented its Indigenous policy as a success. In Taiwan it was long remembered selectively, and it became widely known to younger audiences through Wei Te-sheng's two-part film Seediq Bale (2011)."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "War, kōminka and a second handover",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "From 1937, when Japan began its full-scale war with China, colonial policy changed again. The kōminka (皇民化) movement aimed to turn Taiwanese into loyal imperial subjects. Chinese-language sections were removed from newspapers, schools and homes were pushed to use only Japanese, Shinto shrines and household altars were promoted over local temples, and from 1940 a campaign encouraged families to adopt Japanese names. Taiwan was also turned into a base for Japan's advance into Southeast Asia, with new heavy industry in Kaohsiung."
+        },
+        {
+          "type": "p",
+          "text": "Taiwanese men were first recruited as military labourers and interpreters, then as volunteers from 1942, and conscripted from 1945. Japanese government figures say about 200,000 Taiwanese served in the Japanese military, and more than 30,000 died. Indigenous men were recruited into the Takasago Volunteers to fight in the jungles of the Philippines and New Guinea. Allied bombing hit Taiwan's cities and industry in 1944 and 1945."
+        },
+        {
+          "type": "p",
+          "text": "After Japan surrendered in August 1945, Taiwan was placed under the Republic of China, and the handover ceremony was held in Taipei on 25 October 1945. Many Taiwanese welcomed the change at first. Within eighteen months, corruption, inflation and discrimination under the new administration led to the 228 Incident of 1947, covered in an earlier Friday lesson, and then to nearly four decades of martial law."
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "kicker": "Story",
+      "title": "The water engineer of the Chianan Plain",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Chianan Plain between Chiayi and Tainan is Taiwan's largest plain, but before the 1920s much of it suffered from drought, floods and salty soil. Hatta Yoichi (八田與一), a Japanese civil engineer working for the colonial government, designed an irrigation system to change that. The Wushantou Dam, built between 1920 and 1930, held back water from the Zengwen basin in a reservoir, and a network of canals carried it across the plain."
+        },
+        {
+          "type": "p",
+          "text": "Because there was not enough water for every field every year, the system introduced rotational irrigation, in which each area grew rice, sugar cane or dry crops in turn over three years. Farm output rose sharply. The project is a good example of how hard it is to judge the colonial period: it was built to make Taiwan a better supplier of food and sugar for Japan, with Taiwanese farmers paying fees and supplying labour, and it also made many of those farmers better off. Hatta is still remembered with a statue and a memorial ceremony at the reservoir."
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere in the world",
+      "title": "Other colonies and empires, 1895–1945",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Korea: Japan made Korea a protectorate in 1905 and annexed it in 1910. Rule there was harsher and met stronger resistance, especially the March 1st Movement of 1919, when hundreds of thousands of Koreans demonstrated for independence. The shock of 1919 is one reason Japan softened rule in Taiwan the same year.",
+            "China: the Qing dynasty fell in the Xinhai Revolution of 1911, and the May Fourth Movement of 1919 began partly as a protest against Japan taking over German rights in Shandong. Taiwanese intellectuals such as Lai He read the May Fourth writers, including Lu Xun.",
+            "Japan: in the 1910s and 1920s, often called Taishō democracy, party politics grew stronger and in 1925 all adult men in Japan gained the vote. Taiwanese residents of the colony did not share these rights, which is why the petitioners went to Tokyo.",
+            "India: in March and April 1930, a few months before Musha, Gandhi led the Salt March against the British salt monopoly. Taiwanese activists of the 1920s followed the Indian and Irish movements closely as models of colonial resistance.",
+            "The Philippines: the United States took the Philippines from Spain in 1898, the same year Kodama and Gotō arrived in Taiwan, and fought a long war against Filipino independence forces. Both colonial powers presented roads, schools and public health as proof of good rule."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "kicker": "Analysis",
+      "title": "How Taiwan argues about the colonial period",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For decades after 1945, the official view under the Kuomintang described the colonial era mainly as a time of oppression and Chinese patriotic resistance, and discouraged positive memories of Japan. Many older Taiwanese, however, compared the order and public services of the late colonial years with the violence and corruption they saw after 1945, and some kept warm memories of Japanese teachers and culture. This gap between official history and family memory is one root of Taiwan's later identity politics."
+        },
+        {
+          "type": "p",
+          "text": "Since democratisation in the 1990s, historians have described the period in more varied ways. Some stress modernisation: railways, irrigation, public health, rising literacy and the rule of law. Others stress that this modernisation served Japan, that Taiwanese were second-class subjects, and that the costs fell heaviest on Indigenous peoples, women and the poor. Many now argue that both are true at once, and focus on how Taiwanese people used the tools of modern society, such as newspapers, schools, associations and petitions, to argue for their own rights. That activist tradition, from Chiang Wei-shui to Xie Xuehong, is a direct ancestor of Taiwan's later democracy and civil society movements."
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "kicker": "Think about it",
+      "title": "A question to take with you",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "The Cultural Association built change through lectures, reading rooms, newspapers and petitions rather than through donations from the state. If cool dairy supports a women's organisation, would you rather fund direct services, such as shelters and hotlines, or the slower work of education and advocacy that the 1920s activists chose, and why?"
+        }
+      ]
+    }
+  ],
+  "read": [
+    {
+      "title": "Taiwan under Japanese rule (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Taiwan_under_Japanese_rule",
+      "note": "A long overview of the fifty years, from the 1895 war to kōminka and the handover."
+    },
+    {
+      "title": "Republic of Formosa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Formosa",
+      "note": "The short-lived republic of 1895 and the war of resistance."
+    },
+    {
+      "title": "Tapani incident (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tapani_incident",
+      "note": "Yu Qingfang's 1915 uprising and its suppression."
+    },
+    {
+      "title": "Taiwanese Cultural Association (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Taiwanese_Cultural_Association",
+      "note": "The 1921 association, its activities and its 1927 split."
+    },
+    {
+      "title": "Petition Movement for the Establishment of a Taiwanese Parliament (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Petition_Movement_for_the_Establishment_of_a_Taiwanese_Parliament",
+      "note": "Fifteen petitions to the Imperial Diet, 1921–1934."
+    },
+    {
+      "title": "Chiang Wei-shui (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chiang_Wei-shui",
+      "note": "The doctor and organiser at the centre of the 1920s movement."
+    },
+    {
+      "title": "Xie Xuehong (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xie_Xuehong",
+      "note": "Women's rights activist and co-founder of the Taiwanese Communist Party."
+    },
+    {
+      "title": "Musha Incident (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Musha_Incident",
+      "note": "The 1930 Seediq uprising, its causes and its aftermath."
+    },
+    {
+      "title": "Lai He (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lai_He",
+      "note": "The Changhua doctor often called the father of modern Taiwanese literature."
+    },
+    {
+      "title": "Wushantou Dam (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wushantou_Dam",
+      "note": "Hatta Yoichi's dam and the Chianan irrigation system."
+    }
+  ],
+  "listen": [
+    {
+      "title": "Bāng Chhun-hong 望春風 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bang_Chhun-hong",
+      "note": "A 1933 Taiwanese Hokkien song released by Columbia Records, one of the best-loved songs of the colonial-era record industry."
+    },
+    {
+      "title": "Teng Yu-hsien (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Teng_Yu-hsien",
+      "note": "The Hakka composer of 望春風 and other 1930s Taiwanese popular songs."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Seediq Bale (2011, Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seediq_Bale",
+      "note": "Wei Te-sheng's two-part epic about Mona Rudao and the Musha uprising."
+    },
+    {
+      "title": "KANO (2014, Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kano_(film)",
+      "note": "Directed by Umin Boya and produced by Wei Te-sheng, about the 1931 Chiayi baseball team."
+    }
+  ],
+  "fun_fact": {
+    "title": "Taiwan's baseball story began in 1931",
+    "text": "In 1931 the baseball team of the Chiayi Agriculture and Forestry School, known as KANO, travelled to Japan for the national high school championship at Kōshien Stadium. Its coach, Kondō Hyōtarō, picked players from Japanese, Han Taiwanese and Indigenous backgrounds, which was unusual at the time, and the underdog team reached the final and finished as runners-up. The story was largely forgotten for decades and became famous again through the 2014 film KANO."
+  },
+  "glossary": [
+    {
+      "term": "Treaty of Shimonoseki",
+      "aliases": [
+        "Treaty of Shimonoseki"
+      ],
+      "explain": "The April 1895 treaty that ended the First Sino-Japanese War; Qing China ceded Taiwan and Penghu to Japan."
+    },
+    {
+      "term": "First Sino-Japanese War",
+      "aliases": [
+        "First Sino-Japanese War"
+      ],
+      "explain": "The 1894–1895 war between Qing China and Japan, fought over influence in Korea."
+    },
+    {
+      "term": "Republic of Formosa",
+      "aliases": [
+        "Republic of Formosa"
+      ],
+      "explain": "A short-lived state declared in Taipei on 23 May 1895 to resist the Japanese takeover; it ended when Tainan fell on 21 October 1895."
+    },
+    {
+      "term": "Tang Jingsong",
+      "aliases": [
+        "Tang Jingsong"
+      ],
+      "explain": "Qing governor of Taiwan who became president of the Republic of Formosa in 1895 and fled to the mainland soon after."
+    },
+    {
+      "term": "Liu Yongfu",
+      "aliases": [
+        "Liu Yongfu"
+      ],
+      "explain": "Former Black Flag Army commander who led the last organised resistance in Tainan in 1895."
+    },
+    {
+      "term": "Koo Hsien-jung",
+      "aliases": [
+        "Koo Hsien-jung"
+      ],
+      "explain": "Taipei merchant who in 1895 invited the Japanese army into the city to restore order, and later prospered under colonial rule."
+    },
+    {
+      "term": "Kodama Gentarō",
+      "aliases": [
+        "Kodama Gentarō"
+      ],
+      "explain": "Japanese general and the fourth governor-general of Taiwan, from 1898."
+    },
+    {
+      "term": "Gotō Shinpei",
+      "aliases": [
+        "Gotō Shinpei"
+      ],
+      "explain": "Doctor and official who headed civilian affairs in Taiwan under Kodama, known for surveys, policing and public health."
+    },
+    {
+      "term": "hokō",
+      "aliases": [
+        "hokō",
+        "保甲"
+      ],
+      "explain": "The colonial system of mutual responsibility between households (保甲), used for policing and control."
+    },
+    {
+      "term": "Tapani Incident",
+      "aliases": [
+        "Tapani Incident",
+        "Xilai'an Incident"
+      ],
+      "explain": "The 1915 armed uprising led by Yu Qingfang in the Tainan area, also called the Xilai'an Incident; the last large Han Taiwanese armed revolt."
+    },
+    {
+      "term": "Yu Qingfang",
+      "aliases": [
+        "Yu Qingfang"
+      ],
+      "explain": "Leader of the 1915 Tapani Incident."
+    },
+    {
+      "term": "Beipu uprising",
+      "aliases": [
+        "Beipu uprising"
+      ],
+      "explain": "A 1907 revolt by Hakka and Saisiyat people in today's Hsinchu County."
+    },
+    {
+      "term": "Den Kenjirō",
+      "aliases": [
+        "Den Kenjirō"
+      ],
+      "explain": "The first civilian governor-general of Taiwan, from 1919."
+    },
+    {
+      "term": "dōka",
+      "aliases": [
+        "dōka"
+      ],
+      "explain": "Assimilation; the official colonial policy from about 1915 to 1937, aiming to make Taiwanese Japanese over time."
+    },
+    {
+      "term": "kōminka",
+      "aliases": [
+        "kōminka",
+        "皇民化"
+      ],
+      "explain": "The 'imperial subject' movement of 1937–1945, pushing Japanese language, Shinto, Japanese names and military service."
+    },
+    {
+      "term": "Lin Hsien-tang",
+      "aliases": [
+        "Lin Hsien-tang"
+      ],
+      "explain": "Wufeng landlord who led the Taiwanese parliament petitions and co-founded the Taiwanese People's Party."
+    },
+    {
+      "term": "Petition Movement for the Establishment of a Taiwanese Parliament",
+      "aliases": [
+        "Petition Movement for the Establishment of a Taiwanese Parliament",
+        "parliament petition movement"
+      ],
+      "explain": "Fifteen petitions to Japan's Imperial Diet between 1921 and 1934 asking for an elected Taiwanese parliament; none succeeded."
+    },
+    {
+      "term": "Chiang Wei-shui",
+      "aliases": [
+        "Chiang Wei-shui"
+      ],
+      "explain": "Doctor and activist (1890–1931) who founded the Taiwanese Cultural Association and the Taiwanese People's Party."
+    },
+    {
+      "term": "Taiwanese Cultural Association",
+      "aliases": [
+        "Taiwanese Cultural Association",
+        "Cultural Association"
+      ],
+      "explain": "Founded on 17 October 1921 to spread education and culture through lectures, reading rooms and plays; split in 1927."
+    },
+    {
+      "term": "Clinical Lecture",
+      "aliases": [
+        "Clinical Lecture",
+        "臨床講義"
+      ],
+      "explain": "Chiang Wei-shui's 1921 essay (臨床講義) that diagnosed Taiwan as a patient suffering from intellectual malnutrition."
+    },
+    {
+      "term": "Taiwan Minpao",
+      "aliases": [
+        "Taiwan Minpao"
+      ],
+      "explain": "The main Taiwanese-run newspaper of the 1920s, closely linked to the Cultural Association."
+    },
+    {
+      "term": "Taiwanese People's Party",
+      "aliases": [
+        "Taiwanese People's Party"
+      ],
+      "explain": "Taiwan's first modern political party, formed in 1927 and dissolved by the colonial government in 1931."
+    },
+    {
+      "term": "Daitōtei",
+      "aliases": [
+        "Daitōtei",
+        "Dadaocheng"
+      ],
+      "explain": "The Japanese-era name for Dadaocheng, the old merchant district of Taipei."
+    },
+    {
+      "term": "Lai He",
+      "aliases": [
+        "Lai He"
+      ],
+      "explain": "Changhua doctor and writer (1894–1943), often called the father of modern Taiwanese literature."
+    },
+    {
+      "term": "Xie Xuehong",
+      "aliases": [
+        "Xie Xuehong",
+        "謝雪紅"
+      ],
+      "explain": "Activist (1901–1970) who co-founded the Taiwanese Communist Party in 1928 and later led in Taichung during the 228 Incident."
+    },
+    {
+      "term": "Taiwanese Communist Party",
+      "aliases": [
+        "Taiwanese Communist Party"
+      ],
+      "explain": "Founded on 15 April 1928 in the Shanghai French Concession and banned in 1931."
+    },
+    {
+      "term": "comfort women",
+      "aliases": [
+        "comfort women"
+      ],
+      "explain": "Women forced into sexual slavery by the Japanese military; about 1,000 to 2,000 came from Taiwan."
+    },
+    {
+      "term": "Musha Incident",
+      "aliases": [
+        "Musha Incident",
+        "Musha"
+      ],
+      "explain": "The Seediq uprising of 27 October 1930 at Musha, in today's Ren'ai Township, and its violent suppression."
+    },
+    {
+      "term": "Mona Rudao",
+      "aliases": [
+        "Mona Rudao"
+      ],
+      "explain": "Tgdaya Seediq headman who led the 1930 Musha uprising and died by suicide in November 1930."
+    },
+    {
+      "term": "Seediq",
+      "aliases": [
+        "Seediq"
+      ],
+      "explain": "An Indigenous people of central Taiwan's mountains."
+    },
+    {
+      "term": "Hatta Yoichi",
+      "aliases": [
+        "Hatta Yoichi",
+        "八田與一"
+      ],
+      "explain": "Japanese civil engineer who designed the Wushantou Dam and Chianan irrigation system."
+    },
+    {
+      "term": "Wushantou Dam",
+      "aliases": [
+        "Wushantou Dam"
+      ],
+      "explain": "Dam on the Chianan Plain built 1920–1930 to irrigate farmland between Chiayi and Tainan."
+    },
+    {
+      "term": "Takasago Volunteers",
+      "aliases": [
+        "Takasago Volunteers"
+      ],
+      "explain": "Indigenous Taiwanese men recruited to fight for Japan in Southeast Asia and the Pacific during the Second World War."
+    },
+    {
+      "term": "March 1st Movement",
+      "aliases": [
+        "March 1st Movement"
+      ],
+      "explain": "The 1919 Korean independence demonstrations against Japanese rule."
+    },
+    {
+      "term": "Taishō democracy",
+      "aliases": [
+        "Taishō democracy"
+      ],
+      "explain": "The period of stronger party politics in Japan in the 1910s and 1920s; adult men gained the vote in 1925."
+    },
+    {
+      "term": "Salt March",
+      "aliases": [
+        "Salt March"
+      ],
+      "explain": "Gandhi's 1930 march against the British salt monopoly in India."
+    },
+    {
+      "term": "Seediq Bale",
+      "aliases": [
+        "Seediq Bale"
+      ],
+      "explain": "Wei Te-sheng's 2011 film about the Musha uprising."
+    },
+    {
+      "term": "KANO",
+      "aliases": [
+        "KANO"
+      ],
+      "explain": "The Chiayi Agriculture and Forestry School baseball team, runner-up at Kōshien in 1931, and the 2014 film about it."
+    },
+    {
+      "term": "Kondō Hyōtarō",
+      "aliases": [
+        "Kondō Hyōtarō"
+      ],
+      "explain": "Japanese coach of the 1931 KANO baseball team."
+    },
+    {
+      "term": "Wei Te-sheng",
+      "aliases": [
+        "Wei Te-sheng"
+      ],
+      "explain": "Taiwanese director of Cape No. 7 and Seediq Bale."
+    },
+    {
+      "term": "Umin Boya",
+      "aliases": [
+        "Umin Boya"
+      ],
+      "explain": "Taiwanese director of KANO (2014)."
+    },
+    {
+      "term": "Bāng Chhun-hong",
+      "aliases": [
+        "Bāng Chhun-hong",
+        "望春風"
+      ],
+      "explain": "The 1933 Taiwanese Hokkien song 望春風."
+    },
+    {
+      "term": "Teng Yu-hsien",
+      "aliases": [
+        "Teng Yu-hsien"
+      ],
+      "explain": "Hakka composer of 1930s Taiwanese popular songs, including 望春風."
+    }
+  ]
+}
