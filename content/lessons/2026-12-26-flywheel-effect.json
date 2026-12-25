@@ -1,0 +1,493 @@
+{
+  "slug": "flywheel-effect",
+  "date": "2026-12-26",
+  "subject": "business",
+  "related": [
+    "platform-strategy",
+    "seven-powers",
+    "good-strategy-bad-strategy",
+    "crossing-the-chasm",
+    "experience-economy",
+    "value-chain"
+  ],
+  "title": "The Flywheel Effect: how small, consistent pushes become momentum",
+  "dek": "In Good to Great (2001), Jim Collins argued that companies rarely become great through one dramatic move. Instead, they push a heavy wheel in one direction, turn after turn, until each turn starts feeding the next. This lesson explains the flywheel and its opposite, the doom loop, first, and then follows how Amazon, Kroger, Nucor, Vanguard and HubSpot used the idea, where it falls short, and what it could mean for cool dairy.",
+  "era": "Good to Great (October 2001) and Amazon's autumn 2001 flywheel sketch; How the Mighty Fall (2009); Turning the Flywheel (2019); cases from 1965 to 2019",
+  "reading_minutes": 15,
+  "honesty": "The definition of the flywheel and the Kroger and Nucor examples follow Jim Collins's own excerpt from Good to Great, chapter 8, which is published on his website and in a PDF hosted by Amazon Web Services. The account of Collins's autumn 2001 meeting with Jeff Bezos comes from Collins's introduction to Turning the Flywheel (2019), as quoted in Daniel Scrivner's summary of that monograph. Amazon's loop is described in Brad Stone's The Everything Store (2013), quoted by Jeff Haden in Inc. (October 2025). The third-party seller figures and the 'kicking our first party butt' line are taken directly from Bezos's 2018 letter to shareholders, published 11 April 2019, and Business Insider's report on it. The Amazon Prime launch details come from ZDNet (2 February 2005). HubSpot's switch from funnel to flywheel is from CMSWire's report on INBOUND 2018 (7 September 2018). The Vanguard section uses only its widely documented founding facts, because I could not read Collins's own Vanguard diagram; the loop I describe is my reading of Vanguard's structure, not a quotation of his drawing. The critique section and the cool dairy question are my own analysis. The lesson is text only.",
+  "timeline": [
+    {
+      "year": "1965",
+      "label": "Nucor starts turning its flywheel",
+      "detail": "According to Collins, Nucor began in 1965 simply trying to avoid bankruptcy, then built its first steel mill because it could not find a reliable supplier, and kept adding mini-mills as customers came."
+    },
+    {
+      "year": "1975",
+      "label": "John Bogle founds Vanguard",
+      "detail": "Bogle sets up Vanguard so that the company is owned by its own mutual funds, and so indirectly by the funds' investors. A year later it launches the First Index Investment Trust."
+    },
+    {
+      "year": "2001",
+      "label": "Good to Great is published, and Collins visits Amazon",
+      "detail": "In October 2001 Collins publishes Good to Great. That autumn, in the middle of the dot-com bust, Amazon invites him to talk with Jeff Bezos and his executive team about the flywheel effect, and the team sketches its own loop."
+    },
+    {
+      "year": "2005",
+      "label": "Amazon launches Prime",
+      "detail": "On 2 February 2005 Amazon introduces Prime: a flat US$79 a year for unlimited two-day shipping, a product designed to make customers come back more often."
+    },
+    {
+      "year": "2009",
+      "label": "How the Mighty Fall describes the stages of decline",
+      "detail": "Collins publishes a five-stage model of corporate decline. Stage 4, Grasping for Salvation, is where companies fall into the doom loop."
+    },
+    {
+      "year": "2018",
+      "label": "HubSpot retires the funnel",
+      "detail": "At its INBOUND conference in Boston in September 2018, HubSpot chief executive Brian Halligan tells marketers to replace the sales funnel with a customer flywheel."
+    },
+    {
+      "year": "2019",
+      "label": "Bezos: 58 percent from third-party sellers; Collins publishes Turning the Flywheel",
+      "detail": "Bezos's 2018 shareholder letter, published in April 2019, reports that independent sellers grew from 3 percent of Amazon's physical gross merchandise sales in 1999 to 58 percent in 2018. The same year Collins publishes a short monograph on building flywheels."
+    }
+  ],
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "Why executives kept looking for the one big move",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For most of the twentieth century, business writing told the story of corporate success as a series of decisive moments. A new chief executive arrives, announces a bold vision, launches a transformation programme, buys a rival, and the company is reborn. Magazine covers and annual reports encouraged this story because it is easy to tell: it has a hero, a turning point and a clear before and after. Consulting firms also sold large change programmes, so there was money in the idea that change happens in big, planned leaps."
+        },
+        {
+          "type": "p",
+          "text": "Jim Collins, a former Stanford Graduate School of Business lecturer, set out to test that story with data. In the late 1990s his research team looked for companies whose stock returns had been average or worse for fifteen years and then, after a transition point, beat the general market by a wide margin for the next fifteen years. They found eleven such companies, including Kroger, Nucor, Kimberly-Clark, Walgreens, Circuit City and Fannie Mae, and paired each one with a comparison company in the same industry that had the same opportunity but did not make the jump. The results were published in October 2001 as Good to Great."
+        },
+        {
+          "type": "p",
+          "text": "One of the most surprising findings, in Collins's telling, was what the researchers did not find. They kept asking executives how they had created alignment, motivated people and managed change. Some of the leaders did not even understand the question. Collins writes that his research team nearly revolted at having to keep asking it. The great companies had obviously achieved commitment and change, but they had not done it through launch events, slogans or one dramatic programme. That gap is where the flywheel idea came from."
+        }
+      ]
+    },
+    {
+      "id": "framework",
+      "kicker": "The Framework",
+      "title": "The heavy wheel, the loop and the doom loop",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Collins asks the reader to picture a huge flywheel: a metal disk about 30 feet across, 2 feet thick and weighing about 5,000 pounds, mounted on an axle. Pushing it takes great effort and at first it barely moves. After two or three hours it completes one turn. You keep pushing in the same direction, and each turn comes a little faster, because the momentum from earlier turns is still there. Eventually the wheel reaches a breakthrough point where its own weight works for you. If someone then asked which single push made it go so fast, the question would make no sense. It was all the pushes, added together, in a consistent direction."
+        },
+        {
+          "type": "p",
+          "text": "This picture carries three practical claims. The first is that results accumulate: each step builds on work already done. The second is that consistency of direction matters more than the size of any single push. The third concerns people. Collins found that great companies did not begin by announcing grand goals. They produced small, visible results that fit an overall concept, and people lined up behind the strategy because they could see it working. He summed up the loop like this:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Take steps forward that are consistent with the company's Hedgehog Concept, Collins's term for the intersection of what you are deeply passionate about, what you can be the best in the world at, and what drives your economic engine.",
+            "Those steps produce an accumulation of visible results.",
+            "Visible results build momentum in the flywheel.",
+            "People, both employees and investors, line up because they are energised by results rather than speeches, and their effort pushes the wheel further."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The opposite pattern Collins calls the doom loop. The comparison companies in his study often began a new programme with fanfare, failed to get results, reacted by changing direction, and then launched yet another programme. Each change of direction threw away the momentum that the previous turns had built. In his 2009 book How the Mighty Fall, Collins attached the doom loop to the fourth of five stages of decline, which he calls Grasping for Salvation: the moment when a struggling company reaches for a charismatic saviour, a dramatic acquisition or a radical restructuring, then another, then another."
+        },
+        {
+          "type": "p",
+          "text": "After Good to Great, the flywheel took on a second, more specific meaning, mostly because of Amazon. In this version, a company draws its business as a loop of causes and effects in which each component feeds the next, so that improving one part speeds up the whole cycle. Collins himself adopted this version in his 2019 monograph Turning the Flywheel, where he advises readers to name the components of their own loop, keep the list to four to six, and make sure the loop really closes back on itself. He also borrows an idea from Great by Choice (2011), which he wrote with Morten Hansen: to extend a flywheel, first fire small, cheap bullets to test new ideas, and fire a big cannonball only after the bullets have shown where the target is."
+        },
+        {
+          "type": "people",
+          "people": [
+            {
+              "name": "Jim Collins",
+              "text": "American business researcher and author (born 1958) who wrote Built to Last (1994, with Jerry Porras), Good to Great (2001), How the Mighty Fall (2009), Great by Choice (2011, with Morten Hansen) and Turning the Flywheel (2019)."
+            },
+            {
+              "name": "Morten Hansen",
+              "text": "Norwegian-born management scholar who co-wrote Great by Choice with Collins, the source of the 'fire bullets, then cannonballs' principle."
+            },
+            {
+              "name": "Jim Herring",
+              "text": "The Kroger executive whom Collins credits with starting the grocery chain's transformation without slogans or motivation campaigns."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cases",
+      "kicker": "How Companies Used It",
+      "title": "Amazon, Kroger, Nucor, Vanguard and HubSpot",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Amazon is the company most closely tied to the flywheel. Collins writes in Turning the Flywheel that in the autumn of 2001, just as Good to Great came out, Amazon invited him to a discussion with Jeff Bezos and a few members of the executive team. This was the middle of the dot-com bust, when many people doubted that Amazon would survive. Collins taught them the flywheel effect. Brad Stone's 2013 book The Everything Store describes what happened next: Bezos and his lieutenants sketched their own virtuous cycle. Lower prices led to more customer visits. More customers increased sales volume and attracted more commission-paying third-party sellers. That let Amazon get more out of fixed costs such as fulfilment centres and servers, and that efficiency allowed it to lower prices again. Feed any part of the loop, they reasoned, and the whole loop should accelerate."
+        },
+        {
+          "type": "p",
+          "text": "The sketch became a test for new projects: does this push one of the components of the wheel? Amazon Prime, launched on 2 February 2005, is a clear example. For a flat fee of US$79 a year, members got unlimited two-day shipping with no minimum order. In the announcement Bezos said that two-day shipping would become 'an everyday experience rather than an occasional indulgence.' The point was to make customers come back more often, which pushes the 'more customer visits' part of the wheel. Opening the site to independent sellers pushed the 'selection' and 'sellers' parts. The results show up in Bezos's 2018 letter to shareholders, published in April 2019. Third-party sellers had grown from 3 percent of Amazon's physical gross merchandise sales in 1999 to 58 percent in 2018, from US$0.1 billion to US$160 billion. Amazon's own first-party sales had also grown, from US$1.6 billion to US$117 billion, but Bezos wrote: 'Third-party sellers are kicking our first party butt. Badly.'"
+        },
+        {
+          "type": "p",
+          "text": "Kroger, the American grocery chain, is one of Collins's original Good to Great cases, and it shows the people side of the flywheel. Kroger had more than 50,000 employees and needed a radical new strategy that would change almost everything about how it built and ran stores. Jim Herring, the executive who started the change, told Collins's researchers that he avoided hoopla and motivation campaigns. 'We presented what we were doing in such a way that people saw our accomplishments,' he said. 'We tried to bring our plans to successful conclusion step by step, so that the mass of people would gain confidence from the successes, not just the words.' Collins describes this as turning the wheel from two turns to four, then to eight, then to sixteen, and only then saying: look at how well this is working, and extrapolate."
+        },
+        {
+          "type": "p",
+          "text": "Nucor, the American steelmaker, is Collins's example of a company that discovered its direction while pushing. According to Collins, Nucor began turning its flywheel in 1965 while simply trying to avoid bankruptcy. It built its first steel mill because it could not find a reliable supplier. Its people found that they could make steel better and cheaper than the large integrated producers, so they built more mini-mills, won more customers, and the momentum kept building. Nobody announced at the start that Nucor would become one of the most profitable steel companies in the United States; that goal only made sense after the wheel was already turning."
+        },
+        {
+          "type": "p",
+          "text": "Vanguard is the other company Collins diagrams in Turning the Flywheel, alongside Amazon. John Bogle founded Vanguard in 1975 with an unusual structure: the company is owned by its own mutual funds, and therefore indirectly by the people who invest in them. In 1976 it launched the First Index Investment Trust, a fund that simply tracked the market at very low cost. Read as a loop, the structure works like this: because there are no outside shareholders to pay, Vanguard can keep fees low; low fees leave more of the return with investors; better net returns attract more investors and assets; and more assets spread fixed costs further, which allows fees to fall again. This description is my reading of Vanguard's structure, not a quotation of Collins's drawing."
+        },
+        {
+          "type": "p",
+          "text": "HubSpot, the Boston marketing software company, used the flywheel to challenge one of the oldest diagrams in marketing, the sales funnel, in which a broad group of strangers narrows step by step into a small group of buyers. At its INBOUND conference in September 2018, chief executive Brian Halligan's keynote theme was 'retiring the funnel.' HubSpot's marketing vice-president Jon Dick explained that funnels treat customers as an output at the bottom, while a flywheel represents 'a circular process where customers feed growth,' through referrals, reviews and repeat purchases. Halligan argued that the era when the best product almost always won had given way to one in which the best customer experience almost always wins."
+        },
+        {
+          "type": "people",
+          "people": [
+            {
+              "name": "Jeff Bezos",
+              "text": "Founder of Amazon (1994) and its chief executive until 2021, whose team drew the company's virtuous-cycle sketch in 2001."
+            },
+            {
+              "name": "Brad Stone",
+              "text": "American journalist and author of The Everything Store: Jeff Bezos and the Age of Amazon (2013), which describes Amazon's flywheel sketch."
+            },
+            {
+              "name": "John Bogle",
+              "text": "American investor (1929–2019) who founded Vanguard in 1975 and launched its first index fund in 1976."
+            },
+            {
+              "name": "Brian Halligan",
+              "text": "Co-founder and chief executive of HubSpot, who used the INBOUND 2018 keynote to argue for replacing the marketing funnel with a flywheel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "kicker": "Critiques and Limits",
+      "title": "Where the flywheel story stops helping",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The first problem is with the research behind the idea. Good to Great selected companies after their success was already known and then looked backwards for what they had in common. Two of its eleven great companies collapsed within a few years of each other: Fannie Mae was placed into government conservatorship in September 2008, and Circuit City filed for bankruptcy in November 2008 and was liquidated in 2009. In his 2007 book The Halo Effect, Phil Rosenzweig argued that studies like this are vulnerable because interviewees and journalists describe a successful company's culture and strategy in glowing terms simply because it is successful. The critique does not prove that the flywheel is wrong, but it is a good reason to treat the flywheel as a useful way of thinking rather than a proven law."
+        },
+        {
+          "type": "p",
+          "text": "The second problem is that almost any business can draw a loop after the fact. A diagram with arrows from 'happy customers' to 'more customers' looks convincing, but it is only useful if each arrow is a real causal link that the company can measure and improve. Amazon's loop works because lower costs really do allow lower prices, and more sellers really do increase selection. Many imitation flywheels in pitch decks have arrows that are wishes rather than mechanisms."
+        },
+        {
+          "type": "p",
+          "text": "The third problem is that loops run in both directions. The same reinforcing structure that compounds growth can compound decline: fewer customers mean higher unit costs, which mean higher prices, which mean fewer customers. A flywheel also says nothing on its own about whether the direction is right. Collins's answer is that the wheel must be tested against the Hedgehog Concept, but that test depends on judgement, and a team can push hard and consistently in the wrong direction for years."
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere",
+      "title": "Japan's kaizen, a related idea from the 1980s",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The flywheel is not the first management idea to argue that steady, small improvements beat dramatic leaps. In 1986 the Japanese consultant Masaaki Imai published Kaizen: The Key to Japan's Competitive Success, which introduced Western readers to kaizen, a Japanese word for continuous improvement. Imai contrasted Western management's taste for big innovations with the Japanese practice of many small improvements made by everyone, every day, on the factory floor and in offices."
+        },
+        {
+          "type": "p",
+          "text": "The two ideas overlap but are not the same. Kaizen is mainly about process: making each step of production a little better through constant attention. Collins's flywheel is mainly about strategy and momentum: choosing one direction and making sure that each step reinforces the others. A company can practise kaizen without a coherent flywheel, improving many processes that do not add up to a strategy, and a company can draw a flywheel without the daily discipline that kaizen demands. The strongest examples, including Amazon, seem to combine both."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "How the flywheel became everyday business language",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Since the 2010s, the word flywheel has spread from strategy books into investor letters, startup pitch decks and marketing departments. Amazon executives refer to it in public, HubSpot built its marketing method around it, and the management magazine strategy+business published 'The Flywheel Philosophy' in September 2018, applying the idea to stakeholder relationships with employees, suppliers and communities. The idea also fits neatly with network effects and platform strategy, because platforms are loops in which more users attract more producers, who attract more users."
+        },
+        {
+          "type": "p",
+          "text": "Collins's 2019 monograph was partly an attempt to take the idea back to its original discipline. He insists that a flywheel is not a slogan but a specific, tested causal sequence, built from four to six components (if you have more than six, he writes, you are making it too complicated), and that a leader's main job is to keep turning it for years or decades, renewing and extending it rather than abandoning it every time a new trend appears."
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "kicker": "For cool dairy",
+      "title": "Drawing a flywheel for a vintage charity shop",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "Try drawing cool dairy's flywheel with no more than five components, and check that each arrow is a real mechanism. One possible loop: carefully chosen vintage pieces lead to more shoppers; more sales lead to larger donations to Taiwan women's organisations; publishing exactly how much each partner received builds trust; trust brings more shoppers and more people offering to donate clothes; more donated stock lets you choose better pieces. Which arrow is weakest today? Which single small push, such as a monthly donation report, consistent flat measurements or a regular drop day, would strengthen it? And what would a doom loop look like for cool dairy, for example changing the shop's style, price range and partner every few months?"
+        }
+      ]
+    }
+  ],
+  "read": [
+    {
+      "title": "Jim Collins, 'The Flywheel Effect' (concept page, jimcollins.com)",
+      "url": "https://www.jimcollins.com/concepts/the-flywheel.html",
+      "note": "Collins's own summary of the idea, with the excerpt from Good to Great describing the 5,000-pound flywheel and the doom loop."
+    },
+    {
+      "title": "Jim Collins, 'The Flywheel Effect: An excerpt from Good to Great' (PDF)",
+      "url": "https://pages.awscloud.com/rs/112-TZM-766/images/Jim_Collins_The_Flywheel_Effect%20EN.pdf",
+      "note": "The longer chapter 8 excerpt, including the Kroger and Nucor stories and the research team's 'stupid question.'"
+    },
+    {
+      "title": "Jeff Bezos, '2018 Letter to Shareholders' (Amazon, 11 April 2019)",
+      "url": "https://www.aboutamazon.com/news/company-news/2018-letter-to-shareholders",
+      "note": "The year-by-year table of third-party sellers' share of Amazon sales, from 3 percent in 1999 to 58 percent in 2018."
+    },
+    {
+      "title": "'Jeff Bezos: Third-party sellers are kicking Amazon's butt' (Business Insider, April 2019)",
+      "url": "https://www.businessinsider.com/jeff-bezos-shareholders-letter-third-party-sellers-are-kicking-amazons-butt-2019-4",
+      "note": "News report on the 2018 letter and what it said about sellers and Prime."
+    },
+    {
+      "title": "Dawn Kawamoto, 'Amazon unveils flat-fee shipping' (ZDNet, 2 February 2005)",
+      "url": "https://www.zdnet.com/article/amazon-unveils-flat-fee-shipping/",
+      "note": "Contemporary report on the launch of Amazon Prime at US$79 a year."
+    },
+    {
+      "title": "Dom Nicastro, 'Takeaways from HubSpot INBOUND 2018' (CMSWire, 7 September 2018)",
+      "url": "https://www.cmswire.com/digital-marketing/takeaways-from-hubspot-inbound-2018/",
+      "note": "How HubSpot announced that it was retiring the marketing funnel in favour of a flywheel."
+    },
+    {
+      "title": "Kate Isaacs and Allison Neale, 'The Flywheel Philosophy' (strategy+business, 20 September 2018)",
+      "url": "https://www.strategy-business.com/article/The-Flywheel-Philosophy",
+      "note": "Applies the flywheel to relationships with employees, suppliers, investors and communities."
+    },
+    {
+      "title": "Masaaki Imai, Kaizen: The Key to Japan's Competitive Success (1986, Internet Archive)",
+      "url": "https://archive.org/details/kaizen00masa",
+      "note": "The book that introduced continuous improvement to Western managers, for comparison with the flywheel."
+    }
+  ],
+  "listen": [],
+  "watch": [],
+  "fun_fact": {
+    "title": "Amazon's own shop lost to its guests",
+    "text": "When Amazon opened its site to independent sellers, it was inviting competitors onto its own shelves, because those sellers often offered the same products that Amazon sold itself. The bet was that more selection would turn the flywheel faster for everyone. It worked so well that by 2018 the outside sellers accounted for 58 percent of the physical goods sold on Amazon, up from 3 percent in 1999. In his shareholder letter Jeff Bezos admitted it in unusually blunt words: 'Third-party sellers are kicking our first party butt. Badly.'"
+  },
+  "glossary": [
+    {
+      "term": "Flywheel effect",
+      "aliases": [
+        "flywheel",
+        "flywheels"
+      ],
+      "explain": "Jim Collins's idea that great results come from many consistent pushes in one direction that build momentum, and, in its later form, a loop of business components that each feed the next."
+    },
+    {
+      "term": "Doom loop",
+      "aliases": [
+        "doom loops"
+      ],
+      "explain": "Collins's name for the opposite of the flywheel: launching new programmes, failing to get results, and changing direction again, losing momentum each time."
+    },
+    {
+      "term": "Hedgehog Concept",
+      "aliases": [
+        "Hedgehog"
+      ],
+      "explain": "Collins's test for a strategy: the intersection of what you are deeply passionate about, what you can be the best in the world at, and what drives your economic engine."
+    },
+    {
+      "term": "Virtuous cycle",
+      "aliases": [
+        "virtuous-cycle"
+      ],
+      "explain": "A chain of events in which each result reinforces the cause that produced it; Amazon's name for its flywheel sketch."
+    },
+    {
+      "term": "Fire bullets, then cannonballs",
+      "aliases": [
+        "bullets, then cannonballs"
+      ],
+      "explain": "Principle from Great by Choice: test new ideas with small, cheap experiments before committing large resources."
+    },
+    {
+      "term": "Jim Collins",
+      "aliases": [
+        "Collins"
+      ],
+      "explain": "American business researcher (born 1958) and author of Good to Great and Turning the Flywheel."
+    },
+    {
+      "term": "Good to Great",
+      "aliases": [],
+      "explain": "Collins's October 2001 book on eleven companies that moved from average to outstanding stock returns; chapter 8 introduces the flywheel."
+    },
+    {
+      "term": "How the Mighty Fall",
+      "aliases": [],
+      "explain": "Collins's 2009 book describing five stages of corporate decline."
+    },
+    {
+      "term": "Great by Choice",
+      "aliases": [],
+      "explain": "2011 book by Jim Collins and Morten Hansen on companies that thrived in uncertain conditions."
+    },
+    {
+      "term": "Turning the Flywheel",
+      "aliases": [],
+      "explain": "Collins's 2019 monograph with practical advice on drawing and extending a company's flywheel."
+    },
+    {
+      "term": "Morten Hansen",
+      "aliases": [
+        "Hansen"
+      ],
+      "explain": "Management scholar and Collins's co-author on Great by Choice."
+    },
+    {
+      "term": "Jeff Bezos",
+      "aliases": [
+        "Bezos"
+      ],
+      "explain": "Founder of Amazon, whose team drew the company's flywheel in 2001."
+    },
+    {
+      "term": "Brad Stone",
+      "aliases": [],
+      "explain": "Journalist whose 2013 book The Everything Store describes Amazon's flywheel sketch."
+    },
+    {
+      "term": "The Everything Store",
+      "aliases": [],
+      "explain": "Brad Stone's 2013 history of Amazon and Jeff Bezos."
+    },
+    {
+      "term": "Amazon Prime",
+      "aliases": [
+        "Prime"
+      ],
+      "explain": "Amazon's membership programme, launched 2 February 2005 at US$79 a year for unlimited two-day shipping."
+    },
+    {
+      "term": "Third-party sellers",
+      "aliases": [
+        "third-party seller",
+        "independent sellers"
+      ],
+      "explain": "Independent businesses that sell on Amazon's site; 58 percent of Amazon's physical gross merchandise sales in 2018."
+    },
+    {
+      "term": "Gross merchandise sales",
+      "aliases": [],
+      "explain": "The total value of goods sold through a marketplace, before fees and costs."
+    },
+    {
+      "term": "Kroger",
+      "aliases": [],
+      "explain": "American supermarket chain and one of Good to Great's eleven companies."
+    },
+    {
+      "term": "Jim Herring",
+      "aliases": [
+        "Herring"
+      ],
+      "explain": "Kroger executive who started its transformation step by step, without motivation campaigns."
+    },
+    {
+      "term": "Nucor",
+      "aliases": [],
+      "explain": "American steelmaker and Good to Great company that grew through low-cost mini-mills from 1965 onward."
+    },
+    {
+      "term": "Mini-mill",
+      "aliases": [
+        "mini-mills"
+      ],
+      "explain": "A smaller steel plant that makes steel from scrap in electric arc furnaces, cheaper to build than an integrated mill."
+    },
+    {
+      "term": "Vanguard",
+      "aliases": [],
+      "explain": "American investment company founded by John Bogle in 1975 and owned by its own funds."
+    },
+    {
+      "term": "John Bogle",
+      "aliases": [
+        "Bogle"
+      ],
+      "explain": "Founder of Vanguard (1929–2019) and pioneer of low-cost index funds."
+    },
+    {
+      "term": "Index fund",
+      "aliases": [
+        "index funds"
+      ],
+      "explain": "A fund that tracks a market index instead of picking individual stocks, usually at low cost."
+    },
+    {
+      "term": "HubSpot",
+      "aliases": [],
+      "explain": "Boston marketing and sales software company that replaced its funnel model with a flywheel in 2018."
+    },
+    {
+      "term": "Brian Halligan",
+      "aliases": [
+        "Halligan"
+      ],
+      "explain": "HubSpot co-founder and chief executive who announced the move from funnel to flywheel."
+    },
+    {
+      "term": "Sales funnel",
+      "aliases": [
+        "funnel",
+        "marketing funnel"
+      ],
+      "explain": "Traditional diagram in which many prospects narrow step by step into a few buyers."
+    },
+    {
+      "term": "Fannie Mae",
+      "aliases": [],
+      "explain": "US mortgage company and Good to Great case, placed in government conservatorship in September 2008."
+    },
+    {
+      "term": "Circuit City",
+      "aliases": [],
+      "explain": "US electronics retailer and Good to Great case that filed for bankruptcy in November 2008."
+    },
+    {
+      "term": "The Halo Effect",
+      "aliases": [
+        "halo effect"
+      ],
+      "explain": "Phil Rosenzweig's 2007 book arguing that success makes observers describe a company's culture and strategy too favourably."
+    },
+    {
+      "term": "Phil Rosenzweig",
+      "aliases": [
+        "Rosenzweig"
+      ],
+      "explain": "Business school professor and author of The Halo Effect."
+    },
+    {
+      "term": "Kaizen",
+      "aliases": [],
+      "explain": "Japanese term for continuous improvement through many small changes."
+    },
+    {
+      "term": "Masaaki Imai",
+      "aliases": [
+        "Imai"
+      ],
+      "explain": "Japanese consultant whose 1986 book introduced kaizen to Western managers."
+    }
+  ]
+}
