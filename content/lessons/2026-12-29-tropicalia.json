@@ -1,0 +1,910 @@
+{
+  "slug": "tropicalia",
+  "date": "2026-12-29",
+  "subject": "music",
+  "related": [
+    "psychedelia",
+    "british-invasion",
+    "folk-revival",
+    "taiwan-campus-folk",
+    "glam-rock",
+    "punk",
+    "cinema-novo"
+  ],
+  "title": "Tropicália: Brazil's Cannibal Pop Revolution (1967–1972)",
+  "dek": "In 1967 and 1968 a group of young musicians from Bahia, led by Caetano Veloso and Gilberto Gil, mixed samba, bossa nova and Afro-Brazilian rhythms with electric guitars, Beatles-style psychedelia and avant-garde orchestras. The right-wing military government saw them as dangerous, and the nationalist student left booed them for selling out to American culture. Within two years the movement had a manifesto album, a near-riot at a song festival and its two leaders in prison and then in exile in London. This lesson tells that story and explains why Tropicália still shapes how the world hears Brazilian music.",
+  "era": "About 1967 to 1972, centred on Salvador da Bahia, São Paulo and Rio de Janeiro under Brazil's military dictatorship (1964–1985), with roots in 1920s Brazilian modernism and 1950s bossa nova, and an afterlife in MPB and in the work of musicians such as David Byrne and Beck.",
+  "reading_minutes": 20,
+  "honesty": "This lesson keeps to dates, names and events documented in the English Wikipedia articles Tropicália, Tropicália: ou Panis et Circencis, Caetano Veloso, Gilberto Gil, Os Mutantes, Gal Costa, Tom Zé, Torquato Neto, Rogério Duprat, Hélio Oiticica, Anthropophagic Manifesto and Institutional Act Number Five; the Portuguese Wikipedia articles Marcha contra a Guitarra Elétrica, Jovem Guarda (programa de televisão) and Chega de Saudade; Robin Denselow's 2011 Guardian piece on the arrest of Gil and Veloso; a 2008 Folha de S.Paulo note on 'É Proibido Proibir'; and a 2015 Story Studio (故事) article on Taiwan's 熱門音樂 history. Sources disagree about how long Gil and Veloso were held in 1969, so the lesson follows the Guardian's account and says so. The analysis sections are my own summary, not claims from a single source.",
+  "timeline": [
+    {
+      "year": "1928",
+      "label": "The Cannibal Manifesto",
+      "detail": "The poet Oswald de Andrade publishes the Manifesto Antropófago, arguing that Brazil should 'eat' foreign culture and turn it into something of its own."
+    },
+    {
+      "year": "1958",
+      "label": "Bossa nova begins",
+      "detail": "On 10 July João Gilberto records 'Chega de Saudade' by Antonio Carlos Jobim and Vinicius de Moraes, a recording usually treated as the starting point of bossa nova."
+    },
+    {
+      "year": "1964",
+      "label": "Military coup",
+      "detail": "The armed forces overthrow President João Goulart and begin a dictatorship that lasts until 1985."
+    },
+    {
+      "year": "1965",
+      "label": "Jovem Guarda on TV",
+      "detail": "On 22 August TV Record launches the Sunday show Jovem Guarda, hosted by Roberto Carlos, Erasmo Carlos and Wanderléa, which makes Beatles-style 'iê-iê-iê' pop hugely popular in Brazil."
+    },
+    {
+      "year": "1966",
+      "label": "Os Mutantes form",
+      "detail": "Brothers Arnaldo Baptista and Sérgio Dias Baptista form Os Mutantes in São Paulo with singer Rita Lee."
+    },
+    {
+      "year": "1967",
+      "label": "The march against the electric guitar",
+      "detail": "On 17 July Elis Regina leads a march through São Paulo under the slogan 'Defend what is ours', protesting against foreign influence in Brazilian music."
+    },
+    {
+      "year": "1967",
+      "label": "Hélio Oiticica's Tropicália",
+      "detail": "The artist Hélio Oiticica shows a walk-through installation called Tropicália, which later gives the movement its name."
+    },
+    {
+      "year": "1967",
+      "label": "The TV Record festival",
+      "detail": "On 21 October, at the third Festival of Brazilian Popular Music, Caetano Veloso's 'Alegria, Alegria' (backed by the Beat Boys) wins fourth prize and Gilberto Gil's 'Domingo no Parque' (backed by Os Mutantes) wins second. Rock bands have never played the festival before."
+    },
+    {
+      "year": "1968",
+      "label": "The manifesto album",
+      "detail": "Tropicália: ou Panis et Circencis comes out in mid-1968, with Veloso, Gil, Gal Costa, Tom Zé, Os Mutantes and Nara Leão, arrangements by Rogério Duprat and lyrics by Torquato Neto."
+    },
+    {
+      "year": "1968",
+      "label": "'É Proibido Proibir'",
+      "detail": "In September, at TUCA in São Paulo during the International Song Festival, students boo and pelt Veloso and Os Mutantes; Veloso answers with an angry improvised speech and withdraws from the competition."
+    },
+    {
+      "year": "1968",
+      "label": "AI-5",
+      "detail": "On 13 December President Artur da Costa e Silva issues Institutional Act Number Five, which suspends habeas corpus and closes Congress."
+    },
+    {
+      "year": "1968",
+      "label": "Arrest",
+      "detail": "On 27 December Veloso and Gil are arrested without charge."
+    },
+    {
+      "year": "1969",
+      "label": "Exile",
+      "detail": "After prison and house arrest, Gil and Veloso play a farewell concert in Salvador in July and leave for Europe, settling in London."
+    },
+    {
+      "year": "1972",
+      "label": "Return",
+      "detail": "Veloso and Gil return to Brazil. Rita Lee leaves Os Mutantes. Torquato Neto dies on 10 November, the day after his 28th birthday."
+    },
+    {
+      "year": "1993",
+      "label": "Tropicália 2",
+      "detail": "Veloso and Gil release Tropicália 2 to mark 25 years of the movement."
+    },
+    {
+      "year": "1998",
+      "label": "Beck's Mutations",
+      "detail": "Beck releases Mutations, whose title nods to Os Mutantes; its single 'Tropicalia' reaches number 21 on Billboard's Modern Rock chart."
+    },
+    {
+      "year": "2003",
+      "label": "Minister Gil",
+      "detail": "Gilberto Gil becomes Brazil's Minister of Culture under President Lula, serving until 2008."
+    }
+  ],
+  "read": [
+    {
+      "title": "Wikipedia — Tropicália",
+      "url": "https://en.wikipedia.org/wiki/Tropic%C3%A1lia",
+      "note": "The movement as a whole: antropofagia, the album, the festival, the arrests and the influence abroad."
+    },
+    {
+      "title": "Wikipedia — Tropicália: ou Panis et Circencis",
+      "url": "https://en.wikipedia.org/wiki/Tropic%C3%A1lia:_ou_Panis_et_Circencis",
+      "note": "The manifesto album and who is who on its Sgt. Pepper-style cover."
+    },
+    {
+      "title": "Wikipedia — Caetano Veloso",
+      "url": "https://en.wikipedia.org/wiki/Caetano_Veloso",
+      "note": "The movement's main thinker and provocateur, from Santo Amaro to London and back."
+    },
+    {
+      "title": "Wikipedia — Gilberto Gil",
+      "url": "https://en.wikipedia.org/wiki/Gilberto_Gil",
+      "note": "Gil's life from Salvador to exile, reggae in London and the Ministry of Culture."
+    },
+    {
+      "title": "Wikipedia — Os Mutantes",
+      "url": "https://en.wikipedia.org/wiki/Os_Mutantes",
+      "note": "The São Paulo psychedelic band that backed both leaders."
+    },
+    {
+      "title": "Wikipedia — Hélio Oiticica",
+      "url": "https://en.wikipedia.org/wiki/H%C3%A9lio_Oiticica",
+      "note": "The visual artist whose 1967 installation named the movement."
+    },
+    {
+      "title": "Wikipedia — Institutional Act Number Five",
+      "url": "https://en.wikipedia.org/wiki/Institutional_Act_Number_Five",
+      "note": "The December 1968 decree that ended the movement's open phase."
+    },
+    {
+      "title": "Folha de S.Paulo — Caetano Veloso, vaiado, apresentou 'É Proibido Proibir' no Tuca (2008, Portuguese)",
+      "url": "https://www1.folha.uol.com.br/folha/publifolha/363271-ha-40-anos-caetano-veloso-vaiado-apresentou-e-proibido-proibir-no-tuca-em-sp.shtml",
+      "note": "A Brazilian newspaper's anniversary note on the night at TUCA."
+    },
+    {
+      "title": "Wikipédia — Marcha contra a Guitarra Elétrica (Portuguese)",
+      "url": "https://pt.wikipedia.org/wiki/Marcha_contra_a_Guitarra_El%C3%A9trica",
+      "note": "The July 1967 protest against the electric guitar."
+    },
+    {
+      "title": "故事 StoryStudio — 「我們要有自己的歌！」──臺灣的熱門音樂發展史",
+      "url": "https://storystudio.tw/article/gushi/singoursongs/",
+      "note": "How American pop reached Taiwanese youth in the same years, through the US forces radio station."
+    }
+  ],
+  "watch": [],
+  "listen": [],
+  "fun_fact": {
+    "title": "There is a Brazilian tree frog named after the movement",
+    "text": "In 2021 scientists described a new species of Brazilian tree frog and named it Scinax tropicalia in honour of the Tropicália movement. A band that was once booed off stage and whose leaders were sent into exile now has an animal named after it."
+  },
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "Before Tropicália: bossa nova, a coup and a fight over guitars",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To understand Tropicália, it helps to know what Brazilian popular music sounded like in the early 1960s. The most admired style was bossa nova, a quiet, sophisticated form of samba with jazz harmonies. It is usually dated to 10 July 1958, when João Gilberto recorded 'Chega de Saudade', a song by Antonio Carlos Jobim with lyrics by Vinicius de Moraes. Gilberto's soft voice and his new way of playing the guitar became the sound of a modern, confident Brazil."
+        },
+        {
+          "type": "p",
+          "text": "In 1964 the armed forces overthrew President João Goulart and began a military dictatorship that lasted until 1985. Many musicians and students responded with protest songs and a strong cultural nationalism. For them, Brazilian music had to stay Brazilian: acoustic guitars, samba rhythms and songs about the poor of the countryside, not electric guitars copied from the United States and Britain. This style of politically serious song grew into what became known as MPB, música popular brasileira."
+        },
+        {
+          "type": "p",
+          "text": "At the same time, millions of young Brazilians loved rock and roll. On 22 August 1965 TV Record launched a Sunday afternoon show called Jovem Guarda, hosted by Roberto Carlos, Erasmo Carlos and Wanderléa. The show made Beatles-influenced pop, called 'iê-iê-iê' after the 'yeah yeah yeah' of Beatles songs, hugely popular until early 1968. The serious MPB camp saw this as shallow and foreign."
+        },
+        {
+          "type": "p",
+          "text": "The conflict became public on 17 July 1967, when the singer Elis Regina led a march through the centre of São Paulo under the slogan 'Defender o que é nosso' ('Defend what is ours'). It is remembered as the Marcha contra a Guitarra Elétrica, the march against the electric guitar. Its aim was to defend national music against foreign invasion. Only three months later, the young musicians who became the tropicalistas would answer it by plugging in."
+        }
+      ]
+    },
+    {
+      "id": "cannibals",
+      "kicker": "Ideas",
+      "title": "The idea underneath: eating the world",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The central idea of Tropicália was older than any of its musicians. In 1928 the modernist poet Oswald de Andrade published the Manifesto Antropófago, the Cannibal Manifesto. It was inspired by Abaporu, a painting by his wife, Tarsila do Amaral. Oswald pointed to the Tupi peoples of the Brazilian coast, who practised forms of ritual cannibalism, and turned their practice into a metaphor for culture: Brazil should not reject European culture or copy it politely, but swallow it, digest it and make something new. His most famous line, written in English in the original, is 'Tupi or not Tupi, that is the question.' It is itself an example of the method, because it eats Shakespeare."
+        },
+        {
+          "type": "p",
+          "text": "The tropicalistas took this idea, called antropofagia, and applied it to records. They felt free to use the Beatles, Jimi Hendrix-style guitar noise, avant-garde orchestras, Afro-Brazilian rhythms from Bahia, old-fashioned sentimental ballads and television jingles in the same song. In this view, choosing between 'authentic Brazilian music' and 'foreign pop' was a false choice. Brazil had always mixed influences, so the honest thing was to mix them openly."
+        },
+        {
+          "type": "p",
+          "text": "The name came from visual art. In 1967 the Rio artist Hélio Oiticica built an installation called Tropicália, a kind of maze with sand, plants and huts that the visitor walked through, ending at a television set. It mocked the postcard image of Brazil as a tropical paradise while showing the real mix of poverty, nature and mass media. Oiticica also made Parangolés, layered capes of fabric and plastic that people wore and danced in, first developed with dancers from the Mangueira samba school. When Veloso wrote a song with the same title, the word attached itself to the whole movement."
+        },
+        {
+          "type": "p",
+          "text": "The tropicalistas also adopted an unlikely icon: Carmen Miranda, the singer known in the 1930s as the 'Queen of Samba', who became a Hollywood star in the 1940s with her fruit hats. Many Brazilians had come to see her as an embarrassing caricature of their country. Veloso later called her a 'culturally repulsive object' for his generation, and he imitated her gestures on stage on purpose. The scholar Christopher Dunn describes this as treating Carmen Miranda as 'an allegory of Brazilian culture and its reception abroad'. The point was to ask who decides what counts as authentically Brazilian."
+        }
+      ]
+    },
+    {
+      "id": "bahia",
+      "kicker": "People",
+      "title": "The group from Bahia and their São Paulo allies",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The core of the movement came from the north-eastern state of Bahia, the centre of Afro-Brazilian culture in Brazil. Caetano Veloso was born on 7 August 1942 in Santo Amaro da Purificação, and moved to Rio in 1965 with his sister, the singer Maria Bethânia. Gilberto Gil was born on 26 June 1942 in Salvador and spent much of his childhood in the small town of Ituaçu. Gal Costa, born in Salvador on 26 September 1945, became the movement's great voice. Tom Zé, born Antônio José Santana Martins on 11 October 1936, grew up in Irará in the dry sertão and brought an experimental, almost absurd humour. The poet Torquato Neto, from Teresina in Piauí, wrote many of the lyrics."
+        },
+        {
+          "type": "p",
+          "text": "When the group moved to São Paulo, it met the people who gave it a new sound. Os Mutantes were a teenage psychedelic trio formed in 1966 by the brothers Arnaldo Baptista and Sérgio Dias Baptista with the singer Rita Lee. Another Baptista brother, Cláudio César, built many of their instruments and effects, including Sérgio's 'Golden Guitar'. Rogério Duprat was a classically trained composer who had studied in Europe with Karlheinz Stockhausen and Pierre Boulez, and he wrote orchestral arrangements that crashed strings and brass into rock songs. The concrete poets of São Paulo, especially Augusto de Campos, became intellectual partners and defenders of the group."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Caetano Veloso: the movement's main theorist and provocateur, a songwriter who treated performances as art happenings.",
+            "Gilberto Gil: a guitarist and songwriter whose music drew on Bahian rhythms, the Beatles and the Rio musician Jorge Ben, who mixed samba and bossa nova with rhythm and blues, soul and funk.",
+            "Gal Costa: the movement's leading female voice, whose 1969 solo debut album included 'Baby' and 'Divino Maravilhoso'.",
+            "Tom Zé: the oddest and most experimental member, forgotten for two decades and rediscovered in the 1990s.",
+            "Os Mutantes: the psychedelic band that backed Gil and Veloso and released their own debut album in 1968.",
+            "Rogério Duprat: the avant-garde arranger who gave the records their orchestral surprises.",
+            "Torquato Neto: the poet-lyricist who wrote some of the movement's most important words."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "festival",
+      "kicker": "Events",
+      "title": "October 1967: plugging in at the TV festival",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the 1960s Brazilian song festivals were huge television events, closer to a sports final than a concert. The audience cheered and booed openly, and winning songs became national hits. On 21 October 1967, at the third Festival of Brazilian Popular Music on TV Record, Veloso sang 'Alegria, Alegria' backed by the Beat Boys, a rock band from Argentina, and Gil sang 'Domingo no Parque' ('Sunday in the Park') backed by Os Mutantes. It was the first time rock bands had performed at the festival."
+        },
+        {
+          "type": "p",
+          "text": "The result was a surprise. Veloso won fourth prize and a standing ovation, and Gil won second prize. 'Alegria, Alegria' was a fast, cheerful song full of images of city life, newspapers and pop culture, a long way from the rural protest songs the festival audience expected. Coming only three months after the march against the electric guitar, these performances are often treated as the real start of Tropicália."
+        }
+      ]
+    },
+    {
+      "id": "album",
+      "kicker": "Deep dive",
+      "title": "Tropicália: ou Panis et Circencis, the manifesto on vinyl",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In mid-1968 the group released a collective album, Tropicália: ou Panis et Circencis. The Latin part of the title means 'bread and circuses', the old phrase for keeping a population quiet with food and entertainment. The album features Veloso, Gil, Gal Costa, Tom Zé, Os Mutantes and Nara Leão, a singer previously associated with bossa nova, with arrangements by Rogério Duprat and lyrics by Torquato Neto. Veloso and Gil were the main creative forces. It is regarded as the musical manifesto of the movement."
+        },
+        {
+          "type": "p",
+          "text": "The cover is a deliberate tribute to the Beatles' Sgt. Pepper's Lonely Hearts Club Band, released the year before. The artists pose like a formal family portrait, holding objects. Gil sits on the floor holding the graduation photo of the lyricist Capinan. Rogério Duprat holds a chamber pot as if it were a teacup. Gal Costa wears a yellow dress beside Torquato Neto in a cap. Veloso holds a picture of Nara Leão. Tom Zé and the three Mutantes, Arnaldo Baptista, Rita Lee and Sérgio Dias, stand behind. The picture mixes high seriousness with a joke, which is the album's method too."
+        },
+        {
+          "type": "p",
+          "text": "Musically, the record uses unusual time signatures, unexpected song structures and sudden shifts between styles, and its lyrics carry veiled criticism of the 1964 coup. Rolling Stone Brasil ranked it number 2 on its list of the 100 greatest Brazilian albums, and placed its title track and the song 'Baby' among the greatest Brazilian songs. For a first listen, the songs 'Panis et Circencis' (sung by Os Mutantes), 'Baby' (sung by Gal Costa) and 'Geléia Geral' are good entry points."
+        }
+      ]
+    },
+    {
+      "id": "forbidden",
+      "kicker": "Deep dive",
+      "title": "September 1968: 'It is forbidden to forbid'",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "By 1968 the movement was famous and deeply divisive. Marxist-influenced students on the left saw Tropicália as a betrayal, because it seemed to celebrate American and British pop at a time when the left wanted a nationalist culture against imperialism. The military right saw the tropicalistas as anarchic and immoral. The movement was attacked from both sides, partly because it refused both sides' version of what Brazil should be."
+        },
+        {
+          "type": "p",
+          "text": "The clash came to a head in September 1968 at the International Song Festival. The São Paulo rounds were held at TUCA, the theatre of the Catholic University, and the audience included many left-wing students. In the first round on 12 September, Veloso appeared in a shiny green plastic suit hung with electrical wires and necklaces of animal teeth, backed by Os Mutantes, and played loud psychedelic music with sexual stage movements. The crowd booed and shouted."
+        },
+        {
+          "type": "p",
+          "text": "For the round on 15 September he played a new song, 'É Proibido Proibir' ('It Is Forbidden to Forbid'). He had taken the title from a slogan of the student protests in Paris in May 1968, which he had seen in a photo of a protest poster reproduced in a magazine. Students hissed as soon as his name was announced. Within minutes the performers were being hit with fruit, eggs and paper balls, and part of the audience turned their backs; Os Mutantes turned their backs on the audience in return. Veloso stopped singing and delivered an angry improvised speech accusing the students of cultural conservatism. Gil came on stage to support him. Veloso announced he was withdrawing from the competition, finished the song deliberately out of tune, and the group walked off arm in arm. The chaotic performance was recorded and released as a single."
+        },
+        {
+          "type": "p",
+          "text": "This moment explains Tropicália better than any definition. The students who booed believed they were defending Brazil against foreign domination. Veloso believed they were behaving like censors themselves, telling artists what they were allowed to sound like, at the very moment when a real dictatorship was censoring everyone."
+        }
+      ]
+    },
+    {
+      "id": "repression",
+      "kicker": "Events",
+      "title": "December 1968: AI-5, prison and exile",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "During 1968 opposition to the dictatorship grew. After a student, Edson Luís de Lima Souto, was killed by military police in Rio, there were mass protests, including the March of the One Hundred Thousand, in which Gil and Veloso took part. In October 1968 Gil and Veloso played a series of shows at the Rio nightclub Sucata with Hélio Oiticica's banner 'Seja marginal, seja herói' ('Be an outlaw, be a hero') on stage. A television journalist, Randal Juliano, spread a story that they had sung the national anthem as a subversive parody."
+        },
+        {
+          "type": "p",
+          "text": "On 13 December 1968 President Artur da Costa e Silva issued Institutional Act Number Five, known as AI-5. It suspended most civil rights, including habeas corpus, and allowed the president to force Congress into recess, which he did almost at once. AI-5 opened the harshest period of the dictatorship, with heavy censorship, arrests and torture."
+        },
+        {
+          "type": "p",
+          "text": "Two weeks later, on 27 December 1968, Veloso and Gil were arrested without charge. They were told they were more dangerous than ordinary political activists. Accounts of their detention differ. According to the Guardian's Robin Denselow, they were jailed for two months and kept under house arrest for four more before being allowed to leave the country. In prison Gil began to meditate, followed a macrobiotic diet and wrote four songs, including 'Cérebro Electrônico' ('Electronic Brain'). In July 1969 they played a farewell concert in Salvador and left for Europe. They chose London, as Denselow reports, 'because of the Beatles and Stones'."
+        },
+        {
+          "type": "p",
+          "text": "In London the two lived in a house in Chelsea with their wives and manager. Gil was involved in the 1971 Glastonbury Free Festival and heard reggae for the first time, listening to Bob Marley, Jimmy Cliff and Burning Spear, which later shaped his music. Both returned to Brazil in 1972. By then the movement's open phase was over. Os Mutantes moved towards progressive rock and Rita Lee left the band in 1972. Torquato Neto died by suicide on 10 November 1972, the day after his 28th birthday."
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "kicker": "Analysis",
+      "title": "What Tropicália was really about",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tropicália is often described as Brazilian psychedelic rock, but the sound was only part of it. Its real subject was the question of authenticity: who has the right to say what a national culture is? The left said the true Brazil was rural, acoustic and anti-American. The military said it was patriotic, Catholic and orderly. The tropicalistas answered that Brazil was all of these things at once, plus television, advertising, Carmen Miranda, Afro-Bahian drumming and the Beatles, and that pretending otherwise was a form of censorship."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Mixing was the method. Antropofagia gave the musicians a Brazilian reason to use foreign sounds, so they could claim to be more Brazilian, not less, when they plugged in.",
+            "Style was politics. Costumes, sexual stage movements and bad taste on purpose were ways of challenging both the moral order of the military and the seriousness of the left.",
+            "Bahia mattered. Most of the core group came from the north-east, a region often looked down on by Rio and São Paulo, and they brought Afro-Brazilian culture to the centre of national pop.",
+            "The state took it seriously. The arrests show that the government saw cultural experiment, not only open protest, as a threat. Gil later said the government saw 'something new, something that can't quite be understood… That is dangerous.'"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "There are criticisms too. The critic Roberto Schwarz argued that Tropicália's taste for the absurd could make Brazil's problems look like a permanent, almost natural condition rather than something politics could change. The movement also lived in a constant, uneasy relationship with the mass media it used: it needed television to reach people, but television wanted hits and scandal rather than art."
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere",
+      "title": "What was happening elsewhere at the same time",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tropicália was part of a worldwide 1968. In Britain and the United States, the Beatles' Sgt. Pepper's Lonely Hearts Club Band (1967) had turned the rock album into an art object, and the psychedelia lesson covers that side of the story. In France, the student and worker uprising of May 1968 produced the slogan that Veloso borrowed for 'É Proibido Proibir'. In the United States, late in 1968 the tropicalistas began to identify with Black Power, which matched their interest in Afro-Brazilian culture. In Brazilian cinema, the Cinema Novo directors were asking the same questions about national identity on screen, and the Cinema Novo lesson covers them."
+        },
+        {
+          "type": "p",
+          "text": "In Taiwan, the same Cold War produced a very different scene. Because Taiwan was part of the American military system in Asia, US forces were stationed there through the Vietnam War, and in 1957 the American Forces Network Taiwan (AFNT, later ICRT) began producing its own programmes. Taiwanese city youth heard the latest American hits through AFNT, and the broadcaster 費禮 (the pen name of 平鑫濤, founder of 皇冠雜誌) popularised the term 熱門音樂 for this music on his radio show from 1958. Local bands formed to play Western songs in clubs and restaurants that served American servicemen. In 1968 the magazine 《今天》 published a 28-page history of Taiwan's 熱門音樂 scene from 1956 to 1968."
+        },
+        {
+          "type": "p",
+          "text": "The comparison is useful. In both Brazil and Taiwan, authoritarian governments ruled, and American pop arrived as part of the Cold War. In Brazil, young musicians openly 'ate' that pop and turned it into a new national music, and were punished for it. In Taiwan under martial law, young people mostly copied Western songs, and the demand to write 'our own songs' came later, in the campus folk movement of the 1970s, which the Taiwan campus folk lesson covers."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "After Tropicália: MPB, rediscovery and world influence",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After the movement ended, a new wave of 'post-tropicalist' solo artists and groups appeared, and the tropicalistas themselves became central figures of MPB. Veloso has received nine Latin Grammy Awards and two Grammy Awards and was named Latin Recording Academy Person of the Year in 2012. Gil served as Brazil's Minister of Culture from 2003 to 2008 under President Luiz Inácio Lula da Silva. Gal Costa, described by The New York Times as 'one of Brazil's greatest singers', died on 9 November 2022. In 1993 Veloso and Gil released Tropicália 2 to mark the movement's 25th anniversary, and in 2002 Veloso's memoir of the period appeared in English as Tropical Truth: A Story of Music and Revolution in Brazil."
+        },
+        {
+          "type": "p",
+          "text": "Outside Brazil, Tropicália was largely unknown until the 1990s. Then David Byrne of Talking Heads found Tom Zé's 1970s album Estudando o Samba in Rio, made Tom Zé the first artist on his Luaka Bop label, and reissued his work, which restarted Tom Zé's career. Beck named his 1998 album Mutations as a tribute to Os Mutantes, and its single 'Tropicalia' reached number 21 on Billboard's Modern Rock chart. Musicians who have cited the movement include David Byrne, Beck, Arto Lindsay, Devendra Banhart, Of Montreal and Nelly Furtado. Compilations such as Tropicália: A Brazilian Revolution in Sound (2006) and Marcelo Machado's 2012 documentary Tropicália introduced it to new listeners."
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "kicker": "Think about it",
+      "title": "A question to take with you",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "The tropicalistas argued that mixing foreign and local culture openly was more honest than pretending to be 'pure'. Cool dairy will sell vintage clothes from many countries and give the proceeds to Taiwan women's organizations. How would you describe the shop's identity: as a Taiwanese shop that 'eats' global fashion and makes something of its own, or as something else? Which pieces in your own wardrobe already mix cultures in that way?"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Tropicália",
+      "aliases": [
+        "tropicalismo",
+        "tropicalistas",
+        "tropicalista"
+      ],
+      "explain": "A Brazilian art and music movement of the late 1960s that mixed Brazilian traditions with foreign pop, psychedelia and avant-garde art."
+    },
+    {
+      "term": "Antropofagia",
+      "aliases": [
+        "antropofagia"
+      ],
+      "explain": "'Cannibalism': the idea, from Oswald de Andrade, that Brazilian culture should swallow and transform foreign influences."
+    },
+    {
+      "term": "Manifesto Antropófago",
+      "aliases": [
+        "Cannibal Manifesto"
+      ],
+      "explain": "Oswald de Andrade's 1928 Cannibal Manifesto, the founding text of antropofagia."
+    },
+    {
+      "term": "Oswald de Andrade",
+      "aliases": [],
+      "explain": "Brazilian modernist poet and polemicist (1890–1954) who wrote the Manifesto Antropófago."
+    },
+    {
+      "term": "Tarsila do Amaral",
+      "aliases": [],
+      "explain": "Brazilian modernist painter whose painting Abaporu inspired the Cannibal Manifesto; she was married to Oswald de Andrade."
+    },
+    {
+      "term": "Abaporu",
+      "aliases": [],
+      "explain": "Tarsila do Amaral's 1928 painting of a huge-footed figure, whose name comes from Tupi words for a person who eats people."
+    },
+    {
+      "term": "Tupi",
+      "aliases": [],
+      "explain": "Indigenous peoples of the Brazilian coast, some of whom practised forms of ritual cannibalism described by 16th-century European writers."
+    },
+    {
+      "term": "Bossa nova",
+      "aliases": [],
+      "explain": "A soft, jazz-influenced style of samba from late-1950s Rio de Janeiro."
+    },
+    {
+      "term": "João Gilberto",
+      "aliases": [],
+      "explain": "Brazilian singer and guitarist (1931–2019) whose 1958 recording of 'Chega de Saudade' is treated as the start of bossa nova."
+    },
+    {
+      "term": "Chega de Saudade",
+      "aliases": [],
+      "explain": "A 1956 song by Jobim and Vinicius de Moraes; João Gilberto's July 1958 recording marks the birth of bossa nova."
+    },
+    {
+      "term": "Antonio Carlos Jobim",
+      "aliases": [],
+      "explain": "Brazilian composer (1927–1994), the leading songwriter of bossa nova."
+    },
+    {
+      "term": "Vinicius de Moraes",
+      "aliases": [],
+      "explain": "Brazilian poet and lyricist (1913–1980) who wrote the words to many bossa nova classics."
+    },
+    {
+      "term": "MPB",
+      "aliases": [
+        "música popular brasileira"
+      ],
+      "explain": "Música popular brasileira: the broad name for post-bossa-nova Brazilian popular song, often politically serious."
+    },
+    {
+      "term": "Jovem Guarda",
+      "aliases": [],
+      "explain": "A TV Record Sunday show (1965–1968) hosted by Roberto Carlos, Erasmo Carlos and Wanderléa, and the Beatles-influenced pop movement it made popular."
+    },
+    {
+      "term": "Iê-iê-iê",
+      "aliases": [],
+      "explain": "Brazilian name for 1960s Beatles-style pop, from the 'yeah yeah yeah' of Beatles songs."
+    },
+    {
+      "term": "Roberto Carlos",
+      "aliases": [],
+      "explain": "Brazilian singer, born 1941, the biggest star of Jovem Guarda."
+    },
+    {
+      "term": "Erasmo Carlos",
+      "aliases": [],
+      "explain": "Brazilian singer-songwriter (1941–2022), co-host of Jovem Guarda and Roberto Carlos's songwriting partner."
+    },
+    {
+      "term": "Wanderléa",
+      "aliases": [],
+      "explain": "Brazilian singer, co-host of the Jovem Guarda TV show."
+    },
+    {
+      "term": "TV Record",
+      "aliases": [],
+      "explain": "São Paulo television channel that broadcast Jovem Guarda and the Festival of Brazilian Popular Music."
+    },
+    {
+      "term": "Elis Regina",
+      "aliases": [],
+      "explain": "Brazilian singer (1945–1982) who led the July 1967 march against the electric guitar."
+    },
+    {
+      "term": "Marcha contra a Guitarra Elétrica",
+      "aliases": [
+        "march against the electric guitar"
+      ],
+      "explain": "The 17 July 1967 march in São Paulo, led by Elis Regina, defending 'national' music against foreign influence."
+    },
+    {
+      "term": "Caetano Veloso",
+      "aliases": [
+        "Veloso",
+        "Caetano"
+      ],
+      "explain": "Brazilian singer-songwriter born in 1942 in Santo Amaro, Bahia; the main theorist of Tropicália."
+    },
+    {
+      "term": "Gilberto Gil",
+      "aliases": [
+        "Gil"
+      ],
+      "explain": "Brazilian singer-songwriter born in 1942 in Salvador; co-leader of Tropicália and later Minister of Culture (2003–2008)."
+    },
+    {
+      "term": "Gal Costa",
+      "aliases": [],
+      "explain": "Brazilian singer (1945–2022) from Salvador, the leading female voice of Tropicália."
+    },
+    {
+      "term": "Tom Zé",
+      "aliases": [],
+      "explain": "Brazilian singer-songwriter born in 1936 in Irará, Bahia; Tropicália's most experimental member, rediscovered in the 1990s."
+    },
+    {
+      "term": "Torquato Neto",
+      "aliases": [],
+      "explain": "Brazilian poet, journalist and lyricist (1944–1972) from Teresina, who wrote many Tropicália lyrics."
+    },
+    {
+      "term": "Maria Bethânia",
+      "aliases": [],
+      "explain": "Brazilian singer, Caetano Veloso's sister, who moved with him to Rio in 1965."
+    },
+    {
+      "term": "Nara Leão",
+      "aliases": [],
+      "explain": "Brazilian singer associated with bossa nova who appears on the Tropicália manifesto album."
+    },
+    {
+      "term": "Capinan",
+      "aliases": [],
+      "explain": "Bahian poet and lyricist who contributed to Tropicália; Gil holds his graduation photo on the album cover."
+    },
+    {
+      "term": "Os Mutantes",
+      "aliases": [
+        "Mutantes"
+      ],
+      "explain": "São Paulo psychedelic rock band formed in 1966 by Arnaldo Baptista, Sérgio Dias Baptista and Rita Lee."
+    },
+    {
+      "term": "Rita Lee",
+      "aliases": [],
+      "explain": "Brazilian singer and songwriter, lead singer of Os Mutantes until 1972 and later a solo star."
+    },
+    {
+      "term": "Arnaldo Baptista",
+      "aliases": [],
+      "explain": "Bassist, keyboardist and singer of Os Mutantes."
+    },
+    {
+      "term": "Sérgio Dias",
+      "aliases": [
+        "Sérgio Dias Baptista"
+      ],
+      "explain": "Guitarist and singer of Os Mutantes, the band's only constant member."
+    },
+    {
+      "term": "Cláudio César Dias Baptista",
+      "aliases": [
+        "Cláudio César"
+      ],
+      "explain": "Brother of Arnaldo and Sérgio who built many of Os Mutantes' instruments and effects."
+    },
+    {
+      "term": "Golden Guitar",
+      "aliases": [],
+      "explain": "Guitarra de Ouro, Sérgio Dias's home-built guitar made by his brother Cláudio César."
+    },
+    {
+      "term": "Rogério Duprat",
+      "aliases": [
+        "Duprat"
+      ],
+      "explain": "Brazilian composer and arranger who studied with Stockhausen and Boulez and wrote Tropicália's orchestral arrangements."
+    },
+    {
+      "term": "Karlheinz Stockhausen",
+      "aliases": [],
+      "explain": "German avant-garde composer (1928–2007), a pioneer of electronic music."
+    },
+    {
+      "term": "Pierre Boulez",
+      "aliases": [],
+      "explain": "French composer and conductor (1925–2016), a leader of postwar avant-garde music."
+    },
+    {
+      "term": "Augusto de Campos",
+      "aliases": [],
+      "explain": "São Paulo concrete poet who became an intellectual partner of the tropicalistas."
+    },
+    {
+      "term": "Concrete poetry",
+      "aliases": [
+        "concrete poets"
+      ],
+      "explain": "A São Paulo poetry movement of the 1950s that treated words as visual and sound objects on the page."
+    },
+    {
+      "term": "Jorge Ben",
+      "aliases": [],
+      "explain": "Rio musician (now Jorge Ben Jor) who mixed samba and bossa nova with R&B, soul and funk and inspired Gil."
+    },
+    {
+      "term": "Hélio Oiticica",
+      "aliases": [
+        "Oiticica"
+      ],
+      "explain": "Brazilian visual artist (1937–1980) whose 1967 installation Tropicália named the movement."
+    },
+    {
+      "term": "Parangolé",
+      "aliases": [
+        "Parangolés"
+      ],
+      "explain": "Hélio Oiticica's wearable capes of fabric and plastic, meant to be danced in, first made with Mangueira samba dancers."
+    },
+    {
+      "term": "Mangueira",
+      "aliases": [],
+      "explain": "A famous Rio de Janeiro samba school."
+    },
+    {
+      "term": "Seja marginal, seja herói",
+      "aliases": [],
+      "explain": "'Be an outlaw, be a hero': Oiticica's banner shown on stage at the Sucata shows in October 1968."
+    },
+    {
+      "term": "Sucata",
+      "aliases": [],
+      "explain": "Rio de Janeiro nightclub where Gil and Veloso played in October 1968."
+    },
+    {
+      "term": "Carmen Miranda",
+      "aliases": [],
+      "explain": "Brazilian-Portuguese singer and actress (1909–1955), the 'Queen of Samba' and a Hollywood star of the 1940s."
+    },
+    {
+      "term": "Christopher Dunn",
+      "aliases": [],
+      "explain": "American scholar of Brazilian culture, author of Brutality Garden: Tropicália and the Emergence of a Brazilian Counterculture (2001)."
+    },
+    {
+      "term": "Alegria, Alegria",
+      "aliases": [],
+      "explain": "Caetano Veloso's 1967 festival song, which won fourth prize and a standing ovation."
+    },
+    {
+      "term": "Domingo no Parque",
+      "aliases": [],
+      "explain": "'Sunday in the Park', Gilberto Gil's 1967 festival song with Os Mutantes, which won second prize."
+    },
+    {
+      "term": "Beat Boys",
+      "aliases": [],
+      "explain": "Argentinian rock band that backed Veloso at the 1967 festival."
+    },
+    {
+      "term": "Festival of Brazilian Popular Music",
+      "aliases": [],
+      "explain": "TV Record's televised song competition; its 1967 edition launched Tropicália."
+    },
+    {
+      "term": "International Song Festival",
+      "aliases": [],
+      "explain": "Televised Brazilian song competition; its 1968 São Paulo rounds saw the 'É Proibido Proibir' clash."
+    },
+    {
+      "term": "TUCA",
+      "aliases": [],
+      "explain": "The theatre of the Catholic University in São Paulo, where Veloso was booed in September 1968."
+    },
+    {
+      "term": "Tropicália: ou Panis et Circencis",
+      "aliases": [
+        "Panis et Circencis"
+      ],
+      "explain": "The 1968 collective album regarded as the movement's manifesto."
+    },
+    {
+      "term": "Sgt. Pepper's Lonely Hearts Club Band",
+      "aliases": [
+        "Sgt. Pepper"
+      ],
+      "explain": "The Beatles' 1967 album, whose cover the Tropicália album imitates."
+    },
+    {
+      "term": "The Beatles",
+      "aliases": [
+        "Beatles"
+      ],
+      "explain": "English rock band (1960–1970) whose psychedelic albums deeply influenced the tropicalistas."
+    },
+    {
+      "term": "Baby",
+      "aliases": [],
+      "explain": "Caetano Veloso song sung by Gal Costa on the Tropicália album and her 1969 solo debut."
+    },
+    {
+      "term": "Divino Maravilhoso",
+      "aliases": [],
+      "explain": "Song on Gal Costa's 1969 solo debut album."
+    },
+    {
+      "term": "Geléia Geral",
+      "aliases": [],
+      "explain": "Song by Gil and Torquato Neto on the Tropicália album."
+    },
+    {
+      "term": "É Proibido Proibir",
+      "aliases": [],
+      "explain": "'It Is Forbidden to Forbid', Veloso's 1968 song named after a Paris protest slogan."
+    },
+    {
+      "term": "May 1968",
+      "aliases": [],
+      "explain": "The student and worker uprising in France in May 1968."
+    },
+    {
+      "term": "Edson Luís de Lima Souto",
+      "aliases": [],
+      "explain": "Brazilian student killed by military police in Rio in 1968, whose death set off mass protests."
+    },
+    {
+      "term": "March of the One Hundred Thousand",
+      "aliases": [],
+      "explain": "A mass protest against the dictatorship in Rio de Janeiro in June 1968."
+    },
+    {
+      "term": "Randal Juliano",
+      "aliases": [],
+      "explain": "TV journalist who spread a story that Gil and Veloso had parodied the national anthem."
+    },
+    {
+      "term": "Institutional Act Number Five",
+      "aliases": [
+        "AI-5"
+      ],
+      "explain": "AI-5, the 13 December 1968 decree that suspended habeas corpus and closed Congress."
+    },
+    {
+      "term": "Habeas corpus",
+      "aliases": [],
+      "explain": "The legal right not to be held without being brought before a court."
+    },
+    {
+      "term": "Artur da Costa e Silva",
+      "aliases": [],
+      "explain": "Brazilian general and president (1967–1969) who issued AI-5."
+    },
+    {
+      "term": "João Goulart",
+      "aliases": [],
+      "explain": "Brazilian president overthrown in the 1964 military coup."
+    },
+    {
+      "term": "Cérebro Electrônico",
+      "aliases": [],
+      "explain": "'Electronic Brain', a song Gil wrote in prison, released on his 1969 album."
+    },
+    {
+      "term": "Robin Denselow",
+      "aliases": [],
+      "explain": "Guardian music writer who wrote the 2011 account of the arrest."
+    },
+    {
+      "term": "Glastonbury Free Festival",
+      "aliases": [],
+      "explain": "The 1971 English festival that Gil helped organise."
+    },
+    {
+      "term": "Bob Marley",
+      "aliases": [],
+      "explain": "Jamaican reggae musician (1945–1981) whose songs Gil later covered."
+    },
+    {
+      "term": "Jimmy Cliff",
+      "aliases": [],
+      "explain": "Jamaican reggae singer whom Gil listened to in London."
+    },
+    {
+      "term": "Burning Spear",
+      "aliases": [],
+      "explain": "Jamaican reggae artist Gil heard in London."
+    },
+    {
+      "term": "Roberto Schwarz",
+      "aliases": [],
+      "explain": "Brazilian literary critic who criticised Tropicália's taste for the absurd."
+    },
+    {
+      "term": "Black Power",
+      "aliases": [],
+      "explain": "The 1960s African-American movement for Black political and cultural self-determination."
+    },
+    {
+      "term": "Cinema Novo",
+      "aliases": [],
+      "explain": "The 1960s Brazilian film movement about poverty and national identity."
+    },
+    {
+      "term": "Tropicália 2",
+      "aliases": [],
+      "explain": "Veloso and Gil's 1993 album marking 25 years of the movement."
+    },
+    {
+      "term": "Tropical Truth",
+      "aliases": [],
+      "explain": "Veloso's memoir of the movement, published in English in 2002."
+    },
+    {
+      "term": "David Byrne",
+      "aliases": [],
+      "explain": "Scottish-American musician of Talking Heads, founder of Luaka Bop, who revived Tom Zé's career."
+    },
+    {
+      "term": "Luaka Bop",
+      "aliases": [],
+      "explain": "David Byrne's record label; Tom Zé was its first signed artist."
+    },
+    {
+      "term": "Estudando o Samba",
+      "aliases": [],
+      "explain": "Tom Zé's 1970s album that David Byrne found in Rio."
+    },
+    {
+      "term": "Beck",
+      "aliases": [],
+      "explain": "American musician whose 1998 album Mutations paid tribute to Os Mutantes."
+    },
+    {
+      "term": "Mutations",
+      "aliases": [],
+      "explain": "Beck's 1998 album, named in tribute to Os Mutantes."
+    },
+    {
+      "term": "Arto Lindsay",
+      "aliases": [],
+      "explain": "American musician raised partly in Brazil who has cited Tropicália."
+    },
+    {
+      "term": "Devendra Banhart",
+      "aliases": [],
+      "explain": "American folk musician who has cited Tropicália."
+    },
+    {
+      "term": "Of Montreal",
+      "aliases": [],
+      "explain": "American indie pop band that has cited Tropicália."
+    },
+    {
+      "term": "Nelly Furtado",
+      "aliases": [],
+      "explain": "Canadian singer who has cited Tropicália."
+    },
+    {
+      "term": "Marcelo Machado",
+      "aliases": [],
+      "explain": "Brazilian director of the 2012 documentary Tropicália."
+    },
+    {
+      "term": "Scinax tropicalia",
+      "aliases": [],
+      "explain": "A Brazilian tree frog species described in 2021 and named after the movement."
+    },
+    {
+      "term": "Lula",
+      "aliases": [
+        "Luiz Inácio Lula da Silva"
+      ],
+      "explain": "Luiz Inácio Lula da Silva, Brazilian president who appointed Gil Minister of Culture."
+    },
+    {
+      "term": "AFNT",
+      "aliases": [
+        "American Forces Network Taiwan"
+      ],
+      "explain": "American Forces Network Taiwan, the US military radio station in Taiwan, later ICRT."
+    },
+    {
+      "term": "熱門音樂",
+      "aliases": [],
+      "explain": "The 1950s–60s Taiwanese term for American pop and rock heard on the US forces radio."
+    },
+    {
+      "term": "費禮",
+      "aliases": [
+        "平鑫濤"
+      ],
+      "explain": "Radio pen name of 平鑫濤, founder of 皇冠雜誌, who named and popularised 熱門音樂."
+    }
+  ]
+}
