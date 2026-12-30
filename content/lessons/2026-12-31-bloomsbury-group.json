@@ -1,0 +1,1044 @@
+{
+  "slug": "bloomsbury-group",
+  "date": "2026-12-31",
+  "subject": "literature",
+  "related": [
+    "high-modernism",
+    "seito-bluestocking",
+    "may-fourth",
+    "harlem-renaissance",
+    "brontes-victorian-women-novelists",
+    "shanghai-modernism-eileen-chang",
+    "taiwan-under-japanese-rule",
+    "first-wave",
+    "confessional-poetry",
+    "existentialism"
+  ],
+  "title": "The Bloomsbury Group: Virginia Woolf, Her Friends and a Room of One's Own",
+  "dek": "In the first decades of the twentieth century, a circle of friends and relatives living around a few London squares wrote novels, biographies, art criticism and economics that changed how the English-speaking world thought about women, sex, war and art. At its centre was Virginia Woolf.",
+  "era": "c. 1904–1941, from the Stephen siblings' move to 46 Gordon Square after their father's death in 1904 to Virginia Woolf's death in 1941",
+  "reading_minutes": 24,
+  "thumb": null,
+  "hero": null,
+  "honesty": "This lesson keeps to facts documented in the English Wikipedia articles on the Bloomsbury Group, Virginia Woolf, the Dreadnought hoax, the Hogarth Press, the Omega Workshops, Charleston Farmhouse, Roger Fry, A Room of One's Own, Orlando, Mrs Dalloway, Mr. Bennett and Mrs. Brown, Eminent Victorians, Julian Bell, Ling Shuhua, Xu Zhimo, the Crescent Moon Society and the Taiwanese Cultural Association. Where sources disagree, such as on Ling Shuhua's year of birth, the lesson leaves the detail out. It is text only today, with no images.",
+  "timeline": [
+    {
+      "year": "1882",
+      "label": "Virginia Stephen is born",
+      "detail": "Adeline Virginia Stephen is born on 25 January at Hyde Park Gate, South Kensington, the daughter of the writer Leslie Stephen and Julia Stephen."
+    },
+    {
+      "year": "1899",
+      "label": "Trinity friendships",
+      "detail": "At Trinity College, Cambridge, Lytton Strachey, Leonard Woolf, Saxon Sydney-Turner and Clive Bell become friends with Thoby Stephen."
+    },
+    {
+      "year": "1903",
+      "label": "Principia Ethica",
+      "detail": "G. E. Moore publishes the book of moral philosophy that gives Bloomsbury its belief in friendship, beauty and knowledge as the highest goods."
+    },
+    {
+      "year": "1904",
+      "label": "Move to Gordon Square",
+      "detail": "After Leslie Stephen dies, Vanessa, Virginia, Thoby and Adrian Stephen move to 46 Gordon Square in Bloomsbury."
+    },
+    {
+      "year": "1905",
+      "label": "Fridays and Thursdays",
+      "detail": "Vanessa starts the Friday Club and Thoby holds Thursday Evenings, the gatherings that become the Bloomsbury Group."
+    },
+    {
+      "year": "1906",
+      "label": "Thoby dies",
+      "detail": "Thoby Stephen's early death draws the friends closer together."
+    },
+    {
+      "year": "1907",
+      "label": "Vanessa marries Clive Bell",
+      "detail": "Vanessa Stephen becomes Vanessa Bell."
+    },
+    {
+      "year": "1910",
+      "label": "Hoax and exhibition",
+      "detail": "On 7 February the Dreadnought hoax fools the Royal Navy; in November Roger Fry opens 'Manet and the Post-Impressionists' at the Grafton Galleries; E. M. Forster publishes Howards End."
+    },
+    {
+      "year": "1912",
+      "label": "Virginia marries Leonard Woolf",
+      "detail": "Leonard returns from the Ceylon Civil Service to marry her; the name 'Bloomsbury' is first attached to the group around Fry's second Post-Impressionist show."
+    },
+    {
+      "year": "1913",
+      "label": "Omega Workshops",
+      "detail": "Fry opens the Omega Workshops at 33 Fitzroy Square in July, with Vanessa Bell and Duncan Grant as directors."
+    },
+    {
+      "year": "1915",
+      "label": "The Voyage Out",
+      "detail": "Virginia Woolf publishes her first novel."
+    },
+    {
+      "year": "1916",
+      "label": "Charleston",
+      "detail": "Vanessa Bell and Duncan Grant move to Charleston Farmhouse in Sussex."
+    },
+    {
+      "year": "1917",
+      "label": "Hogarth Press",
+      "detail": "The Woolfs buy a hand press for £19 and publish their first book, Two Stories, in July."
+    },
+    {
+      "year": "1918",
+      "label": "Eminent Victorians",
+      "detail": "Lytton Strachey's four irreverent biographies make him famous."
+    },
+    {
+      "year": "1919",
+      "label": "The Economic Consequences of the Peace",
+      "detail": "John Maynard Keynes attacks the Treaty of Versailles."
+    },
+    {
+      "year": "1920",
+      "label": "Memoir Club",
+      "detail": "Molly MacCarthy gathers the scattered friends again to read memoirs to each other."
+    },
+    {
+      "year": "1923",
+      "label": "The Waste Land",
+      "detail": "The Hogarth Press publishes the first UK book edition of T. S. Eliot's poem."
+    },
+    {
+      "year": "1924",
+      "label": "Mr Bennett and Mrs Brown",
+      "detail": "Woolf writes that 'on or about December 1910 human character changed'; Forster publishes A Passage to India."
+    },
+    {
+      "year": "1925",
+      "label": "Mrs Dalloway",
+      "detail": "Published on 14 May with a jacket by Vanessa Bell."
+    },
+    {
+      "year": "1927",
+      "label": "To the Lighthouse",
+      "detail": "Woolf's novel about a family's summers and the loss of a mother."
+    },
+    {
+      "year": "1928",
+      "label": "Orlando and the Cambridge talks",
+      "detail": "Orlando appears on 11 October; on 20 and 26 October Woolf speaks at Newnham and Girton."
+    },
+    {
+      "year": "1929",
+      "label": "A Room of One's Own",
+      "detail": "The Cambridge talks become a book."
+    },
+    {
+      "year": "1932",
+      "label": "Strachey and Carrington",
+      "detail": "Lytton Strachey dies in January; Dora Carrington shoots herself in March."
+    },
+    {
+      "year": "1936",
+      "label": "The General Theory",
+      "detail": "Keynes publishes the book that makes him one of the century's most influential economists."
+    },
+    {
+      "year": "1937",
+      "label": "Julian Bell is killed",
+      "detail": "Vanessa's son dies on 18 July at Brunete in the Spanish Civil War."
+    },
+    {
+      "year": "1938",
+      "label": "Three Guineas",
+      "detail": "Woolf links the treatment of women to the roots of fascism."
+    },
+    {
+      "year": "1941",
+      "label": "Woolf's death",
+      "detail": "Virginia Woolf drowns herself in the River Ouse near Monk's House on 28 March."
+    }
+  ],
+  "sections": [
+    {
+      "id": "before",
+      "kicker": "Before",
+      "title": "Hyde Park Gate and the Victorian household",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To understand why the Bloomsbury Group felt like a rebellion, it helps to picture the house the Stephen children grew up in. Virginia Woolf was born Adeline Virginia Stephen on 25 January 1882 at Hyde Park Gate in South Kensington, a respectable and expensive part of London. Her father, Sir Leslie Stephen, was a writer, historian, biographer and mountaineer. Her mother, Julia Stephen, was a philanthropist who had once been a model for Pre-Raphaelite painters. Julia's relatives included the photographer Julia Margaret Cameron. The household was full of books, visitors and rules."
+        },
+        {
+          "type": "p",
+          "text": "Those rules were the rules of late Victorian England. Upper-middle-class life was organised around public duty, religion, formal dinners, careful dress and strict ideas about what men and women should do. The Stephen sons, Thoby and Adrian, were sent to school and then to Trinity College, Cambridge. The daughters, Vanessa and Virginia, were not. Virginia studied classics and history at the Ladies' Department of King's College London, where she met early advocates of women's education, but most of her learning came from her father's library. Years later she would turn this difference between brothers and sisters into the central argument of A Room of One's Own."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, at Cambridge, a group of young men were forming friendships that would last for the rest of their lives. In 1899 Lytton Strachey, Leonard Woolf, Saxon Sydney-Turner and Clive Bell became friends with Thoby Stephen at Trinity. Most of them belonged to the Cambridge Apostles, a secret and highly exclusive discussion society. Through the Apostles they met the philosophers G. E. Moore and Bertrand Russell, who were changing British philosophy at the time."
+        },
+        {
+          "type": "p",
+          "text": "Moore's book Principia Ethica, published in 1903, became the group's unofficial creed. Moore argued that some things are good in themselves, not just useful for getting something else. As the group later summarised it, the most important things in life were 'love, the creation and enjoyment of aesthetic experience and the pursuit of knowledge'. For young people raised among Victorian ideas of duty and respectability, this was a liberating idea. It suggested that friendship, art and honest conversation mattered more than career, church or empire."
+        }
+      ]
+    },
+    {
+      "id": "gordon-square",
+      "kicker": "The beginning",
+      "title": "46 Gordon Square and the Thursday Evenings",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Leslie Stephen died in 1904. Vanessa and Adrian decided to sell the family home in South Kensington and move to Bloomsbury, a district of squares and terraced houses near the British Museum that was cheaper and far less fashionable. Vanessa found a house at 46 Gordon Square. Moving there was a deliberate break with the life they had been raised in."
+        },
+        {
+          "type": "p",
+          "text": "In 1905 Vanessa started the Friday Club, a discussion group about the visual arts, and Thoby began holding 'Thursday Evenings' for his Cambridge friends. Young men and young women sat up late talking about art, philosophy and sex, without chaperones and without dressing formally for dinner. Some people described the result as 'Cambridge in London'. In the autumn of 1906 the siblings travelled to Greece and Turkey, and Thoby caught typhoid fever. He died on 20 November 1906. His death was a great shock, and it pulled his friends and his sisters more tightly together. Two days later, Vanessa accepted Clive Bell's proposal of marriage."
+        },
+        {
+          "type": "p",
+          "text": "The friendships quickly turned into family ties. Clive and Vanessa married in 1907. Leonard Woolf, who had spent years as a colonial administrator in the Ceylon Civil Service, came back to England and married Virginia in 1912. Lytton Strachey and his cousin Duncan Grant, who had been lovers, became close friends of both sisters. Duncan Grant later had relationships with Vanessa Bell, Adrian Stephen, David Garnett and John Maynard Keynes, among others. The group was openly unconventional about love. One member later said that if their relationships formed 'triangles or more complicated geometric figures', they simply accepted that."
+        },
+        {
+          "type": "p",
+          "text": "By the usual list, the core of the group was ten people: Virginia Woolf, Vanessa Bell, Clive Bell, Leonard Woolf, Lytton Strachey, Duncan Grant, Roger Fry, John Maynard Keynes, E. M. Forster and Desmond MacCarthy. Leonard Woolf later added Adrian and Karin Stephen, Saxon Sydney-Turner and Molly MacCarthy to 'Old Bloomsbury'. The members themselves always denied that they were a formal group. They had no manifesto, no membership card and no magazine of their own. What held them together was a shared belief in the importance of the arts, a habit of honest talk, and the fact that they had been friends long before any of them was famous."
+        }
+      ]
+    },
+    {
+      "id": "1910",
+      "kicker": "The year everything changed",
+      "title": "A hoax, an exhibition and a famous sentence",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In 1924 Virginia Woolf wrote that 'on or about December 1910 human character changed'. She was exaggerating on purpose, but 1910 really was the year Bloomsbury became visible to the public, and two events explain why."
+        },
+        {
+          "type": "p",
+          "text": "The first was the Dreadnought hoax. HMS Dreadnought, launched into service in 1906, was the most advanced battleship in the world and a symbol of British naval power. On 7 February 1910 the prankster Horace de Vere Cole, an old Cambridge friend of Adrian Stephen, took Adrian, Virginia Stephen, Duncan Grant, Anthony Buxton and Guy Ridley to Weymouth disguised as an 'Abyssinian' royal delegation. A theatrical costumier named Willy Clarkson applied dark make-up and supplied turbans and robes, and Virginia wore a false beard. A forged telegram signed by the Foreign Office told the navy to expect them. The navy welcomed them with an honour guard, and because no Abyssinian flag could be found, it flew the flag of Zanzibar and played Zanzibar's anthem. The visitors toured the ship speaking a made-up language built from scraps of Latin and Greek."
+        },
+        {
+          "type": "p",
+          "text": "When Cole sent a photograph to the Daily Mirror, the Royal Navy became a national joke for a while. No law had been broken, but naval officers later gave the men a symbolic caning; Virginia was spared. Readers today should notice two things at once. The hoax shows the group's pacifist mockery of militarism and their love of performance. It also relied on blackface and on treating African people as a costume, which was a racist joke even if the target was the British navy."
+        },
+        {
+          "type": "p",
+          "text": "The second event was artistic. In November 1910 the art critic Roger Fry, who had joined the circle that year, opened an exhibition called 'Manet and the Post-Impressionists' at the Grafton Galleries in London. Fry invented the term 'Post-Impressionism' for it. The show brought paintings by Cézanne, Gauguin, Van Gogh and Matisse to a wide British audience for the first time, and many critics and visitors were outraged. For the Bloomsbury painters Vanessa Bell and Duncan Grant, it was a revelation about colour, simplified form and painting that did not try to copy the world like a photograph. Fry held a second Post-Impressionist exhibition in 1912, and it was around this time that the name 'Bloomsbury' began to be attached to the group."
+        },
+        {
+          "type": "p",
+          "text": "Clive Bell turned these ideas into a theory in his book Art (1914). He argued that what makes something a work of art is 'significant form', meaning the arrangement of lines, colours and shapes, rather than the story it tells. Virginia Woolf would later apply a similar idea to fiction, asking whether a novel had to be built on detailed descriptions of houses, money and plot at all."
+        }
+      ]
+    },
+    {
+      "id": "omega-charleston",
+      "kicker": "Art at home",
+      "title": "The Omega Workshops and Charleston",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bloomsbury did not believe in a wall between 'fine art', such as painting, and 'decorative art', such as furniture, textiles and pottery. In July 1913 Roger Fry opened the Omega Workshops at 33 Fitzroy Square, with Vanessa Bell and Duncan Grant as directors. Young artists designed and painted screens, rugs, chairs, trays, candle shades, ceramics and printed linens. Much of the actual manufacturing was done by outside craftsmen, and Fry himself began making pottery in the autumn of 1913."
+        },
+        {
+          "type": "p",
+          "text": "For anyone interested in fashion, one detail stands out. In April 1915 Vanessa Bell began using Omega fabrics to design dresses, and dressmaking became one of the successful parts of the business. A 1917 portrait of the artist Nina Hamnett by Roger Fry shows her in a dress designed by Vanessa Bell and made at Omega. Bloomsbury people were known for distinctive clothes, and Virginia Woolf in particular disliked rules such as dressing for dinner. Their style, loose, colourful and handmade, was itself a rejection of Edwardian formality. The workshops closed in 1919, during the disruption of the First World War."
+        },
+        {
+          "type": "p",
+          "text": "Most of the men of Bloomsbury were conscientious objectors during the war. Duncan Grant's exemption from military service required him to do farm work, so in 1916 he and Vanessa Bell moved with David Garnett to Charleston Farmhouse in Sussex, near the village of Firle. Over the next half-century Charleston became the group's country home. Inspired by Italian fresco painting and Post-Impressionism, Bell and Grant painted almost every surface in the house: walls, doors, bookcases, tables, fireplaces and beds. Keynes and Clive Bell stayed for long periods; the Woolfs, Forster, Strachey and Fry visited often. The Woolfs bought their own country house, Monk's House in the village of Rodmell, in 1919. Both houses are now open to visitors."
+        }
+      ]
+    },
+    {
+      "id": "hogarth",
+      "kicker": "Deep dive",
+      "title": "The Hogarth Press: a hand press on the dining-room table",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In 1917 Leonard and Virginia Woolf bought a small hand press for £19 and taught themselves to set type. They put it in the dining room of Hogarth House, their home in Richmond, and named their new publishing business after the house. Printing was partly therapy. Virginia suffered serious episodes of mental illness throughout her life, and Leonard hoped that the physical, careful work of printing would give her relief from the strain of writing. In July 1917 they published their first book, Two Stories, with one story by each of them."
+        },
+        {
+          "type": "p",
+          "text": "From that tiny start, the Hogarth Press grew into one of the most important publishers of modernism. By the late 1920s it used commercial printers, sold internationally and printed some bestsellers in tens of thousands of copies. Between 1917 and 1946 it published 527 titles. In 1923 it published the first British book edition of T. S. Eliot's The Waste Land. It published Katherine Mansfield, Russian literature in translation, the poet and novelist Vita Sackville-West, who became the press's best-selling author, and in its essay series even Gertrude Stein. Lytton Strachey's younger brother James Strachey later translated the complete works of Sigmund Freud, published by Hogarth as the Standard Edition, which made the press central to psychoanalysis in English."
+        },
+        {
+          "type": "p",
+          "text": "The press also gave Virginia Woolf a freedom few writers had. Because she and Leonard owned the press, from the 1920s she did not need to please an outside editor. She could experiment with form as much as she liked. Vanessa Bell designed the jackets for all of her sister's Hogarth books, so the look of Woolf's novels on a shop shelf was itself a Bloomsbury collaboration. The press moved to Tavistock Square in Bloomsbury in 1924. Virginia gave up her share in 1938, and in 1946 it became an associate company of Chatto & Windus."
+        },
+        {
+          "type": "p",
+          "text": "This matters for the history of women's writing. Woolf would later argue that women writers needed money and space of their own. Her own career shows how much that was true: owning a press, with a husband who handled much of the business and a sister who designed the covers, meant she controlled her own work in a way that very few women of her generation could."
+        }
+      ]
+    },
+    {
+      "id": "war-books",
+      "kicker": "After the war",
+      "title": "Eminent Victorians, Keynes and the Memoir Club",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The First World War scattered the group but did not break it. Two books published just after the war made Bloomsbury famous well beyond its circle. In 1918 Lytton Strachey published Eminent Victorians, four short biographies of figures who had been treated as national heroes: Cardinal Manning, Florence Nightingale, the headmaster Thomas Arnold and General Charles Gordon. Strachey wrote with wit and irreverence, showing intrigue, vanity and self-deception where earlier biographers had shown saints. Nightingale actually came out of the book with her reputation enhanced, but the overall effect was a demolition of Victorian hero-worship. The book was a sensation and changed how biographies were written."
+        },
+        {
+          "type": "p",
+          "text": "The next year, John Maynard Keynes published The Economic Consequences of the Peace, an attack on the Treaty of Versailles. Keynes had attended the 1919 peace conference as the Treasury's financial representative and argued that the heavy reparations demanded from Germany would damage all of Europe. The book made him internationally famous. In 1936 his The General Theory of Employment, Interest and Money changed economics, arguing that governments should spend to fight unemployment during slumps. Keynes married the Russian ballerina Lydia Lopokova, whom some of the group were slow to accept."
+        },
+        {
+          "type": "p",
+          "text": "In 1920 Molly MacCarthy, who called her friends the 'Bloomsberries', reconvened them as the Memoir Club. Members wrote memoirs and read them aloud to each other, under rules borrowed from the Cambridge Apostles. Self-writing, honest and sometimes painful, became a Bloomsbury habit. Thirty years after the Dreadnought hoax, in 1940, Virginia Woolf told the story of it to the Memoir Club, with E. M. Forster in the audience."
+        }
+      ]
+    },
+    {
+      "id": "woolf-novels",
+      "kicker": "Deep dive",
+      "title": "Virginia Woolf's novels of the 1920s",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Woolf's first novels, The Voyage Out (1915) and Night and Day (1919), were fairly traditional. After the war she began to experiment. In her essay Mr Bennett and Mrs Brown (1924) she answered the popular novelist Arnold Bennett, who had complained that her characters could not survive outside the page. Woolf argued that writers like Bennett described houses, incomes and furniture in great detail but missed the actual person. A novel should try to capture what it feels like to be alive from moment to moment."
+        },
+        {
+          "type": "p",
+          "text": "Mrs Dalloway, published on 14 May 1925 with a jacket by Vanessa Bell, follows a single day in the life of Clarissa Dalloway, a wealthy woman in London after the First World War, as she prepares a party. Alongside her runs the story of Septimus Warren Smith, a veteran suffering from shell shock whom doctors fail to help. The narration moves from one mind to another, often in the middle of a sentence, a technique often called stream of consciousness. The novel's working title was The Hours, which Michael Cunningham later used for his 1998 novel, adapted as a 2002 film."
+        },
+        {
+          "type": "p",
+          "text": "To the Lighthouse (1927) is built around the Ramsay family's summers on a Scottish island. Mrs Ramsay is a warm and dominant mother, and the painter Lily Briscoe struggles to finish a picture and to believe that a woman can paint. The long middle section, 'Time Passes', covers ten years, a war and several deaths in a few pages about an empty house."
+        },
+        {
+          "type": "p",
+          "text": "Orlando, published on 11 October 1928, is a comic, fantastical 'biography' of a poet who lives for more than three hundred years and, halfway through, wakes up as a woman. It was inspired by Vita Sackville-West, an aristocratic writer who was Woolf's lover and close friend, and by her family history. Vita's son Nigel Nicolson called it 'the longest and most charming love letter in literature'. Orlando is now read as a feminist classic and an early literary exploration of gender as something that can change. The Waves (1931) went further still, telling the lives of six friends almost entirely through their interior monologues."
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "kicker": "Deep dive",
+      "title": "A Room of One's Own and Three Guineas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In October 1928 Woolf was invited to speak to students at Cambridge's two women's colleges. On 20 October she read a paper to the Newnham Arts Society at Newnham College, where the principal was Pernel Strachey, Lytton's sister. On 26 October she spoke to the ODTAA Society ('One Damn Thing After Another') at Girton College, accompanied by Vita Sackville-West. The talks became the book A Room of One's Own, published in 1929."
+        },
+        {
+          "type": "p",
+          "text": "Its central claim is simple and practical: 'A woman must have money and a room of her own if she is to write fiction.' Woolf did not argue that women lacked talent. She argued that they had lacked the material conditions for writing: income, privacy, education, time free of household duties and the right to walk into a library. The book describes a narrator being turned off the grass at a Cambridge college because only Fellows may walk on it, and losing her train of thought as a result."
+        },
+        {
+          "type": "p",
+          "text": "Its most famous passage invents Judith Shakespeare, William Shakespeare's equally gifted imaginary sister. While William goes to school, Judith is scolded for picking up a book instead of doing chores. When she refuses the marriage her parents arrange, her father beats her. Woolf follows her to a tragic end to show that genius alone is not enough without opportunity. The book became one of the founding texts of feminist literary criticism and remained central to it in the 1970s."
+        },
+        {
+          "type": "p",
+          "text": "Three Guineas (1938) is angrier. Written as the Second World War approached, it asks how war can be prevented and argues that the exclusion of women from education, the professions and public life is connected to the same habits of domination that produce fascism abroad. It is now read as one of Woolf's most important political works."
+        }
+      ]
+    },
+    {
+      "id": "forster",
+      "kicker": "Other voices",
+      "title": "E. M. Forster and the limits of friendship",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "E. M. Forster was the only member of the group who was already a successful novelist before the war. Howards End (1910) asked whether the cultured, idealistic Schlegel sisters and the practical, business-minded Wilcox family could ever understand each other, and gave the world the motto 'Only connect'. A Passage to India (1924) examined British rule in India through a friendship between an Englishman and an Indian doctor that the colonial system makes impossible. After it, Forster wrote no more novels but became one of England's most influential essayists."
+        },
+        {
+          "type": "p",
+          "text": "Forster also wrote Maurice, a novel about a love affair between two men that ends happily. Because it treated homosexuality without tragedy, he felt he could not publish it, and it appeared only after his death. His essay What I Believe (1939), published by the Hogarth Press, contains the most famous statement of the Bloomsbury view of loyalty: 'if I had to choose between betraying my country and betraying my friend, I hope I should have the guts to betray my country.'"
+        }
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "kicker": "Elsewhere",
+      "title": "Cambridge in China, Taiwan in the 1920s and Paris",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bloomsbury's ideas travelled, sometimes through very personal routes. The Chinese poet Xu Zhimo studied at King's College, Cambridge as a special student in 1921 and fell in love with English Romantic poetry. Back in China, in 1923 he founded the Crescent Moon Society, named after a poem by Rabindranath Tagore. Like Bloomsbury, it began as a loose dining circle of friends and believed in 'art for art's sake'. It was part of the New Culture Movement that grew from May Fourth, and it argued constantly with the left-wing writers who believed literature should serve politics. The society broke up after Xu died in a plane crash on 19 November 1931."
+        },
+        {
+          "type": "p",
+          "text": "The most direct link runs through Vanessa Bell's son Julian Bell. In 1935 he went to teach English at Wuhan University, where he had a love affair with the married writer and painter Ling Shuhua, whose short stories about women's lives behind the walls of traditional households had made her known in the 1920s. Through Julian, Ling began writing to his aunt, Virginia Woolf. They corresponded from 1938 until 1941, and Woolf agreed to read drafts of Ling's memoir. It was published in English in 1953 as Ancient Melodies, dedicated to Woolf and Vita Sackville-West. Julian left China, joined the Republican side in the Spanish Civil War as an ambulance driver, and was killed at Brunete on 18 July 1937. When the novelist Hong Ying fictionalised the affair in K: The Art of Love (1999), a Chinese court ruled in 2002 that the book defamed the dead, and it was rewritten."
+        },
+        {
+          "type": "p",
+          "text": "In Taiwan, under Japanese rule, the same post-war years produced a very different kind of intellectual circle. On 17 October 1921 Chiang Wei-shui founded the Taiwanese Cultural Association in Daitōtei in Taipei, with Lin Hsien-tang as its president. Like Bloomsbury, it was a network of educated friends who met, lectured and published. Unlike Bloomsbury, it was openly political: its members were colonial subjects pushing for cultural awakening and self-government. The comparison shows how much Bloomsbury's freedom to focus on private life and art depended on living at the centre of an empire rather than under one."
+        },
+        {
+          "type": "p",
+          "text": "In Japan, Hiratsuka Raichō and other women had founded the literary magazine Seitō in 1911, the year after the Dreadnought hoax, and faced public scandal for writing frankly about love and women's lives. In Paris, the American writer Gertrude Stein hosted a salon where painters and the young expatriate writers later called the 'Lost Generation' met, and the Hogarth Press published her work in its essay series. In New York, the Harlem Renaissance was rising at the same time as Woolf's great novels. Across the world, small circles of friends were using magazines, salons and presses to argue that modern life needed new forms of writing."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "kicker": "After",
+      "title": "Death, war and reputation",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The 1930s broke the circle apart. Lytton Strachey died in January 1932. The painter Dora Carrington, who had loved and lived with him for years, shot herself two months later. Roger Fry died in 1934, and Woolf wrote his biography. Julian Bell was killed in Spain in 1937. Younger writers of the 1930s, deeply engaged with politics, criticised Bloomsbury for being private, elitist and unwilling to act."
+        },
+        {
+          "type": "p",
+          "text": "When the Second World War began, the Woolfs' London home was bombed, and Monk's House became their permanent home. Virginia finished her last novel, Between the Acts, in early 1941. Then her illness returned. On 28 March 1941 she drowned herself in the River Ouse near the house. She was 59. Keynes spent his last years negotiating a large American loan to Britain and died on 21 April 1946. Vanessa Bell and Duncan Grant kept painting at Charleston for decades."
+        },
+        {
+          "type": "p",
+          "text": "Bloomsbury's reputation has gone up and down ever since. The critic Raymond Williams questioned whether it was really a group at all. Others point to its class privilege and snobbery; Leonard Woolf himself mocked Clive Bell's book Civilization (1928) as limited and elitist. Yet the group's ideas about sexuality, pacifism, women's independence and the seriousness of everyday private life have become so normal that it is easy to forget how shocking they once were. Since the 1970s, Virginia Woolf has been read as one of the most important feminist writers of the twentieth century, and her work has been translated into more than 50 languages."
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "kicker": "The idea",
+      "title": "Why this matters",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Bloomsbury shows how a group of friends, not a formal movement, can change culture. Their influence came from decades of talking, reading each other's work, publishing each other and arguing in public.",
+            "Owning the means of production mattered. The Hogarth Press let Virginia Woolf experiment without asking anyone's permission, which is a practical version of her own argument about money and a room of one's own.",
+            "Bloomsbury treated clothes, furniture, fabrics and houses as art, not as lesser crafts. Charleston and the Omega Workshops are as much part of the movement as the novels.",
+            "Their freedom had limits and costs. It depended on inherited money and the security of living at the centre of the British Empire, and it included racist jokes like the Dreadnought hoax. Comparing them with the Taiwanese Cultural Association or with Seitō shows how different 'modern' looked for people without that security.",
+            "A Room of One's Own still works as a checklist for any woman trying to make creative work: income, time, privacy, education and a community that takes her seriously."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "kicker": "Think about it",
+      "title": "A question to take with you",
+      "blocks": [
+        {
+          "type": "question",
+          "text": "Woolf said a woman needs money and a room of her own to write. If you made a list of the material conditions you need to do your own best creative work, whether that is writing, styling, running a shop or making a website, what would be on it, and which item is hardest to secure?"
+        }
+      ]
+    }
+  ],
+  "fun_fact": {
+    "title": "'Bunga bunga!'",
+    "text": "Newspapers reported that during the Dreadnought hoax the fake princes kept exclaiming 'Bunga bunga!' to show their admiration. In 1915, during the First World War, HMS Dreadnought rammed and sank a German submarine, the only battleship ever to do so. Among the telegrams of congratulation that arrived was one that read simply 'BUNGA BUNGA'. A music-hall song about the hoax was also popular that year."
+  },
+  "watch": [
+    {
+      "title": "The Hours (2002 film) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Hours_(film)",
+      "note": "Stephen Daldry's film of Michael Cunningham's novel, which takes its title from the working title of Mrs Dalloway; Nicole Kidman plays Virginia Woolf."
+    },
+    {
+      "title": "Orlando (1992 film) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Orlando_(film)",
+      "note": "Sally Potter's adaptation of Orlando, with Tilda Swinton as the poet who lives for centuries and changes sex."
+    },
+    {
+      "title": "Vita & Virginia (2018 film) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vita_%26_Virginia",
+      "note": "A drama about the relationship between Vita Sackville-West and Virginia Woolf."
+    }
+  ],
+  "read": [
+    {
+      "title": "Wikipedia — Bloomsbury Group",
+      "url": "https://en.wikipedia.org/wiki/Bloomsbury_Group",
+      "note": "Membership, origins, shared ideas and later history of the group."
+    },
+    {
+      "title": "Wikipedia — Virginia Woolf",
+      "url": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+      "note": "A detailed life, with sections on Gordon Square, Hogarth and Monk's House."
+    },
+    {
+      "title": "Wikipedia — Dreadnought hoax",
+      "url": "https://en.wikipedia.org/wiki/Dreadnought_hoax",
+      "note": "The full story of the 1910 prank and its aftermath."
+    },
+    {
+      "title": "Wikipedia — Hogarth Press",
+      "url": "https://en.wikipedia.org/wiki/Hogarth_Press",
+      "note": "History, sales figures and notable books of the Woolfs' press."
+    },
+    {
+      "title": "Wikipedia — Omega Workshops",
+      "url": "https://en.wikipedia.org/wiki/Omega_Workshops",
+      "note": "Fry's design workshop, including Vanessa Bell's dressmaking."
+    },
+    {
+      "title": "Wikipedia — Charleston Farmhouse",
+      "url": "https://en.wikipedia.org/wiki/Charleston_Farmhouse",
+      "note": "The painted house in Sussex where Bell and Grant lived."
+    },
+    {
+      "title": "Wikipedia — Monk's House",
+      "url": "https://en.wikipedia.org/wiki/Monk%27s_House",
+      "note": "The Woolfs' country house in Rodmell, now run by the National Trust."
+    },
+    {
+      "title": "Wikipedia — A Room of One's Own",
+      "url": "https://en.wikipedia.org/wiki/A_Room_of_One%27s_Own",
+      "note": "The Cambridge talks, Judith Shakespeare and the essay's legacy."
+    },
+    {
+      "title": "Project Gutenberg Australia — A Room of One's Own",
+      "url": "https://gutenberg.net.au/ebooks02/0200791h.html",
+      "note": "The full text of the essay."
+    },
+    {
+      "title": "Wikipedia — Orlando: A Biography",
+      "url": "https://en.wikipedia.org/wiki/Orlando:_A_Biography",
+      "note": "Woolf's novel inspired by Vita Sackville-West."
+    },
+    {
+      "title": "Wikipedia — Mrs Dalloway",
+      "url": "https://en.wikipedia.org/wiki/Mrs_Dalloway",
+      "note": "Plot, publication and adaptations."
+    },
+    {
+      "title": "Wikipedia — Eminent Victorians",
+      "url": "https://en.wikipedia.org/wiki/Eminent_Victorians",
+      "note": "Strachey's four irreverent biographies."
+    },
+    {
+      "title": "Wikipedia — Roger Fry",
+      "url": "https://en.wikipedia.org/wiki/Roger_Fry",
+      "note": "The critic behind the 1910 Post-Impressionist exhibition."
+    },
+    {
+      "title": "Wikipedia — Ling Shuhua",
+      "url": "https://en.wikipedia.org/wiki/Ling_Shuhua",
+      "note": "The Chinese writer who corresponded with Woolf."
+    },
+    {
+      "title": "Wikipedia — Xu Zhimo",
+      "url": "https://en.wikipedia.org/wiki/Xu_Zhimo",
+      "note": "The Cambridge-educated poet who founded the Crescent Moon Society."
+    },
+    {
+      "title": "Wikipedia — Taiwanese Cultural Association",
+      "url": "https://en.wikipedia.org/wiki/Taiwanese_Cultural_Association",
+      "note": "The 1921 Taipei intellectual association led by Chiang Wei-shui."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Bloomsbury Group",
+      "aliases": [
+        "Bloomsbury",
+        "Bloomsberries"
+      ],
+      "explain": "A loose circle of British writers, artists and thinkers, linked by friendship and family, who lived around Bloomsbury in London in the early twentieth century."
+    },
+    {
+      "term": "Bloomsbury",
+      "explain": "A district of central London around the British Museum, full of garden squares, where the group lived."
+    },
+    {
+      "term": "Virginia Woolf",
+      "aliases": [
+        "Virginia Stephen",
+        "Woolf"
+      ],
+      "explain": "English novelist and essayist (1882–1941), author of Mrs Dalloway, To the Lighthouse, Orlando and A Room of One's Own, and co-founder of the Hogarth Press."
+    },
+    {
+      "term": "Vanessa Bell",
+      "aliases": [
+        "Vanessa Stephen"
+      ],
+      "explain": "Post-Impressionist painter and designer, Virginia Woolf's elder sister, co-director of the Omega Workshops and resident of Charleston."
+    },
+    {
+      "term": "Clive Bell",
+      "explain": "Art critic who married Vanessa Stephen in 1907 and wrote Art (1914), with its theory of significant form."
+    },
+    {
+      "term": "Leonard Woolf",
+      "explain": "Writer, editor and former Ceylon civil servant who married Virginia Stephen in 1912 and ran the Hogarth Press with her."
+    },
+    {
+      "term": "Lytton Strachey",
+      "aliases": [
+        "Strachey"
+      ],
+      "explain": "Biographer whose Eminent Victorians (1918) mocked Victorian hero-worship; he died in January 1932."
+    },
+    {
+      "term": "Duncan Grant",
+      "explain": "Scottish painter, Strachey's cousin, who lived and worked with Vanessa Bell at Charleston."
+    },
+    {
+      "term": "Roger Fry",
+      "explain": "Art critic and painter who coined the term Post-Impressionism, organised the 1910 exhibition and founded the Omega Workshops."
+    },
+    {
+      "term": "John Maynard Keynes",
+      "aliases": [
+        "Keynes",
+        "Maynard Keynes"
+      ],
+      "explain": "Economist (1883–1946), author of The Economic Consequences of the Peace and The General Theory."
+    },
+    {
+      "term": "E. M. Forster",
+      "aliases": [
+        "Forster"
+      ],
+      "explain": "Novelist and essayist, author of Howards End, A Passage to India and Maurice."
+    },
+    {
+      "term": "Desmond MacCarthy",
+      "explain": "Literary journalist and critic, one of the ten core members, later a widely read Sunday Times critic and BBC broadcaster."
+    },
+    {
+      "term": "Molly MacCarthy",
+      "explain": "Desmond's wife, who coined the nickname 'Bloomsberries' and founded the Memoir Club in 1920."
+    },
+    {
+      "term": "Thoby Stephen",
+      "explain": "Virginia and Vanessa's brother, whose Cambridge friends formed the core of the group; he died in 1906."
+    },
+    {
+      "term": "Adrian Stephen",
+      "explain": "The youngest Stephen brother, who took part in both the Cambridge Zanzibar hoax and the Dreadnought hoax."
+    },
+    {
+      "term": "Leslie Stephen",
+      "explain": "Victorian writer, critic and mountaineer, father of Virginia Woolf and Vanessa Bell; he died in 1904."
+    },
+    {
+      "term": "Julia Stephen",
+      "explain": "Philanthropist and Pre-Raphaelite model, mother of Virginia Woolf and Vanessa Bell."
+    },
+    {
+      "term": "Julia Margaret Cameron",
+      "explain": "Victorian photographer, a relative of Virginia Woolf's mother."
+    },
+    {
+      "term": "Saxon Sydney-Turner",
+      "explain": "Trinity friend of Thoby Stephen counted by Leonard Woolf as part of 'Old Bloomsbury'."
+    },
+    {
+      "term": "Karin Stephen",
+      "explain": "Adrian Stephen's wife, listed by Leonard Woolf as part of Old Bloomsbury."
+    },
+    {
+      "term": "David Garnett",
+      "explain": "Writer who lived at Charleston from 1916 and was a later addition to the group."
+    },
+    {
+      "term": "Dora Carrington",
+      "aliases": [
+        "Carrington"
+      ],
+      "explain": "Painter who lived with Lytton Strachey and took her own life in March 1932, shortly after his death."
+    },
+    {
+      "term": "Lydia Lopokova",
+      "explain": "Russian ballerina who married Keynes and was only reluctantly accepted by some of the group."
+    },
+    {
+      "term": "Vita Sackville-West",
+      "aliases": [
+        "Vita"
+      ],
+      "explain": "Aristocratic poet and novelist, Woolf's lover and friend, the inspiration for Orlando and the Hogarth Press's best-selling author."
+    },
+    {
+      "term": "Nigel Nicolson",
+      "explain": "Vita Sackville-West's son, who called Orlando 'the longest and most charming love letter in literature'."
+    },
+    {
+      "term": "Julian Bell",
+      "explain": "Poet, son of Vanessa and Clive Bell, who taught at Wuhan University and was killed in the Spanish Civil War in 1937."
+    },
+    {
+      "term": "Horace de Vere Cole",
+      "explain": "Irish-born prankster who organised the Dreadnought hoax; on the fringes of Bloomsbury but never a member."
+    },
+    {
+      "term": "Willy Clarkson",
+      "explain": "London theatrical costumier who disguised the Dreadnought hoaxers."
+    },
+    {
+      "term": "Pernel Strachey",
+      "explain": "Lytton Strachey's sister and principal of Newnham College when Woolf spoke there in 1928."
+    },
+    {
+      "term": "Arnold Bennett",
+      "explain": "Popular Edwardian novelist whose criticism of Woolf's Jacob's Room provoked Mr Bennett and Mrs Brown."
+    },
+    {
+      "term": "Gertrude Stein",
+      "explain": "American writer in Paris whose salon gathered modern painters and writers; the Hogarth Press published her in its essay series."
+    },
+    {
+      "term": "T. S. Eliot",
+      "explain": "American-born poet whose The Waste Land the Hogarth Press published as a book in 1923; a friend of Woolf but not part of Bloomsbury."
+    },
+    {
+      "term": "Katherine Mansfield",
+      "explain": "New Zealand-born short-story writer published by the Hogarth Press."
+    },
+    {
+      "term": "James Strachey",
+      "explain": "Lytton's younger brother, translator of Freud's complete works for the Hogarth Press."
+    },
+    {
+      "term": "Sigmund Freud",
+      "explain": "Founder of psychoanalysis, whose works the Hogarth Press published in English."
+    },
+    {
+      "term": "G. E. Moore",
+      "aliases": [
+        "Moore"
+      ],
+      "explain": "Cambridge philosopher whose Principia Ethica (1903) shaped Bloomsbury's values."
+    },
+    {
+      "term": "Bertrand Russell",
+      "explain": "Cambridge philosopher whom the young men met through the Apostles."
+    },
+    {
+      "term": "Principia Ethica",
+      "explain": "G. E. Moore's 1903 book arguing that love, beauty and knowledge are good in themselves."
+    },
+    {
+      "term": "Cambridge Apostles",
+      "aliases": [
+        "Apostles"
+      ],
+      "explain": "A secret, exclusive Cambridge discussion society to which most Bloomsbury men belonged."
+    },
+    {
+      "term": "Friday Club",
+      "explain": "Vanessa Stephen's art discussion group, started in 1905."
+    },
+    {
+      "term": "Thursday Evenings",
+      "explain": "Thoby Stephen's at-homes for his Cambridge friends, begun in 1905."
+    },
+    {
+      "term": "Memoir Club",
+      "explain": "The group reformed in 1920 by Molly MacCarthy, whose members read memoirs aloud to each other."
+    },
+    {
+      "term": "Dreadnought hoax",
+      "explain": "The 1910 prank in which Cole, Virginia Stephen and friends, disguised as Abyssinian royals in blackface, toured HMS Dreadnought."
+    },
+    {
+      "term": "HMS Dreadnought",
+      "explain": "The Royal Navy battleship of 1906 that was the most advanced warship of its day."
+    },
+    {
+      "term": "blackface",
+      "explain": "Dark make-up worn to impersonate Black or African people; a racist theatrical convention."
+    },
+    {
+      "term": "Post-Impressionism",
+      "explain": "Fry's name for the art of Cézanne, Gauguin, Van Gogh and others who moved beyond Impressionism towards bold colour and simplified form."
+    },
+    {
+      "term": "Manet and the Post-Impressionists",
+      "explain": "Roger Fry's November 1910 exhibition at the Grafton Galleries in London."
+    },
+    {
+      "term": "Grafton Galleries",
+      "explain": "The London gallery that hosted Fry's 1910 exhibition."
+    },
+    {
+      "term": "Cézanne",
+      "explain": "Paul Cézanne, French painter central to Fry's idea of Post-Impressionism."
+    },
+    {
+      "term": "Gauguin",
+      "explain": "Paul Gauguin, French painter shown in the 1910 exhibition."
+    },
+    {
+      "term": "Van Gogh",
+      "explain": "Vincent van Gogh, Dutch painter shown in the 1910 exhibition."
+    },
+    {
+      "term": "Matisse",
+      "explain": "Henri Matisse, French painter shown in the 1910 exhibition."
+    },
+    {
+      "term": "significant form",
+      "explain": "Clive Bell's theory that a work of art is defined by its arrangement of lines, shapes and colours rather than its subject."
+    },
+    {
+      "term": "Art",
+      "explain": "Clive Bell's 1914 book setting out the case for Post-Impressionism and significant form."
+    },
+    {
+      "term": "Omega Workshops",
+      "aliases": [
+        "Omega"
+      ],
+      "explain": "Roger Fry's design workshop at 33 Fitzroy Square (1913–1919), producing furniture, textiles, pottery and dresses."
+    },
+    {
+      "term": "Nina Hamnett",
+      "explain": "Artist painted by Fry in 1917 wearing an Omega dress designed by Vanessa Bell."
+    },
+    {
+      "term": "conscientious objector",
+      "aliases": [
+        "conscientious objectors"
+      ],
+      "explain": "A person who refuses military service on grounds of conscience; most Bloomsbury men were objectors in the First World War."
+    },
+    {
+      "term": "Charleston Farmhouse",
+      "aliases": [
+        "Charleston"
+      ],
+      "explain": "The Sussex house near Firle where Vanessa Bell and Duncan Grant lived from 1916 and painted nearly every surface."
+    },
+    {
+      "term": "Monk's House",
+      "explain": "The Woolfs' country house in Rodmell, Sussex, bought in 1919."
+    },
+    {
+      "term": "Hogarth Press",
+      "aliases": [
+        "Hogarth"
+      ],
+      "explain": "The publishing house Leonard and Virginia Woolf founded in 1917 on a hand press in their Richmond home."
+    },
+    {
+      "term": "Hogarth House",
+      "explain": "The Woolfs' house in Richmond, where the press began and which gave it its name."
+    },
+    {
+      "term": "Two Stories",
+      "explain": "The Hogarth Press's first book (1917), with one story by Leonard and one by Virginia Woolf."
+    },
+    {
+      "term": "The Waste Land",
+      "explain": "T. S. Eliot's 1922 poem, published in its first UK book edition by the Hogarth Press in 1923."
+    },
+    {
+      "term": "Eminent Victorians",
+      "explain": "Lytton Strachey's 1918 book of biographies of Manning, Nightingale, Arnold and Gordon."
+    },
+    {
+      "term": "Florence Nightingale",
+      "explain": "Victorian nursing reformer, one of Strachey's four subjects, who came out of his book with her reputation enhanced."
+    },
+    {
+      "term": "The Economic Consequences of the Peace",
+      "explain": "Keynes's 1919 attack on the Treaty of Versailles."
+    },
+    {
+      "term": "The General Theory of Employment, Interest and Money",
+      "aliases": [
+        "The General Theory"
+      ],
+      "explain": "Keynes's 1936 book arguing for government spending to fight unemployment."
+    },
+    {
+      "term": "Treaty of Versailles",
+      "explain": "The 1919 peace treaty that ended the First World War with Germany."
+    },
+    {
+      "term": "The Voyage Out",
+      "explain": "Virginia Woolf's first novel (1915)."
+    },
+    {
+      "term": "Night and Day",
+      "explain": "Woolf's second novel (1919)."
+    },
+    {
+      "term": "Mr Bennett and Mrs Brown",
+      "explain": "Woolf's 1924 essay against Edwardian realism, containing the line 'on or about December 1910 human character changed'."
+    },
+    {
+      "term": "Mrs Dalloway",
+      "explain": "Woolf's 1925 novel about one day in the life of Clarissa Dalloway and the shell-shocked veteran Septimus Smith."
+    },
+    {
+      "term": "Clarissa Dalloway",
+      "explain": "The society hostess at the centre of Mrs Dalloway."
+    },
+    {
+      "term": "Septimus Warren Smith",
+      "explain": "The shell-shocked veteran in Mrs Dalloway."
+    },
+    {
+      "term": "stream of consciousness",
+      "explain": "A way of writing that follows a character's thoughts and perceptions as they flow, often without conventional narration."
+    },
+    {
+      "term": "The Hours",
+      "explain": "Mrs Dalloway's working title, later the title of Michael Cunningham's 1998 novel and the 2002 film."
+    },
+    {
+      "term": "To the Lighthouse",
+      "explain": "Woolf's 1927 novel about the Ramsay family and the painter Lily Briscoe."
+    },
+    {
+      "term": "Lily Briscoe",
+      "explain": "The painter in To the Lighthouse who struggles to finish her picture."
+    },
+    {
+      "term": "Orlando",
+      "explain": "Woolf's 1928 comic 'biography' of a poet who lives for centuries and changes from man to woman."
+    },
+    {
+      "term": "The Waves",
+      "explain": "Woolf's 1931 novel told through the interior monologues of six friends."
+    },
+    {
+      "term": "A Room of One's Own",
+      "explain": "Woolf's 1929 book, based on 1928 talks at Newnham and Girton, arguing that women writers need money and a room of their own."
+    },
+    {
+      "term": "Judith Shakespeare",
+      "explain": "Woolf's imaginary, equally gifted sister of William Shakespeare, who is denied every opportunity."
+    },
+    {
+      "term": "Newnham College",
+      "explain": "A women's college at Cambridge where Woolf spoke on 20 October 1928."
+    },
+    {
+      "term": "Girton College",
+      "explain": "A women's college at Cambridge where Woolf spoke on 26 October 1928."
+    },
+    {
+      "term": "Three Guineas",
+      "explain": "Woolf's 1938 essay linking the exclusion of women to war and fascism."
+    },
+    {
+      "term": "Between the Acts",
+      "explain": "Woolf's last novel, finished in early 1941."
+    },
+    {
+      "term": "Howards End",
+      "explain": "Forster's 1910 novel about the Schlegel sisters and the Wilcox family, with the motto 'Only connect'."
+    },
+    {
+      "term": "A Passage to India",
+      "explain": "Forster's 1924 novel about friendship under British rule in India."
+    },
+    {
+      "term": "Maurice",
+      "explain": "Forster's novel of a happy love affair between two men, published only after his death."
+    },
+    {
+      "term": "What I Believe",
+      "explain": "Forster's 1939 essay, published by Hogarth, with his line about betraying his country rather than his friend."
+    },
+    {
+      "term": "Civilization",
+      "explain": "Clive Bell's 1928 book, which Leonard Woolf criticised as limited and elitist."
+    },
+    {
+      "term": "Raymond Williams",
+      "explain": "Welsh critic who questioned whether Bloomsbury was really a group and how great its influence was."
+    },
+    {
+      "term": "Xu Zhimo",
+      "aliases": [
+        "徐志摩"
+      ],
+      "explain": "Chinese poet (1897–1931) who studied at King's College, Cambridge and founded the Crescent Moon Society."
+    },
+    {
+      "term": "Crescent Moon Society",
+      "aliases": [
+        "新月社"
+      ],
+      "explain": "A Chinese literary society founded by Xu Zhimo in 1923, devoted to 'art for art's sake'."
+    },
+    {
+      "term": "Rabindranath Tagore",
+      "explain": "Bengali poet whose poem The Crescent Moon gave Xu Zhimo's society its name."
+    },
+    {
+      "term": "New Culture Movement",
+      "explain": "The Chinese intellectual movement of the 1910s and 1920s that promoted vernacular literature and new ideas."
+    },
+    {
+      "term": "art for art's sake",
+      "explain": "The belief that art is valuable in itself and does not need to serve politics or morality."
+    },
+    {
+      "term": "Ling Shuhua",
+      "aliases": [
+        "凌叔華"
+      ],
+      "explain": "Chinese modernist writer and painter who had an affair with Julian Bell in Wuhan and corresponded with Virginia Woolf."
+    },
+    {
+      "term": "Ancient Melodies",
+      "explain": "Ling Shuhua's English-language memoir, published in 1953 and dedicated to Woolf and Sackville-West."
+    },
+    {
+      "term": "Wuhan University",
+      "explain": "The Chinese university where Julian Bell taught English from 1935."
+    },
+    {
+      "term": "Hong Ying",
+      "aliases": [
+        "虹影"
+      ],
+      "explain": "Chinese-British novelist whose K: The Art of Love (1999) fictionalised the Bell–Ling affair."
+    },
+    {
+      "term": "Spanish Civil War",
+      "explain": "The 1936–1939 war between the Spanish Republic and Franco's Nationalists, in which Julian Bell was killed."
+    },
+    {
+      "term": "Taiwanese Cultural Association",
+      "aliases": [
+        "台灣文化協會"
+      ],
+      "explain": "Intellectual and political association founded in Taipei on 17 October 1921 by Chiang Wei-shui."
+    },
+    {
+      "term": "Chiang Wei-shui",
+      "aliases": [
+        "蔣渭水"
+      ],
+      "explain": "Taiwanese doctor and activist who founded the Taiwanese Cultural Association."
+    },
+    {
+      "term": "Lin Hsien-tang",
+      "aliases": [
+        "林獻堂"
+      ],
+      "explain": "Taiwanese gentry leader elected first president of the Taiwanese Cultural Association."
+    },
+    {
+      "term": "Seitō",
+      "aliases": [
+        "青鞜"
+      ],
+      "explain": "Japanese women's literary magazine founded in 1911 by Hiratsuka Raichō and others."
+    },
+    {
+      "term": "Hiratsuka Raichō",
+      "aliases": [
+        "平塚らいてう"
+      ],
+      "explain": "Japanese writer and feminist who co-founded Seitō."
+    },
+    {
+      "term": "Lost Generation",
+      "explain": "The young expatriate writers in 1920s Paris, a name associated with Gertrude Stein."
+    },
+    {
+      "term": "Harlem Renaissance",
+      "explain": "The flowering of African American arts and letters in 1920s New York."
+    }
+  ]
+}
